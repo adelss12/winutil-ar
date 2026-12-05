@@ -1,4 +1,4 @@
-<#
+ï»¿<#
 .NOTES
     Author         : Chris Titus @christitustech
     Runspace Author: @DeveloperDurp
@@ -6365,7 +6365,7 @@ function Reset-WPFCheckBoxes {
     # whichever tab is built first: offline starts on Tweaks, so they are not there yet.
     if ($sync.selectedAppsstackPanel) {
         $count = $sync.SelectedApps.Count
-        $sync.WPFselectedAppsButton.Content = "ÇáÈÑÇãÌ ÇáãÍÏÏÉ: $count"
+        $sync.WPFselectedAppsButton.Content = "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½: $count"
         # On every change, remove all entries inside the Popup Menu. This is done, so we can keep the alphabetical order even if elements are selected in a random way
         $sync.selectedAppsstackPanel.Children.Clear()
         $sync.selectedApps | Foreach-Object { Add-SelectedAppsMenuItem -name $($sync.configs.applicationsHashtable.$_.Content) -key $_ }
@@ -11659,7 +11659,7 @@ function Invoke-WPFSelectedCheckboxesUpdate ($type, $checkboxName) {
     }
 
     if ($listName -eq "selectedApps" -and $selectionChanged) {
-        $sync.WPFselectedAppsButton.Content = "ÇáÈÑÇãÌ ÇáãÍÏÏÉ: $($sync.selectedApps.Count)"
+        $sync.WPFselectedAppsButton.Content = "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½: $($sync.selectedApps.Count)"
         $sync.selectedAppsstackPanel.Children.Clear()
         $sync.selectedApps | Sort-Object | ForEach-Object {
             Add-SelectedAppsMenuItem -name $sync.configs.applicationsHashtable.$_.Content -key $_
@@ -13167,7 +13167,7 @@ function Invoke-WPFUpdatessecurity {
 $sync.configs.applications = @'
 {
     "WPFInstall1password":  {
-                                "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                                "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                 "choco":  "1password",
                                 "content":  "1Password",
                                 "description":  "1Password is a password manager that allows you to store and manage your passwords securely.",
@@ -13176,7 +13176,7 @@ $sync.configs.applications = @'
                                 "foss":  false
                             },
     "WPFInstall7zip":  {
-                           "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                           "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                            "choco":  "7zip",
                            "content":  "7-Zip",
                            "description":  "7-Zip is a free and open-source file archiver utility. It supports several compression formats and provides a high compression ratio, making it a popular choice for file compression.",
@@ -13185,7 +13185,7 @@ $sync.configs.applications = @'
                            "foss":  true
                        },
     "WPFInstallabdownloadmanager":  {
-                                        "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                                        "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                         "choco":  "ab-download-manager",
                                         "content":  "AB Download Manager",
                                         "description":  "AB Download Manager is an open-source download accelerator and manager with multi-threaded downloads, queue scheduling, speed limiting, and browser integration.",
@@ -13194,7 +13194,7 @@ $sync.configs.applications = @'
                                         "foss":  true
                                     },
     "WPFInstalladobe":  {
-                            "category":  "ÇáãÓÊäÏÇÊ",
+                            "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                             "choco":  "adobereader",
                             "content":  "Adobe Acrobat Reader",
                             "description":  "Adobe Acrobat Reader is a free PDF viewer with essential features for viewing, printing, and annotating PDF documents.",
@@ -13203,7 +13203,7 @@ $sync.configs.applications = @'
                             "foss":  false
                         },
     "WPFInstalladvancedip":  {
-                                 "category":  "ÃÏæÇÊ ÇÍÊÑÇÝíÉ",
+                                 "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                  "choco":  "advanced-ip-scanner",
                                  "content":  "Advanced IP Scanner",
                                  "description":  "Advanced IP Scanner is a fast and easy-to-use network scanner. It is designed to analyze LAN networks and provides information about connected devices.",
@@ -13212,7 +13212,7 @@ $sync.configs.applications = @'
                                  "foss":  false
                              },
     "WPFInstallaimp":  {
-                           "category":  "ÃÏæÇÊ ÇáæÓÇÆØ",
+                           "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                            "choco":  "aimp",
                            "content":  "AIMP (Music Player)",
                            "description":  "AIMP is a feature-rich music player with support for various audio formats, playlists, and customizable user interface.",
@@ -13221,7 +13221,7 @@ $sync.configs.applications = @'
                            "foss":  false
                        },
     "WPFInstallangryipscanner":  {
-                                     "category":  "ÃÏæÇÊ ÇÍÊÑÇÝíÉ",
+                                     "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                      "choco":  "angryip",
                                      "content":  "Angry IP Scanner",
                                      "description":  "Angry IP Scanner is an open-source and cross-platform network scanner. It is used to scan IP addresses and ports, providing information about network connectivity.",
@@ -13230,7 +13230,7 @@ $sync.configs.applications = @'
                                      "foss":  true
                                  },
     "WPFInstallanydesk":  {
-                              "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "choco":  "anydesk",
                               "content":  "AnyDesk",
                               "description":  "AnyDesk is a remote desktop software that enables users to access and control computers remotely. It is known for its fast connection and low latency.",
@@ -13239,7 +13239,7 @@ $sync.configs.applications = @'
                               "foss":  false
                           },
     "WPFInstallaudacity":  {
-                               "category":  "ÃÏæÇÊ ÇáæÓÇÆØ",
+                               "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                "choco":  "audacity",
                                "content":  "Audacity",
                                "description":  "Audacity is a free and open-source audio editing software known for its powerful recording and editing capabilities.",
@@ -13248,7 +13248,7 @@ $sync.configs.applications = @'
                                "foss":  true
                            },
     "WPFInstallautoruns":  {
-                               "category":  "ÃÏæÇÊ ãÇíßÑæÓæÝÊ",
+                               "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                "choco":  "autoruns",
                                "content":  "Autoruns",
                                "description":  "This utility shows you what programs are configured to run during system bootup or login.",
@@ -13257,7 +13257,7 @@ $sync.configs.applications = @'
                                "foss":  false
                            },
     "WPFInstallrdcman":  {
-                             "category":  "ÃÏæÇÊ ãÇíßÑæÓæÝÊ",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "choco":  "rdcman",
                              "content":  "RDCMan",
                              "description":  "RDCMan manages multiple remote desktop connections. It is useful for managing server labs where you need regular access to each machine such as automated checkin systems and data centers.",
@@ -13266,7 +13266,7 @@ $sync.configs.applications = @'
                              "foss":  false
                          },
     "WPFInstallautohotkey":  {
-                                 "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                                 "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                  "choco":  "autohotkey",
                                  "content":  "AutoHotkey",
                                  "description":  "AutoHotkey is a scripting language for Windows that allows users to create custom automation scripts and macros. It is often used for automating repetitive tasks and customizing keyboard shortcuts.",
@@ -13275,7 +13275,7 @@ $sync.configs.applications = @'
                                  "foss":  true
                              },
     "WPFInstallbattlenet":  {
-                                "category":  "ÇáÃáÚÇÈ",
+                                "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                 "choco":  "na",
                                 "winget":  "Blizzard.BattleNet",
                                 "content":  "Battle.net",
@@ -13284,7 +13284,7 @@ $sync.configs.applications = @'
                                 "foss":  false
                             },
     "WPFInstallbitwarden":  {
-                                "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                                "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                 "choco":  "bitwarden",
                                 "content":  "Bitwarden",
                                 "description":  "Bitwarden is an open-source password management solution. It allows users to store and manage their passwords in a secure and encrypted vault, accessible across multiple devices.",
@@ -13293,7 +13293,7 @@ $sync.configs.applications = @'
                                 "foss":  true
                             },
     "WPFInstallblender":  {
-                              "category":  "ÃÏæÇÊ ÇáæÓÇÆØ",
+                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "choco":  "blender",
                               "content":  "Blender (3D Graphics)",
                               "description":  "Blender is a powerful open-source 3D creation suite, offering modeling, sculpting, animation, and rendering tools.",
@@ -13302,7 +13302,7 @@ $sync.configs.applications = @'
                               "foss":  true
                           },
     "WPFInstallbrave":  {
-                            "category":  "ÇáãÊÕÝÍÇÊ",
+                            "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                             "choco":  "brave",
                             "content":  "Brave",
                             "description":  "Brave is a privacy-focused web browser that blocks ads and trackers, offering a faster and safer browsing experience.",
@@ -13311,7 +13311,7 @@ $sync.configs.applications = @'
                             "foss":  true
                         },
     "WPFInstallbruno":  {
-                            "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                            "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                             "choco":  "bruno",
                             "content":  "Bruno",
                             "description":  "Bruno is a local-first API client that stores collections as plain text files for version control and collaboration.",
@@ -13320,7 +13320,7 @@ $sync.configs.applications = @'
                             "foss":  true
                         },
     "WPFInstallbulkcrapuninstaller":  {
-                                          "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                                          "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                           "choco":  "bulk-crap-uninstaller",
                                           "content":  "Bulk Crap Uninstaller",
                                           "description":  "Bulk Crap Uninstaller is a free and open-source uninstaller utility for Windows. It helps users remove unwanted programs and clean up their system by uninstalling multiple applications at once.",
@@ -13329,7 +13329,7 @@ $sync.configs.applications = @'
                                           "foss":  true
                                       },
     "WPFInstallblurautoclicker":  {
-                                      "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                                      "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                       "choco":  "na",
                                       "content":  "BlurAutoClicker",
                                       "description":  "An Auto-clicker with a few advanced features and generally better performance than popular alternatives.",
@@ -13338,7 +13338,7 @@ $sync.configs.applications = @'
                                       "foss":  true
                                   },
     "WPFInstallcalibre":  {
-                              "category":  "ÃÏæÇÊ ÇáæÓÇÆØ",
+                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "choco":  "calibre",
                               "content":  "Calibre",
                               "description":  "Calibre is a powerful and easy-to-use e-book manager, viewer, and converter.",
@@ -13347,7 +13347,7 @@ $sync.configs.applications = @'
                               "foss":  true
                           },
     "WPFInstallcemu":  {
-                           "category":  "ÇáÃáÚÇÈ",
+                           "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                            "choco":  "cemu",
                            "content":  "Cemu",
                            "description":  "Cemu is a highly experimental software to emulate Wii U applications on PC.",
@@ -13356,7 +13356,7 @@ $sync.configs.applications = @'
                            "foss":  true
                        },
     "WPFInstallchatgpt":  {
-                              "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "choco":  "na",
                               "content":  "ChatGPT Desktop",
                               "description":  "The official ChatGPT desktop app for Windows, distributed through the Microsoft Store.",
@@ -13365,7 +13365,7 @@ $sync.configs.applications = @'
                               "foss":  false
                           },
     "WPFInstallchatterino":  {
-                                 "category":  "ÇáÊæÇÕá",
+                                 "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                  "choco":  "chatterino",
                                  "content":  "Chatterino",
                                  "description":  "Chatterino is a chat client for Twitch chat that offers a clean and customizable interface for a better streaming experience.",
@@ -13374,7 +13374,7 @@ $sync.configs.applications = @'
                                  "foss":  true
                              },
     "WPFInstallchrome":  {
-                             "category":  "ÇáãÊÕÝÍÇÊ",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "choco":  "googlechrome",
                              "content":  "Chrome",
                              "description":  "Google Chrome is a widely used web browser known for its speed, simplicity, and seamless integration with Google services.",
@@ -13383,7 +13383,7 @@ $sync.configs.applications = @'
                              "foss":  false
                          },
     "WPFInstallchromium":  {
-                               "category":  "ÇáãÊÕÝÍÇÊ",
+                               "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                "choco":  "chromium",
                                "content":  "Chromium",
                                "description":  "Chromium is the open-source project that serves as the foundation for various web browsers, including Chrome.",
@@ -13392,7 +13392,7 @@ $sync.configs.applications = @'
                                "foss":  true
                            },
     "WPFInstallcinebenchr23":  {
-                                   "category":  "ÃÏæÇÊ ÇÍÊÑÇÝíÉ",
+                                   "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                    "choco":  "na",
                                    "content":  "Cinebench R23",
                                    "description":  "Cinebench R23 is a benchmark tool for comparing CPU rendering performance across systems.",
@@ -13401,7 +13401,7 @@ $sync.configs.applications = @'
                                    "foss":  false
                                },
     "WPFInstallclaude":  {
-                             "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "choco":  "claude",
                              "content":  "Claude Desktop",
                              "description":  "Anthropic\u0027s Claude desktop application for focused AI-assisted work and chat.",
@@ -13410,7 +13410,7 @@ $sync.configs.applications = @'
                              "foss":  false
                          },
     "WPFInstallclaude-code":  {
-                                  "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                                  "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                   "choco":  "claude-code",
                                   "content":  "Claude Code",
                                   "description":  "Anthropic\u0027s agentic coding tool for terminal and IDE development workflows.",
@@ -13419,7 +13419,7 @@ $sync.configs.applications = @'
                                   "foss":  false
                               },
     "WPFInstallcmake":  {
-                            "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                            "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                             "choco":  "cmake",
                             "content":  "CMake",
                             "description":  "CMake is an open-source, cross-platform family of tools designed to build, test and package software.",
@@ -13428,7 +13428,7 @@ $sync.configs.applications = @'
                             "foss":  true
                         },
     "WPFInstallcodex":  {
-                            "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                            "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                             "choco":  "codex",
                             "content":  "Codex",
                             "description":  "Codex CLI is an OpenAI coding agent that runs locally in your terminal.",
@@ -13437,7 +13437,7 @@ $sync.configs.applications = @'
                             "foss":  true
                         },
     "WPFInstallcpuz":  {
-                           "category":  "ÃÏæÇÊ ÇÍÊÑÇÝíÉ",
+                           "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                            "choco":  "cpu-z",
                            "content":  "CPU-Z",
                            "description":  "CPU-Z is a system monitoring and diagnostic tool for Windows. It provides detailed information about the computer\u0027s hardware components, including the CPU, memory, and motherboard.",
@@ -13446,7 +13446,7 @@ $sync.configs.applications = @'
                            "foss":  false
                        },
     "WPFInstallcrystaldiskinfo":  {
-                                      "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                                      "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                       "choco":  "crystaldiskinfo",
                                       "content":  "Crystal Disk Info",
                                       "description":  "Crystal Disk Info is a disk health monitoring tool that provides information about the status and performance of hard drives. It helps users anticipate potential issues and monitor drive health.",
@@ -13455,7 +13455,7 @@ $sync.configs.applications = @'
                                       "foss":  true
                                   },
     "WPFInstallcrystaldiskmark":  {
-                                      "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                                      "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                       "choco":  "crystaldiskmark",
                                       "content":  "Crystal Disk Mark",
                                       "description":  "Crystal Disk Mark is a disk benchmarking tool that measures the read and write speeds of storage devices. It helps users assess the performance of their hard drives and SSDs.",
@@ -13464,7 +13464,7 @@ $sync.configs.applications = @'
                                       "foss":  true
                                   },
     "WPFInstallcursor":  {
-                             "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "choco":  "cursoride",
                              "content":  "Cursor",
                              "description":  "AI-powered code editor (VS Code-based) with agentic coding features and integrated AI assistance for development workflows.",
@@ -13473,7 +13473,7 @@ $sync.configs.applications = @'
                              "foss":  false
                          },
     "WPFInstallddu":  {
-                          "category":  "ÃÏæÇÊ ÇÍÊÑÇÝíÉ",
+                          "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                           "choco":  "ddu",
                           "content":  "Display Driver Uninstaller",
                           "description":  "Display Driver Uninstaller (DDU) is a tool for completely uninstalling graphics drivers from NVIDIA, AMD, and Intel. It is useful for troubleshooting graphics driver-related issues.",
@@ -13482,7 +13482,7 @@ $sync.configs.applications = @'
                           "foss":  true
                       },
     "WPFInstalldiscord":  {
-                              "category":  "ÇáÊæÇÕá",
+                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "choco":  "discord",
                               "content":  "Discord",
                               "description":  "Discord is a popular communication platform with voice, video, and text chat, designed for gamers but used by a wide range of communities.",
@@ -13491,7 +13491,7 @@ $sync.configs.applications = @'
                               "foss":  false
                           },
     "WPFInstalldismtools":  {
-                                "category":  "ÃÏæÇÊ ãÇíßÑæÓæÝÊ",
+                                "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                 "choco":  "dismtools",
                                 "content":  "DISMTools",
                                 "description":  "DISMTools is a fast, customizable GUI for the DISM utility, supporting Windows images from Windows 7 onward. It handles installations on any drive, offers project support, and lets users tweak settings like color modes, language, and DISM versions; powered by both native DISM and a managed DISM API.",
@@ -13500,7 +13500,7 @@ $sync.configs.applications = @'
                                 "foss":  true
                             },
     "WPFInstallntlite":  {
-                             "category":  "ÃÏæÇÊ ãÇíßÑæÓæÝÊ",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "choco":  "ntlite-free",
                              "content":  "NTLite",
                              "description":  "Integrate updates, drivers, automate Windows and application setup, speedup Windows deployment process and have it all set for the next time.",
@@ -13509,7 +13509,7 @@ $sync.configs.applications = @'
                              "foss":  false
                          },
     "WPFInstalldorion":  {
-                             "category":  "ÇáÊæÇÕá",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "choco":  "dorion",
                              "content":  "Dorion",
                              "description":  "Tiny alternative Discord client with a smaller footprint, snappier startup, themes, plugins and more!",
@@ -13518,7 +13518,7 @@ $sync.configs.applications = @'
                              "foss":  true
                          },
     "WPFInstalldockerdesktop":  {
-                                    "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                                    "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                     "choco":  "docker-desktop",
                                     "content":  "Docker Desktop",
                                     "description":  "Docker Desktop provides a local environment for building, running, and testing containerized applications on Windows.",
@@ -13527,7 +13527,7 @@ $sync.configs.applications = @'
                                     "foss":  false
                                 },
     "WPFInstalldotnet6":  {
-                              "category":  "ÃÏæÇÊ ãÇíßÑæÓæÝÊ",
+                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "choco":  "dotnet-6.0-runtime",
                               "content":  ".NET Desktop Runtime 6",
                               "description":  ".NET Desktop Runtime 6 is a runtime environment required for running applications developed with .NET 6.",
@@ -13536,7 +13536,7 @@ $sync.configs.applications = @'
                               "foss":  true
                           },
     "WPFInstalldotnet8":  {
-                              "category":  "ÃÏæÇÊ ãÇíßÑæÓæÝÊ",
+                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "choco":  "dotnet-8.0-runtime",
                               "content":  ".NET Desktop Runtime 8",
                               "description":  ".NET Desktop Runtime 8 is a runtime environment required for running applications developed with .NET 8.",
@@ -13545,7 +13545,7 @@ $sync.configs.applications = @'
                               "foss":  true
                           },
     "WPFInstalldotnet9":  {
-                              "category":  "ÃÏæÇÊ ãÇíßÑæÓæÝÊ",
+                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "choco":  "dotnet-9.0-runtime",
                               "content":  ".NET Desktop Runtime 9",
                               "description":  ".NET Desktop Runtime 9 is a runtime environment required for running applications developed with .NET 9.",
@@ -13554,7 +13554,7 @@ $sync.configs.applications = @'
                               "foss":  true
                           },
     "WPFInstalldotnet10":  {
-                               "category":  "ÃÏæÇÊ ãÇíßÑæÓæÝÊ",
+                               "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                "choco":  "dotnet-10.0-runtime",
                                "content":  ".NET Desktop Runtime 10",
                                "description":  ".NET Desktop Runtime 10 is a runtime environment required for running applications developed with .NET 10.",
@@ -13563,7 +13563,7 @@ $sync.configs.applications = @'
                                "foss":  true
                            },
     "WPFInstalldropbox":  {
-                              "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "choco":  "dropbox",
                               "content":  "Dropbox",
                               "description":  "Dropbox is a cloud storage client for syncing files, sharing content, and keeping documents available across devices.",
@@ -13572,7 +13572,7 @@ $sync.configs.applications = @'
                               "foss":  false
                           },
     "WPFInstalleaapp":  {
-                            "category":  "ÇáÃáÚÇÈ",
+                            "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                             "choco":  "ea-app",
                             "content":  "EA App",
                             "description":  "EA App is a platform for accessing and playing Electronic Arts games.",
@@ -13581,7 +13581,7 @@ $sync.configs.applications = @'
                             "foss":  false
                         },
     "WPFInstalleartrumpet":  {
-                                 "category":  "ÃÏæÇÊ ÇáæÓÇÆØ",
+                                 "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                  "choco":  "eartrumpet",
                                  "content":  "EarTrumpet (Audio)",
                                  "description":  "EarTrumpet is an audio control app for Windows, providing a simple and intuitive interface for managing sound settings.",
@@ -13590,7 +13590,7 @@ $sync.configs.applications = @'
                                  "foss":  true
                              },
     "WPFInstalledge":  {
-                           "category":  "ÇáãÊÕÝÍÇÊ",
+                           "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                            "choco":  "microsoft-edge",
                            "content":  "Edge",
                            "description":  "Microsoft Edge is a modern web browser built on Chromium, offering performance, security, and integration with Microsoft services.",
@@ -13599,7 +13599,7 @@ $sync.configs.applications = @'
                            "foss":  false
                        },
     "WPFInstalles-de":  {
-                            "category":  "ÇáÃáÚÇÈ",
+                            "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                             "choco":  "",
                             "content":  "EmulationStation Desktop Edition",
                             "_comment":  "This and emulationstation are two completely different things. ES-DE is your frontend for everything and has its own set of emulators. Emulationstation is a graphical frontend for RetroArch.",
@@ -13609,7 +13609,7 @@ $sync.configs.applications = @'
                             "foss":  true
                         },
     "WPFInstallenteauth":  {
-                               "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                               "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                "choco":  "ente-auth",
                                "content":  "Ente Auth",
                                "description":  "Ente Auth is a free, cross-platform, end-to-end encrypted authenticator app.",
@@ -13618,7 +13618,7 @@ $sync.configs.applications = @'
                                "foss":  true
                            },
     "WPFInstallepicgames":  {
-                                "category":  "ÇáÃáÚÇÈ",
+                                "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                 "choco":  "epicgameslauncher",
                                 "content":  "Epic Games Launcher",
                                 "description":  "Epic Games Launcher is the client for accessing and playing games from the Epic Games Store.",
@@ -13627,7 +13627,7 @@ $sync.configs.applications = @'
                                 "foss":  false
                             },
     "WPFInstallfiles":  {
-                            "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                            "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                             "choco":  "files",
                             "content":  "Files",
                             "description":  "Alternative file explorer.",
@@ -13636,7 +13636,7 @@ $sync.configs.applications = @'
                             "foss":  true
                         },
     "WPFInstallfileconverter":  {
-                                    "category":  "ÃÏæÇÊ ÇáæÓÇÆØ",
+                                    "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                     "choco":  "file-converter",
                                     "content":  "File Converter",
                                     "description":  "File Converter converts and compresses files from the Windows Explorer context menu.",
@@ -13645,7 +13645,7 @@ $sync.configs.applications = @'
                                     "foss":  true
                                 },
     "WPFInstallfirefox":  {
-                              "category":  "ÇáãÊÕÝÍÇÊ",
+                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "choco":  "firefox",
                               "content":  "Firefox",
                               "description":  "Mozilla Firefox is an open-source web browser known for its customization options, privacy features, and extensions.",
@@ -13654,7 +13654,7 @@ $sync.configs.applications = @'
                               "foss":  true
                           },
     "WPFInstallfirefoxesr":  {
-                                 "category":  "ÇáãÊÕÝÍÇÊ",
+                                 "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                  "choco":  "FirefoxESR",
                                  "content":  "Firefox ESR",
                                  "description":  "Mozilla Firefox is an open-source web browser known for its customization options, privacy features, and extensions. Firefox ESR (Extended Support Release) receives major updates every 42 weeks with minor updates such as crash fixes, security fixes and policy updates as needed, but at least every four weeks.",
@@ -13663,7 +13663,7 @@ $sync.configs.applications = @'
                                  "foss":  true
                              },
     "WPFInstallfloorp":  {
-                             "category":  "ÇáãÊÕÝÍÇÊ",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "choco":  "floorp",
                              "content":  "Floorp",
                              "description":  "Floorp is an open-source web browser project that aims to provide a simple and fast browsing experience.",
@@ -13672,7 +13672,7 @@ $sync.configs.applications = @'
                              "foss":  true
                          },
     "WPFInstallflux":  {
-                           "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                           "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                            "choco":  "f.lux",
                            "content":  "F.lux",
                            "description":  "f.lux adjusts the color temperature of your screen to reduce eye strain during nighttime use.",
@@ -13681,7 +13681,7 @@ $sync.configs.applications = @'
                            "foss":  false
                        },
     "WPFInstallfoobar":  {
-                             "category":  "ÃÏæÇÊ ÇáæÓÇÆØ",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "choco":  "foobar2000",
                              "content":  "foobar2000 (Music Player)",
                              "description":  "foobar2000 is a highly customizable and extensible music player for Windows, known for its modular design and advanced features.",
@@ -13690,7 +13690,7 @@ $sync.configs.applications = @'
                              "foss":  false
                          },
     "WPFInstallfnm":  {
-                          "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                          "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                           "choco":  "fnm",
                           "content":  "Fast Node Manager",
                           "description":  "Fast Node Manager (fnm) is a fast, cross-platform tool for installing and switching between Node.js versions.",
@@ -13699,7 +13699,7 @@ $sync.configs.applications = @'
                           "foss":  true
                       },
     "WPFInstallfoxpdfreader":  {
-                                   "category":  "ÇáãÓÊäÏÇÊ",
+                                   "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                    "choco":  "foxitreader",
                                    "content":  "Foxit PDF Reader",
                                    "description":  "Foxit PDF Reader is a free PDF viewer with a familiar ribbon-style interface.",
@@ -13708,7 +13708,7 @@ $sync.configs.applications = @'
                                    "foss":  false
                                },
     "WPFInstallgeforcenow":  {
-                                 "category":  "ÇáÃáÚÇÈ",
+                                 "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                  "choco":  "nvidia-geforce-now",
                                  "content":  "GeForce NOW",
                                  "description":  "GeForce NOW is a cloud gaming service that allows you to play high-quality PC games on your device.",
@@ -13717,7 +13717,7 @@ $sync.configs.applications = @'
                                  "foss":  false
                              },
     "WPFInstallgimp":  {
-                           "category":  "ÃÏæÇÊ ÇáæÓÇÆØ",
+                           "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                            "choco":  "gimp",
                            "content":  "GIMP (Image Editor)",
                            "description":  "GIMP is a versatile open-source raster graphics editor used for tasks such as photo retouching, image editing, and image composition.",
@@ -13726,7 +13726,7 @@ $sync.configs.applications = @'
                            "foss":  true
                        },
     "WPFInstallgit":  {
-                          "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                          "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                           "choco":  "git",
                           "content":  "Git",
                           "description":  "Git is a distributed version control system widely used for tracking changes in source code during software development.",
@@ -13735,7 +13735,7 @@ $sync.configs.applications = @'
                           "foss":  true
                       },
     "WPFInstallgitextensions":  {
-                                    "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                                    "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                     "choco":  "gitextensions",
                                     "content":  "Git Extensions",
                                     "description":  "Git Extensions is a graphical Git client for Windows with repository, history, and commit management tools.",
@@ -13744,7 +13744,7 @@ $sync.configs.applications = @'
                                     "foss":  true
                                 },
     "WPFInstallgithubcli":  {
-                                "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                                "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                 "choco":  "gh",
                                 "content":  "GitHub CLI",
                                 "description":  "GitHub CLI brings pull requests, issues, releases, and other GitHub workflows to the terminal.",
@@ -13753,7 +13753,7 @@ $sync.configs.applications = @'
                                 "foss":  true
                             },
     "WPFInstallgithubdesktop":  {
-                                    "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                                    "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                     "choco":  "git;github-desktop",
                                     "content":  "GitHub Desktop",
                                     "description":  "GitHub Desktop is a visual Git client that simplifies collaboration on GitHub repositories with an easy-to-use interface.",
@@ -13762,7 +13762,7 @@ $sync.configs.applications = @'
                                     "foss":  true
                                 },
     "WPFInstallgog":  {
-                          "category":  "ÇáÃáÚÇÈ",
+                          "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                           "choco":  "goggalaxy",
                           "content":  "GOG Galaxy",
                           "description":  "GOG Galaxy is a gaming client that offers DRM-free games, additional content, and more.",
@@ -13771,7 +13771,7 @@ $sync.configs.applications = @'
                           "foss":  false
                       },
     "WPFInstallgolang":  {
-                             "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "choco":  "golang",
                              "content":  "Go",
                              "description":  "Go (or Golang) is a statically typed, compiled programming language designed for simplicity, reliability, and efficiency.",
@@ -13780,7 +13780,7 @@ $sync.configs.applications = @'
                              "foss":  true
                          },
     "WPFInstallgoogledrive":  {
-                                  "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                                  "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                   "choco":  "googledrive",
                                   "content":  "Google Drive",
                                   "description":  "File syncing across devices all tied to your Google account.",
@@ -13789,7 +13789,7 @@ $sync.configs.applications = @'
                                   "foss":  false
                               },
     "WPFInstallgpuz":  {
-                           "category":  "ÃÏæÇÊ ÇÍÊÑÇÝíÉ",
+                           "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                            "choco":  "gpu-z",
                            "content":  "GPU-Z",
                            "description":  "GPU-Z provides detailed information about your graphics card and GPU.",
@@ -13798,7 +13798,7 @@ $sync.configs.applications = @'
                            "foss":  false
                        },
     "WPFInstallgsudo":  {
-                            "category":  "ÃÏæÇÊ ÇÍÊÑÇÝíÉ",
+                            "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                             "choco":  "gsudo",
                             "content":  "gsudo",
                             "description":  "gsudo is a sudo equivalent for Windows. It allows you to run commands with elevated administrative privileges directly within the current console window.",
@@ -13807,7 +13807,7 @@ $sync.configs.applications = @'
                             "foss":  true
                         },
     "WPFInstallhelium":  {
-                             "category":  "ÇáãÊÕÝÍÇÊ",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "choco":  "helium",
                              "content":  "Helium",
                              "description":  "Private, fast, and honest web browser.",
@@ -13816,7 +13816,7 @@ $sync.configs.applications = @'
                              "foss":  true
                          },
     "WPFInstallhugo":  {
-                           "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                           "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                            "choco":  "hugo-extended",
                            "content":  "Hugo",
                            "description":  "The world\u0027s fastest framework for building websites.",
@@ -13825,7 +13825,7 @@ $sync.configs.applications = @'
                            "foss":  true
                        },
     "WPFInstallhandbrake":  {
-                                "category":  "ÃÏæÇÊ ÇáæÓÇÆØ",
+                                "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                 "choco":  "handbrake",
                                 "content":  "HandBrake",
                                 "description":  "HandBrake is an open-source video transcoder, allowing you to convert video from nearly any format to a selection of widely supported codecs.",
@@ -13834,7 +13834,7 @@ $sync.configs.applications = @'
                                 "foss":  true
                             },
     "WPFInstallheroiclauncher":  {
-                                     "category":  "ÇáÃáÚÇÈ",
+                                     "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                      "choco":  "heroic-games-launcher",
                                      "content":  "Heroic Games Launcher",
                                      "description":  "Heroic Games Launcher is an open-source alternative game launcher for Epic Games Store.",
@@ -13843,7 +13843,7 @@ $sync.configs.applications = @'
                                      "foss":  true
                                  },
     "WPFInstallhwinfo":  {
-                             "category":  "ÃÏæÇÊ ÇÍÊÑÇÝíÉ",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "choco":  "hwinfo",
                              "content":  "HWiNFO",
                              "description":  "HWiNFO provides comprehensive hardware information and diagnostics for Windows.",
@@ -13852,7 +13852,7 @@ $sync.configs.applications = @'
                              "foss":  false
                          },
     "WPFInstallhwmonitor":  {
-                                "category":  "ÃÏæÇÊ ÇÍÊÑÇÝíÉ",
+                                "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                 "choco":  "hwmonitor",
                                 "content":  "HWMonitor",
                                 "description":  "HWMonitor is a hardware monitoring program that reads PC systems main health sensors.",
@@ -13861,7 +13861,7 @@ $sync.configs.applications = @'
                                 "foss":  false
                             },
     "WPFInstallimhex":  {
-                            "category":  "ÃÏæÇÊ ÇÍÊÑÇÝíÉ",
+                            "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                             "choco":  "imhex",
                             "content":  "ImHex",
                             "description":  "ImHex is a free and open-source hex editor for reverse engineers and programmers, featuring a custom pattern language for decoding binary formats, a disassembler, and data analysis tools.",
@@ -13870,7 +13870,7 @@ $sync.configs.applications = @'
                             "foss":  true
                         },
     "WPFInstallimageglass":  {
-                                 "category":  "ÃÏæÇÊ ÇáæÓÇÆØ",
+                                 "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                  "choco":  "imageglass",
                                  "content":  "ImageGlass (Image Viewer)",
                                  "description":  "ImageGlass is a versatile image viewer with support for various image formats and a focus on simplicity and speed.",
@@ -13879,7 +13879,7 @@ $sync.configs.applications = @'
                                  "foss":  true
                              },
     "WPFInstallinternetdownloadmanager":  {
-                                              "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                               "choco":  "internet-download-manager",
                                               "content":  "Internet Download Manager",
                                               "description":  "Internet Download Manager is a download manager for accelerating, resuming, and scheduling file downloads.",
@@ -13888,7 +13888,7 @@ $sync.configs.applications = @'
                                               "foss":  false
                                           },
     "WPFInstallirfanview":  {
-                                "category":  "ÃÏæÇÊ ÇáæÓÇÆØ",
+                                "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                 "choco":  "irfanview",
                                 "content":  "IrfanView",
                                 "description":  "IrfanView is a lightweight, fast, and free image viewer and editor. Supports multiple formats, batch processing, and powerful plugins.",
@@ -13897,7 +13897,7 @@ $sync.configs.applications = @'
                                 "foss":  false
                             },
     "WPFInstallitch":  {
-                           "category":  "ÇáÃáÚÇÈ",
+                           "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                            "choco":  "itch",
                            "content":  "Itch.io",
                            "description":  "Itch.io is a digital distribution platform for indie games and creative projects.",
@@ -13906,7 +13906,7 @@ $sync.configs.applications = @'
                            "foss":  true
                        },
     "WPFInstallitunes":  {
-                             "category":  "ÃÏæÇÊ ÇáæÓÇÆØ",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "choco":  "itunes",
                              "content":  "iTunes",
                              "description":  "iTunes is a media player, media library, and online radio broadcaster application developed by Apple Inc.",
@@ -13915,7 +13915,7 @@ $sync.configs.applications = @'
                              "foss":  false
                          },
     "WPFInstalljava8":  {
-                            "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                            "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                             "choco":  "corretto8jdk",
                             "content":  "Amazon Corretto 8 (LTS)",
                             "description":  "Amazon Corretto is a no-cost, multiplatform, production-ready distribution of the Open Java Development Kit (OpenJDK).",
@@ -13924,7 +13924,7 @@ $sync.configs.applications = @'
                             "foss":  true
                         },
     "WPFInstalljava21":  {
-                             "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "choco":  "corretto21jdk",
                              "content":  "Amazon Corretto 21 (LTS)",
                              "description":  "Amazon Corretto is a no-cost, multiplatform, production-ready distribution of the Open Java Development Kit (OpenJDK).",
@@ -13933,7 +13933,7 @@ $sync.configs.applications = @'
                              "foss":  true
                          },
     "WPFInstalljava25":  {
-                             "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "choco":  "corretto25jdk",
                              "content":  "Amazon Corretto 25 (LTS)",
                              "description":  "Amazon Corretto is a no-cost, multiplatform, production-ready distribution of the Open Java Development Kit (OpenJDK).",
@@ -13942,7 +13942,7 @@ $sync.configs.applications = @'
                              "foss":  true
                          },
     "WPFInstalljellyfinmediaplayer":  {
-                                          "category":  "ÃÏæÇÊ ÇáÇÓÊÖÇÝÉ ÇáÐÇÊíÉ",
+                                          "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                           "choco":  "jellyfin-media-player",
                                           "content":  "Jellyfin Media Player",
                                           "description":  "Jellyfin Media Player is a client application for the Jellyfin media server, providing access to your media library.",
@@ -13951,7 +13951,7 @@ $sync.configs.applications = @'
                                           "foss":  true
                                       },
     "WPFInstalljellyfinserver":  {
-                                     "category":  "ÃÏæÇÊ ÇáÇÓÊÖÇÝÉ ÇáÐÇÊíÉ",
+                                     "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                      "choco":  "jellyfin",
                                      "content":  "Jellyfin Server",
                                      "description":  "Jellyfin Server is an open-source media server software, allowing you to organize and stream your media library.",
@@ -13960,7 +13960,7 @@ $sync.configs.applications = @'
                                      "foss":  true
                                  },
     "WPFInstalljetbrains":  {
-                                "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                                "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                 "choco":  "jetbrainstoolbox",
                                 "content":  "Jetbrains Toolbox",
                                 "description":  "Jetbrains Toolbox is a platform for easy installation and management of JetBrains developer tools.",
@@ -13969,7 +13969,7 @@ $sync.configs.applications = @'
                                 "foss":  false
                             },
     "WPFInstalljpegview":  {
-                               "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                               "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                "choco":  "jpegview",
                                "content":  "JPEG View",
                                "description":  "JPEGView is a lean, fast and highly configurable viewer/editor for JPEG, BMP, PNG, WEBP, TGA, GIF, JXL, HEIC, HEIF, AVIF, and TIFF images with a minimal GUI.",
@@ -13978,7 +13978,7 @@ $sync.configs.applications = @'
                                "foss":  true
                            },
     "WPFInstalljoplin":  {
-                             "category":  "ÇáãÓÊäÏÇÊ",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "choco":  "joplin",
                              "content":  "Joplin",
                              "description":  "Joplin is an open-source note-taking and to-do application with synchronization capabilities.",
@@ -13987,7 +13987,7 @@ $sync.configs.applications = @'
                              "foss":  true
                          },
     "WPFInstallkeepassxc":  {
-                                "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                                "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                 "choco":  "keepassxc",
                                 "content":  "KeePassXC",
                                 "description":  "KeePassXC is a modern, secure, and open-source password manager that stores and manages your most sensitive information. You can run KeePassXC on Windows, macOS, and Linux systems. KeePassXC is for people with extremely high demands of secure personal data management. It saves many different types of information, such as usernames, passwords, URLs, attachments, and notes in an offline, encrypted file that can be stored in any location, including private and public cloud solutions. For easy identification and management, user-defined titles and icons can be specified for entries. In addition, entries are sorted into customizable groups. An integrated search function allows you to use advanced patterns to easily find any entry in your database. A customizable, fast, and easy-to-use password generator utility allows you to create passwords with any combination of characters or easy to remember passphrases.",
@@ -13996,7 +13996,7 @@ $sync.configs.applications = @'
                                 "foss":  true
                             },
     "WPFInstallklite":  {
-                            "category":  "ÃÏæÇÊ ÇáæÓÇÆØ",
+                            "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                             "choco":  "k-litecodecpack-standard",
                             "content":  "K-Lite Codec Standard",
                             "description":  "K-Lite Codec Pack Standard is a collection of audio and video codecs and related tools, providing essential components for media playback.",
@@ -14005,7 +14005,7 @@ $sync.configs.applications = @'
                             "foss":  false
                         },
     "WPFInstallkodi":  {
-                           "category":  "ÃÏæÇÊ ÇáÇÓÊÖÇÝÉ ÇáÐÇÊíÉ",
+                           "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                            "choco":  "kodi",
                            "content":  "Kodi Media Center",
                            "description":  "Kodi is an open-source media center application that allows you to play and view most videos, music, podcasts, and other digital media files.",
@@ -14014,7 +14014,7 @@ $sync.configs.applications = @'
                            "foss":  true
                        },
     "WPFInstalllazygit":  {
-                              "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "choco":  "lazygit",
                               "content":  "Lazygit",
                               "description":  "Simple terminal UI for git commands.",
@@ -14023,7 +14023,7 @@ $sync.configs.applications = @'
                               "foss":  true
                           },
     "WPFInstalllibreoffice":  {
-                                  "category":  "ÇáãÓÊäÏÇÊ",
+                                  "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                   "choco":  "libreoffice-fresh",
                                   "content":  "LibreOffice",
                                   "description":  "LibreOffice is a powerful and free office suite, compatible with other major office suites.",
@@ -14032,7 +14032,7 @@ $sync.configs.applications = @'
                                   "foss":  true
                               },
     "WPFInstalllibrewolf":  {
-                                "category":  "ÇáãÊÕÝÍÇÊ",
+                                "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                 "choco":  "librewolf",
                                 "content":  "LibreWolf",
                                 "description":  "LibreWolf is a privacy-focused web browser based on Firefox, with additional privacy and security enhancements.",
@@ -14041,7 +14041,7 @@ $sync.configs.applications = @'
                                 "foss":  true
                             },
     "WPFInstalllocalsend":  {
-                                "category":  "ÃÏæÇÊ ÇáÇÓÊÖÇÝÉ ÇáÐÇÊíÉ",
+                                "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                 "choco":  "localsend.install",
                                 "content":  "LocalSend",
                                 "description":  "An open-source cross-platform alternative to AirDrop.",
@@ -14050,7 +14050,7 @@ $sync.configs.applications = @'
                                 "foss":  true
                             },
     "WPFInstallmpc-qt":  {
-                             "category":  "ÃÏæÇÊ ÇáæÓÇÆØ",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "choco":  "mpc-qt",
                              "content":  "mpc-qt",
                              "description":  "Media Player Classic Qute Theater",
@@ -14059,7 +14059,7 @@ $sync.configs.applications = @'
                              "foss":  true
                          },
     "WPFInstallmpv":  {
-                          "category":  "ÃÏæÇÊ ÇáæÓÇÆØ",
+                          "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                           "content":  "mpv",
                           "description":  "mpv is a free, open source, and cross-platform media player supporting a wide variety of media formats, codecs, and subtitle types.",
                           "link":  "https://mpv.io/",
@@ -14067,7 +14067,7 @@ $sync.configs.applications = @'
                           "foss":  true
                       },
     "WPFInstallmatrix":  {
-                             "category":  "ÇáÊæÇÕá",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "choco":  "element-desktop",
                              "content":  "Element",
                              "description":  "Element is a client for Matrix; an open network for secure, decentralized communication.",
@@ -14076,7 +14076,7 @@ $sync.configs.applications = @'
                              "foss":  true
                          },
     "WPFInstallminitoolpartitionwizard":  {
-                                              "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                               "choco":  "partitionwizard",
                                               "content":  "MiniTool Partition Wizard",
                                               "description":  "Comprehensive free partition manager that performs advanced operations Windows natively cannot, such as merging partitions, converting file systems, and organizing disk capacity.",
@@ -14085,7 +14085,7 @@ $sync.configs.applications = @'
                                               "foss":  false
                                           },
     "WPFInstallmodrinth":  {
-                               "category":  "ÇáÃáÚÇÈ",
+                               "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                "choco":  "modrinth-app",
                                "content":  "Modrinth App",
                                "description":  "Modrinth App is a desktop application for managing Minecraft mods and modpacks.",
@@ -14094,7 +14094,7 @@ $sync.configs.applications = @'
                                "foss":  true
                            },
     "WPFInstallmoonlight":  {
-                                "category":  "ÃÏæÇÊ ÇáÇÓÊÖÇÝÉ ÇáÐÇÊíÉ",
+                                "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                 "choco":  "moonlight-qt",
                                 "content":  "Moonlight/GameStream Client",
                                 "description":  "Moonlight/GameStream Client allows you to stream PC games to other devices over your local network.",
@@ -14103,7 +14103,7 @@ $sync.configs.applications = @'
                                 "foss":  true
                             },
     "WPFInstallmpchc":  {
-                            "category":  "ÃÏæÇÊ ÇáæÓÇÆØ",
+                            "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                             "choco":  "mpc-hc-clsid2",
                             "content":  "Media Player Classic - Home Cinema",
                             "description":  "Media Player Classic - Home Cinema (MPC-HC) is a free and open-source video and audio player for Windows. MPC-HC is based on the original Guliverkli project and contains many additional features and bug fixes.",
@@ -14112,7 +14112,7 @@ $sync.configs.applications = @'
                             "foss":  true
                         },
     "WPFInstallmsedgeredirect":  {
-                                     "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                                     "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                      "choco":  "msedgeredirect",
                                      "content":  "MSEdgeRedirect",
                                      "description":  "A Tool to Redirect News, Search, Widgets, Weather, and More to your default browser.",
@@ -14121,7 +14121,7 @@ $sync.configs.applications = @'
                                      "foss":  true
                                  },
     "WPFInstallmsiafterburner":  {
-                                     "category":  "ÃÏæÇÊ ÇÍÊÑÇÝíÉ",
+                                     "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                      "choco":  "msiafterburner",
                                      "content":  "MSI Afterburner",
                                      "description":  "MSI Afterburner is a graphics card overclocking utility with advanced features.",
@@ -14130,7 +14130,7 @@ $sync.configs.applications = @'
                                      "foss":  false
                                  },
     "WPFInstallmullvadvpn":  {
-                                 "category":  "ÃÏæÇÊ ÇÍÊÑÇÝíÉ",
+                                 "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                  "choco":  "mullvad-app",
                                  "content":  "Mullvad VPN",
                                  "description":  "This is the VPN client software for the Mullvad VPN service.",
@@ -14139,7 +14139,7 @@ $sync.configs.applications = @'
                                  "foss":  true
                              },
     "WPFInstallmullvadbrowser":  {
-                                     "category":  "ÇáãÊÕÝÍÇÊ",
+                                     "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                      "choco":  "na",
                                      "content":  "Mullvad Browser",
                                      "description":  "Mullvad Browser is a privacy-focused web browser, developed in partnership with the Tor Project.",
@@ -14148,7 +14148,7 @@ $sync.configs.applications = @'
                                      "foss":  true
                                  },
     "WPFInstallnomacs":  {
-                             "category":  "ÃÏæÇÊ ÇáæÓÇÆØ",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "choco":  "nomacs",
                              "content":  "nomacs",
                              "description":  "nomacs is a free, open-source image viewer, which supports multiple platforms. You can use it for viewing all common image formats, including RAW and .psd images.",
@@ -14157,7 +14157,7 @@ $sync.configs.applications = @'
                              "foss":  true
                          },
     "WPFInstallnanazip":  {
-                              "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "choco":  "nanazip",
                               "content":  "NanaZip",
                               "description":  "NanaZip is a fast and efficient file compression and decompression tool.",
@@ -14166,7 +14166,7 @@ $sync.configs.applications = @'
                               "foss":  true
                           },
     "WPFInstallnetbird":  {
-                              "category":  "ÃÏæÇÊ ÇáÇÓÊÖÇÝÉ ÇáÐÇÊíÉ",
+                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "choco":  "netbird",
                               "content":  "NetBird",
                               "description":  "NetBird is an open-source alternative comparable to TailScale that can be connected to a self-hosted server.",
@@ -14175,16 +14175,16 @@ $sync.configs.applications = @'
                               "foss":  true
                           },
     "WPFInstalltailscale":  {
-                                "category":  "ÃÏæÇÊ ÇÍÊÑÇÝíÉ",
+                                "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                 "choco":  "tailscale",
                                 "content":  "Tailscale",
-                                "description":  "The Tailscale client allows you to connect all your devices using WireGuard®, without the hassle. Tailscale makes it as easy as installing an app and signing in.",
+                                "description":  "The Tailscale client allows you to connect all your devices using WireGuardï¿½, without the hassle. Tailscale makes it as easy as installing an app and signing in.",
                                 "link":  "https://tailscale.com/",
                                 "winget":  "Tailscale.Tailscale",
                                 "foss":  false
                             },
     "WPFInstallnaps2":  {
-                            "category":  "ÇáãÓÊäÏÇÊ",
+                            "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                             "choco":  "naps2",
                             "content":  "NAPS2 (Scanner)",
                             "description":  "NAPS2 is a document scanning application that simplifies the process of creating electronic documents.",
@@ -14193,7 +14193,7 @@ $sync.configs.applications = @'
                             "foss":  true
                         },
     "WPFInstallneovim":  {
-                             "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "choco":  "neovim",
                              "content":  "Neovim",
                              "description":  "Neovim is a highly extensible text editor and an improvement over the original Vim editor.",
@@ -14202,7 +14202,7 @@ $sync.configs.applications = @'
                              "foss":  true
                          },
     "WPFInstallnextclouddesktop":  {
-                                       "category":  "ÃÏæÇÊ ÇáÇÓÊÖÇÝÉ ÇáÐÇÊíÉ",
+                                       "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                        "choco":  "nextcloud-client",
                                        "content":  "Nextcloud Desktop",
                                        "description":  "Nextcloud Desktop is the official desktop client for the Nextcloud file synchronization and sharing platform.",
@@ -14211,7 +14211,7 @@ $sync.configs.applications = @'
                                        "foss":  true
                                    },
     "WPFInstallnmap":  {
-                           "category":  "ÃÏæÇÊ ÇÍÊÑÇÝíÉ",
+                           "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                            "choco":  "nmap",
                            "content":  "Nmap",
                            "description":  "Nmap (Network Mapper) is an open-source tool for network exploration and security auditing. It discovers devices on a network and provides information about their ports and services.",
@@ -14220,7 +14220,7 @@ $sync.configs.applications = @'
                            "foss":  true
                        },
     "WPFInstallnodejs":  {
-                             "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "choco":  "nodejs",
                              "content":  "NodeJS",
                              "description":  "NodeJS is a JavaScript runtime built on Chrome\u0027s V8 JavaScript engine for building server-side and networking applications.",
@@ -14229,7 +14229,7 @@ $sync.configs.applications = @'
                              "foss":  true
                          },
     "WPFInstallnodejslts":  {
-                                "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                                "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                 "choco":  "nodejs-lts",
                                 "content":  "NodeJS LTS",
                                 "description":  "NodeJS LTS provides Long-Term Support releases for stable and reliable server-side JavaScript development.",
@@ -14238,7 +14238,7 @@ $sync.configs.applications = @'
                                 "foss":  true
                             },
     "WPFInstallpnpm":  {
-                           "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                           "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                            "content":  "pnpm",
                            "description":  "pnpm is a fast and disk space efficient package manager for JavaScript and Node.js applications.",
                            "link":  "https://pnpm.io/",
@@ -14246,7 +14246,7 @@ $sync.configs.applications = @'
                            "foss":  true
                        },
     "WPFInstallnotepadplus":  {
-                                  "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                                  "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                   "choco":  "notepadplusplus",
                                   "content":  "Notepad++",
                                   "description":  "Notepad++ is a free, open-source code editor and Notepad replacement with support for multiple languages.",
@@ -14255,7 +14255,7 @@ $sync.configs.applications = @'
                                   "foss":  true
                               },
     "WPFInstallnuget":  {
-                            "category":  "ÃÏæÇÊ ãÇíßÑæÓæÝÊ",
+                            "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                             "choco":  "nuget.commandline",
                             "content":  "NuGet",
                             "description":  "NuGet is a package manager for the .NET framework, enabling developers to manage and share libraries in their .NET applications.",
@@ -14264,7 +14264,7 @@ $sync.configs.applications = @'
                             "foss":  true
                         },
     "WPFInstallnvclean":  {
-                              "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "choco":  "na",
                               "content":  "NVCleanstall",
                               "description":  "NVCleanstall is a tool designed to customize NVIDIA driver installations, allowing advanced users to control more aspects of the installation process.",
@@ -14273,7 +14273,7 @@ $sync.configs.applications = @'
                               "foss":  false
                           },
     "WPFInstallobs":  {
-                          "category":  "ÃÏæÇÊ ÇáæÓÇÆØ",
+                          "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                           "choco":  "obs-studio",
                           "content":  "OBS Studio",
                           "description":  "OBS Studio is a free and open-source software for video recording and live streaming. It supports real-time video/audio capturing and mixing, making it popular among content creators.",
@@ -14282,7 +14282,7 @@ $sync.configs.applications = @'
                           "foss":  true
                       },
     "WPFInstallobsidian":  {
-                               "category":  "ÇáãÓÊäÏÇÊ",
+                               "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                "choco":  "obsidian",
                                "content":  "Obsidian",
                                "description":  "Obsidian is a powerful note-taking and knowledge management application.",
@@ -14291,7 +14291,7 @@ $sync.configs.applications = @'
                                "foss":  false
                            },
     "WPFInstallokular":  {
-                             "category":  "ÇáãÓÊäÏÇÊ",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "choco":  "okular",
                              "content":  "Okular",
                              "description":  "Okular is a versatile document viewer with advanced features.",
@@ -14300,7 +14300,7 @@ $sync.configs.applications = @'
                              "foss":  true
                          },
     "WPFInstallonedrive":  {
-                               "category":  "ÃÏæÇÊ ãÇíßÑæÓæÝÊ",
+                               "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                "choco":  "onedrive",
                                "content":  "OneDrive",
                                "description":  "OneDrive is a cloud storage service provided by Microsoft, allowing users to store and share files securely across devices.",
@@ -14309,7 +14309,7 @@ $sync.configs.applications = @'
                                "foss":  false
                            },
     "WPFInstallonlyoffice":  {
-                                 "category":  "ÇáãÓÊäÏÇÊ",
+                                 "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                  "choco":  "onlyoffice",
                                  "content":  "ONLYOFFICE Desktop",
                                  "description":  "ONLYOFFICE Desktop is a comprehensive office suite for document editing and collaboration.",
@@ -14318,7 +14318,7 @@ $sync.configs.applications = @'
                                  "foss":  true
                              },
     "WPFInstallOPAutoClicker":  {
-                                    "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                                    "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                     "choco":  "autoclicker",
                                     "content":  "OPAutoClicker",
                                     "description":  "A full-fledged autoclicker with two modes of autoclicking, at your dynamic cursor location or at a prespecified location.",
@@ -14327,7 +14327,7 @@ $sync.configs.applications = @'
                                     "foss":  false
                                 },
     "WPFInstallopencode":  {
-                               "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                               "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                "choco":  "opencode",
                                "content":  "OpenCode",
                                "description":  "OpenCode is an open-source AI coding agent built for the terminal. It is provider-agnostic and supports local and hosted AI models.",
@@ -14336,7 +14336,7 @@ $sync.configs.applications = @'
                                "foss":  true
                            },
     "WPFInstallopenrgb":  {
-                              "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "choco":  "openrgb",
                               "content":  "OpenRGB",
                               "description":  "OpenRGB is an open-source RGB lighting control software designed to manage and control RGB lighting for various components and peripherals.",
@@ -14345,7 +14345,7 @@ $sync.configs.applications = @'
                               "foss":  true
                           },
     "WPFInstallOpenVPN":  {
-                              "category":  "ÃÏæÇÊ ÇÍÊÑÇÝíÉ",
+                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "choco":  "openvpn-connect",
                               "content":  "OpenVPN Connect",
                               "description":  "OpenVPN Connect is a VPN client that allows you to connect securely to a VPN server. It provides a secure and encrypted connection for protecting your online privacy.",
@@ -14354,7 +14354,7 @@ $sync.configs.applications = @'
                               "foss":  false
                           },
     "WPFInstallOVirtualBox":  {
-                                  "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                                  "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                   "choco":  "virtualbox",
                                   "content":  "Oracle VirtualBox",
                                   "description":  "Oracle VirtualBox is a powerful and free open-source virtualization tool for x86 and AMD64/Intel64 architectures.",
@@ -14363,7 +14363,7 @@ $sync.configs.applications = @'
                                   "foss":  true
                               },
     "WPFInstallpolicyplus":  {
-                                 "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                                 "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                  "choco":  "na",
                                  "content":  "Policy Plus",
                                  "description":  "Local Group Policy Editor plus more, for all Windows editions.",
@@ -14372,7 +14372,7 @@ $sync.configs.applications = @'
                                  "foss":  true
                              },
     "WPFInstallprocessexplorer":  {
-                                      "category":  "ÃÏæÇÊ ãÇíßÑæÓæÝÊ",
+                                      "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                       "choco":  "procexp",
                                       "content":  "Process Explorer",
                                       "description":  "Process Explorer is a task manager and system monitor.",
@@ -14381,7 +14381,7 @@ $sync.configs.applications = @'
                                       "foss":  false
                                   },
     "WPFInstallPaintdotnet":  {
-                                  "category":  "ÃÏæÇÊ ÇáæÓÇÆØ",
+                                  "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                   "choco":  "paint.net",
                                   "content":  "Paint.NET",
                                   "description":  "Paint.NET is a free image and photo editing software for Windows. It features an intuitive user interface and supports a wide range of powerful editing tools.",
@@ -14390,7 +14390,7 @@ $sync.configs.applications = @'
                                   "foss":  false
                               },
     "WPFInstallparsec":  {
-                             "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "choco":  "parsec",
                              "content":  "Parsec",
                              "description":  "Parsec is a low-latency, high-quality remote desktop sharing application for collaborating and gaming across devices.",
@@ -14399,7 +14399,7 @@ $sync.configs.applications = @'
                              "foss":  false
                          },
     "WPFInstallpeazip":  {
-                             "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "choco":  "peazip",
                              "content":  "PeaZip",
                              "description":  "PeaZip is a free, open-source file archiver utility that supports multiple archive formats and provides encryption features.",
@@ -14408,7 +14408,7 @@ $sync.configs.applications = @'
                              "foss":  true
                          },
     "WPFInstallpdf-xchange":  {
-                                  "category":  "ÇáãÓÊäÏÇÊ",
+                                  "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                   "choco":  "pdfxchangeeditor",
                                   "content":  "PDF-XChange Editor",
                                   "description":  "A comprehensive Windows-based software suite and editor for creating, viewing, editing, annotating, and signing PDF files.",
@@ -14417,7 +14417,7 @@ $sync.configs.applications = @'
                                   "foss":  false
                               },
     "WPFInstallpdf24creator":  {
-                                   "category":  "ÇáãÓÊäÏÇÊ",
+                                   "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                    "choco":  "pdf24",
                                    "content":  "PDF24 Creator",
                                    "description":  "Free and easy-to-use online/desktop PDF tools that make you more productive",
@@ -14426,7 +14426,7 @@ $sync.configs.applications = @'
                                    "foss":  false
                                },
     "WPFInstallpdfgear":  {
-                              "category":  "ÇáãÓÊäÏÇÊ",
+                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "choco":  "pdfgear",
                               "content":  "PDFgear",
                               "description":  "PDFgear is a piece of full-featured PDF management software for Windows, macOS, and mobile, and it\u0027s completely free to use.",
@@ -14435,7 +14435,7 @@ $sync.configs.applications = @'
                               "foss":  false
                           },
     "WPFInstallpdfsam":  {
-                             "category":  "ÇáãÓÊäÏÇÊ",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "choco":  "pdfsam",
                              "content":  "PDFsam Basic",
                              "description":  "PDFsam Basic is a free and open-source tool for splitting, merging, and rotating PDF files.",
@@ -14444,7 +14444,7 @@ $sync.configs.applications = @'
                              "foss":  true
                          },
     "WPFInstallplaynite":  {
-                               "category":  "ÇáÃáÚÇÈ",
+                               "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                "choco":  "playnite",
                                "content":  "Playnite",
                                "description":  "Playnite is an open-source video game library manager with one simple goal: To provide a unified interface for all of your games.",
@@ -14453,7 +14453,7 @@ $sync.configs.applications = @'
                                "foss":  true
                            },
     "WPFInstallplex":  {
-                           "category":  "ÃÏæÇÊ ÇáÇÓÊÖÇÝÉ ÇáÐÇÊíÉ",
+                           "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                            "choco":  "plexmediaserver",
                            "content":  "Plex Media Server",
                            "description":  "Plex Media Server is a media server software that allows you to organize and stream your media library. It supports various media formats and offers a wide range of features.",
@@ -14462,7 +14462,7 @@ $sync.configs.applications = @'
                            "foss":  false
                        },
     "WPFInstallplexdesktop":  {
-                                  "category":  "ÃÏæÇÊ ÇáÇÓÊÖÇÝÉ ÇáÐÇÊíÉ",
+                                  "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                   "choco":  "plex",
                                   "content":  "Plex Desktop",
                                   "description":  "Plex Desktop for Windows is the front end for Plex Media Server.",
@@ -14471,7 +14471,7 @@ $sync.configs.applications = @'
                                   "foss":  false
                               },
     "WPFInstallposh":  {
-                           "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                           "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                            "choco":  "oh-my-posh",
                            "content":  "Oh My Posh (Prompt)",
                            "description":  "Oh My Posh is a cross-platform prompt theme engine for any shell.",
@@ -14480,7 +14480,7 @@ $sync.configs.applications = @'
                            "foss":  true
                        },
     "WPFInstallpostman":  {
-                              "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "choco":  "postman",
                               "content":  "Postman",
                               "description":  "Postman is an API platform and desktop client for designing, testing, documenting, and collaborating on APIs.",
@@ -14489,7 +14489,7 @@ $sync.configs.applications = @'
                               "foss":  false
                           },
     "WPFInstallpowershell":  {
-                                 "category":  "ÃÏæÇÊ ãÇíßÑæÓæÝÊ",
+                                 "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                  "choco":  "powershell-core",
                                  "content":  "PowerShell",
                                  "description":  "PowerShell is a task automation framework and scripting language designed for system administrators, offering powerful command-line capabilities.",
@@ -14498,7 +14498,7 @@ $sync.configs.applications = @'
                                  "foss":  true
                              },
     "WPFInstallpowertoys":  {
-                                "category":  "ÃÏæÇÊ ãÇíßÑæÓæÝÊ",
+                                "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                 "choco":  "powertoys",
                                 "content":  "PowerToys",
                                 "description":  "PowerToys is a set of utilities for power users to enhance productivity, featuring tools like FancyZones, PowerRename, and more.",
@@ -14507,7 +14507,7 @@ $sync.configs.applications = @'
                                 "foss":  true
                             },
     "WPFInstallprismlauncher":  {
-                                    "category":  "ÇáÃáÚÇÈ",
+                                    "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                     "choco":  "prismlauncher",
                                     "content":  "Prism Launcher",
                                     "description":  "Prism Launcher is an open-source Minecraft launcher with the ability to manage multiple instances, accounts, and mods.",
@@ -14516,7 +14516,7 @@ $sync.configs.applications = @'
                                     "foss":  true
                                 },
     "WPFInstallprocesslasso":  {
-                                   "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                                   "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                    "choco":  "plasso",
                                    "content":  "Process Lasso",
                                    "description":  "Process Lasso is a system optimization and automation tool that improves system responsiveness and stability by adjusting process priorities and CPU affinities.",
@@ -14525,7 +14525,7 @@ $sync.configs.applications = @'
                                    "foss":  false
                                },
     "WPFInstallprotonauth":  {
-                                 "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                                 "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                  "choco":  "protonauth",
                                  "content":  "Proton Authenticator",
                                  "description":  "2FA app from Proton to securely sync and backup 2FA codes.",
@@ -14534,7 +14534,7 @@ $sync.configs.applications = @'
                                  "foss":  true
                              },
     "WPFInstallprotonmail":  {
-                                 "category":  "ÇáÊæÇÕá",
+                                 "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                  "choco":  "protonmail",
                                  "content":  "Proton Mail",
                                  "description":  "Proton Mail is an end-to-end encrypted email service by Proton, protecting your privacy with zero-access encryption.",
@@ -14543,7 +14543,7 @@ $sync.configs.applications = @'
                                  "foss":  true
                              },
     "WPFInstallprotondrive":  {
-                                  "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                                  "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                   "choco":  "protondrive",
                                   "content":  "Proton Drive",
                                   "description":  "Proton Drive is an end-to-end encrypted Swiss vault for your files that protects your data.",
@@ -14552,7 +14552,7 @@ $sync.configs.applications = @'
                                   "foss":  true
                               },
     "WPFInstallprotonpass":  {
-                                 "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                                 "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                  "choco":  "protonpass",
                                  "content":  "Proton Pass",
                                  "description":  "Proton Pass is a cloud-based password manager with end-to-end encryption and unique email aliases.",
@@ -14561,7 +14561,7 @@ $sync.configs.applications = @'
                                  "foss":  true
                              },
     "WPFInstallprotonvpn":  {
-                                "category":  "ÃÏæÇÊ ÇÍÊÑÇÝíÉ",
+                                "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                 "choco":  "protonvpn",
                                 "content":  "Proton VPN",
                                 "description":  "Proton VPN is a no-logs VPN service that protects your privacy online with features like Secure Core and Tor over VPN.",
@@ -14570,7 +14570,7 @@ $sync.configs.applications = @'
                                 "foss":  true
                             },
     "WPFInstallprocessmonitor":  {
-                                     "category":  "ÃÏæÇÊ ãÇíßÑæÓæÝÊ",
+                                     "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                      "choco":  "procmon",
                                      "content":  "Process Monitor",
                                      "description":  "SysInternals Process Monitor is an advanced monitoring tool that shows real-time file system, registry, and process/thread activity.",
@@ -14579,7 +14579,7 @@ $sync.configs.applications = @'
                                      "foss":  false
                                  },
     "WPFInstallpstools":  {
-                              "category":  "ÃÏæÇÊ ãÇíßÑæÓæÝÊ",
+                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "choco":  "pstools",
                               "content":  "PsTools",
                               "description":  "Microsoft Sysinternals PsTools provides utilities for managing local and remote Windows systems and monitoring processes. PsExec can run processes under the SYSTEM account when the user has local administrative rights on the target system.",
@@ -14588,7 +14588,7 @@ $sync.configs.applications = @'
                               "foss":  false
                           },
     "WPFInstallputty":  {
-                            "category":  "ÃÏæÇÊ ÇÍÊÑÇÝíÉ",
+                            "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                             "choco":  "putty",
                             "content":  "PuTTY",
                             "description":  "PuTTY is a free and open-source terminal emulator, serial console, and network file transfer application. It supports various network protocols such as SSH, Telnet, and SCP.",
@@ -14597,7 +14597,7 @@ $sync.configs.applications = @'
                             "foss":  true
                         },
     "WPFInstallpython3":  {
-                              "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "choco":  "python",
                               "content":  "Python3",
                               "description":  "Python is a versatile programming language used for web development, data analysis, artificial intelligence, and more.",
@@ -14606,7 +14606,7 @@ $sync.configs.applications = @'
                               "foss":  true
                           },
     "WPFInstallqbittorrent":  {
-                                  "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                                  "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                   "choco":  "qbittorrent",
                                   "content":  "qBittorrent",
                                   "description":  "qBittorrent is a free and open-source BitTorrent client that aims to provide a feature-rich and lightweight alternative to other torrent clients.",
@@ -14615,7 +14615,7 @@ $sync.configs.applications = @'
                                   "foss":  true
                               },
     "WPFInstallqownnotes":  {
-                                "category":  "ÇáãÓÊäÏÇÊ",
+                                "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                 "choco":  "qownnotes",
                                 "content":  "QOwnNotes",
                                 "description":  "QOwnNotes is a free open-source note-taking app with Nextcloud/ownCloud integration.",
@@ -14624,7 +14624,7 @@ $sync.configs.applications = @'
                                 "foss":  true
                             },
     "WPFInstallqtox":  {
-                           "category":  "ÇáÊæÇÕá",
+                           "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                            "choco":  "qtox",
                            "content":  "QTox",
                            "description":  "QTox is a free and open-source messaging app that prioritizes user privacy and security in its design.",
@@ -14633,7 +14633,7 @@ $sync.configs.applications = @'
                            "foss":  true
                        },
     "WPFInstallrevo":  {
-                           "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                           "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                            "choco":  "revo-uninstaller",
                            "content":  "Revo Uninstaller",
                            "description":  "Revo Uninstaller is an advanced uninstaller tool that helps you remove unwanted software and clean up your system.",
@@ -14642,7 +14642,7 @@ $sync.configs.applications = @'
                            "foss":  false
                        },
     "WPFInstallWiseProgramUninstaller":  {
-                                             "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                              "choco":  "na",
                                              "content":  "Wise Program Uninstaller (WiseCleaner)",
                                              "description":  "Wise Program Uninstaller is the perfect solution for uninstalling Windows programs, allowing you to uninstall applications quickly and completely using its simple and user-friendly interface.",
@@ -14651,7 +14651,7 @@ $sync.configs.applications = @'
                                              "foss":  false
                                          },
     "WPFInstallrufus":  {
-                            "category":  "ÃÏæÇÊ ÇÍÊÑÇÝíÉ",
+                            "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                             "choco":  "rufus",
                             "content":  "Rufus Imager",
                             "description":  "Rufus is a utility that helps format and create bootable USB drives, such as USB keys or pen drives.",
@@ -14660,7 +14660,7 @@ $sync.configs.applications = @'
                             "foss":  true
                         },
     "WPFInstallrustlang":  {
-                               "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                               "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                "choco":  "rust",
                                "content":  "Rust",
                                "description":  "Rust is a programming language designed for safety and performance, particularly focused on systems programming.",
@@ -14669,7 +14669,7 @@ $sync.configs.applications = @'
                                "foss":  true
                            },
     "WPFInstallsdio":  {
-                           "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                           "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                            "choco":  "sdio",
                            "content":  "Snappy Driver Installer Origin",
                            "description":  "Snappy Driver Installer Origin is a free and open-source driver updater with a vast driver database for Windows.",
@@ -14678,7 +14678,7 @@ $sync.configs.applications = @'
                            "foss":  true
                        },
     "WPFInstallsharex":  {
-                             "category":  "ÃÏæÇÊ ÇáæÓÇÆØ",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "choco":  "sharex",
                              "content":  "ShareX (Screenshots)",
                              "description":  "ShareX is a free and open-source screen capture and file sharing tool. It supports various capture methods and offers advanced features for editing and sharing screenshots.",
@@ -14687,7 +14687,7 @@ $sync.configs.applications = @'
                              "foss":  true
                          },
     "WPFInstallnilesoftShell":  {
-                                    "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                                    "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                     "choco":  "nilesoft-shell",
                                     "content":  "Nilesoft Shell",
                                     "description":  "Shell is an expanded context menu tool that adds extra functionality and customization options to the Windows context menu.",
@@ -14696,7 +14696,7 @@ $sync.configs.applications = @'
                                     "foss":  false
                                 },
     "WPFInstallsysteminformer":  {
-                                     "category":  "ÃÏæÇÊ ÇÍÊÑÇÝíÉ",
+                                     "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                      "choco":  "systeminformer",
                                      "content":  "System Informer",
                                      "description":  "A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware.",
@@ -14705,7 +14705,7 @@ $sync.configs.applications = @'
                                      "foss":  true
                                  },
     "WPFInstallsignal":  {
-                             "category":  "ÇáÊæÇÕá",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "choco":  "signal",
                              "content":  "Signal",
                              "description":  "Signal is a privacy-focused messaging app that offers end-to-end encryption for secure and private communication.",
@@ -14714,7 +14714,7 @@ $sync.configs.applications = @'
                              "foss":  true
                          },
     "WPFInstallsignalrgb":  {
-                                "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                                "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                 "choco":  "na",
                                 "content":  "SignalRGB",
                                 "description":  "SignalRGB lets you control and sync your favorite RGB devices with one free application.",
@@ -14723,7 +14723,7 @@ $sync.configs.applications = @'
                                 "foss":  false
                             },
     "WPFInstallsimplenote":  {
-                                 "category":  "ÇáãÓÊäÏÇÊ",
+                                 "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                  "choco":  "simplenote",
                                  "content":  "Simplenote",
                                  "description":  "Simplenote is an easy way to keep notes, lists, ideas and more.",
@@ -14732,7 +14732,7 @@ $sync.configs.applications = @'
                                  "foss":  true
                              },
     "WPFInstallsimplewall":  {
-                                 "category":  "ÃÏæÇÊ ÇÍÊÑÇÝíÉ",
+                                 "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                  "choco":  "simplewall",
                                  "content":  "Simplewall",
                                  "description":  "Simplewall is a free and open-source firewall application for Windows. It allows users to control and manage the inbound and outbound network traffic of applications.",
@@ -14741,7 +14741,7 @@ $sync.configs.applications = @'
                                  "foss":  true
                              },
     "WPFInstallslack":  {
-                            "category":  "ÇáÊæÇÕá",
+                            "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                             "choco":  "slack",
                             "content":  "Slack",
                             "description":  "Slack is a collaboration hub that connects teams and facilitates communication through channels, messaging, and file sharing.",
@@ -14750,7 +14750,7 @@ $sync.configs.applications = @'
                             "foss":  false
                         },
     "WPFInstallstartallback":  {
-                                   "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                                   "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                    "choco":  "StartAllBack",
                                    "content":  "StartAllBack",
                                    "description":  "StartAllBack restores and improves Windows taskbar, Start menu, File Explorer, and shell UI behavior.",
@@ -14759,7 +14759,7 @@ $sync.configs.applications = @'
                                    "foss":  false
                                },
     "WPFInstallstarship":  {
-                               "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                               "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                "choco":  "starship",
                                "content":  "Starship (Shell Prompt)",
                                "description":  "Starship is a fast, customizable, cross-platform prompt for PowerShell and other shells.",
@@ -14768,7 +14768,7 @@ $sync.configs.applications = @'
                                "foss":  true
                            },
     "WPFInstallsteam":  {
-                            "category":  "ÇáÃáÚÇÈ",
+                            "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                             "choco":  "steam-client",
                             "content":  "Steam",
                             "description":  "Steam is a digital distribution platform for purchasing and playing video games, offering multiplayer gaming, video streaming, and more.",
@@ -14777,7 +14777,7 @@ $sync.configs.applications = @'
                             "foss":  false
                         },
     "WPFInstallroblox":  {
-                             "category":  "ÇáÃáÚÇÈ",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "choco":  "na",
                              "content":  "Roblox",
                              "description":  "Roblox is a platform and game creation system that allows users to create and play games developed by the community.",
@@ -14786,7 +14786,7 @@ $sync.configs.applications = @'
                              "foss":  false
                          },
     "WPFInstallsublimetext":  {
-                                  "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                                  "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                   "choco":  "sublimetext4",
                                   "content":  "Sublime Text",
                                   "description":  "Sublime Text is a sophisticated text editor for code, markup, and prose.",
@@ -14795,7 +14795,7 @@ $sync.configs.applications = @'
                                   "foss":  false
                               },
     "WPFInstallsumatra":  {
-                              "category":  "ÇáãÓÊäÏÇÊ",
+                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "choco":  "sumatrapdf",
                               "content":  "Sumatra PDF",
                               "description":  "Sumatra PDF is a lightweight and fast PDF viewer with minimalistic design.",
@@ -14804,7 +14804,7 @@ $sync.configs.applications = @'
                               "foss":  true
                           },
     "WPFInstallsunshine":  {
-                               "category":  "ÃÏæÇÊ ÇáÇÓÊÖÇÝÉ ÇáÐÇÊíÉ",
+                               "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                "choco":  "sunshine",
                                "content":  "Sunshine/GameStream Server",
                                "description":  "Sunshine is a GameStream server that allows you to remotely play PC games on Android devices, offering low-latency streaming.",
@@ -14813,7 +14813,7 @@ $sync.configs.applications = @'
                                "foss":  true
                            },
     "WPFInstallsynctrayzor":  {
-                                  "category":  "ÃÏæÇÊ ÇáÇÓÊÖÇÝÉ ÇáÐÇÊíÉ",
+                                  "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                   "choco":  "synctrayzor",
                                   "content":  "SyncTrayzor",
                                   "description":  "SyncTrayzor is a Windows tray utility that bundles and wraps Syncthing, making it behave like a native application to easily manage and monitor file synchronization.",
@@ -14821,7 +14821,7 @@ $sync.configs.applications = @'
                                   "winget":  "GermanCoding.SyncTrayzor"
                               },
     "WPFInstallsyncthing":  {
-                                "category":  "ÃÏæÇÊ ÇáÇÓÊÖÇÝÉ ÇáÐÇÊíÉ",
+                                "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                 "choco":  "syncthing",
                                 "content":  "Syncthing (CLI / Web UI)",
                                 "description":  "Syncthing is a decentralized, peer-to-peer file synchronization tool that securely syncs files directly across devices without cloud servers, managed via a local web interface.",
@@ -14830,7 +14830,7 @@ $sync.configs.applications = @'
                                 "foss":  true
                             },
     "WPFInstalltcpview":  {
-                              "category":  "ÃÏæÇÊ ãÇíßÑæÓæÝÊ",
+                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "choco":  "tcpview",
                               "content":  "TCPView",
                               "description":  "SysInternals TCPView is a network monitoring tool that displays a detailed list of all TCP and UDP endpoints on your system.",
@@ -14839,7 +14839,7 @@ $sync.configs.applications = @'
                               "foss":  false
                           },
     "WPFInstallteams":  {
-                            "category":  "ÇáÊæÇÕá",
+                            "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                             "choco":  "microsoft-teams",
                             "content":  "Teams",
                             "description":  "Microsoft Teams is a collaboration platform that integrates with Office 365 and offers chat, video conferencing, file sharing, and more.",
@@ -14848,7 +14848,7 @@ $sync.configs.applications = @'
                             "foss":  false
                         },
     "WPFInstallteamviewer":  {
-                                 "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                                 "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                  "choco":  "teamviewer",
                                  "content":  "TeamViewer",
                                  "description":  "TeamViewer is a popular remote access and support software that allows you to connect to and control remote devices.",
@@ -14857,7 +14857,7 @@ $sync.configs.applications = @'
                                  "foss":  false
                              },
     "WPFInstallteamspeak3":  {
-                                 "category":  "ÇáÊæÇÕá",
+                                 "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                  "choco":  "teamspeak",
                                  "content":  "TeamSpeak 3",
                                  "description":  "TEAMSPEAK. YOUR TEAM. YOUR RULES. Use crystal clear sound to communicate with your teammates cross-platform with military-grade security, lag-free performance \u0026 unparalleled reliability and uptime.",
@@ -14866,7 +14866,7 @@ $sync.configs.applications = @'
                                  "foss":  false
                              },
     "WPFInstallteamspeak6":  {
-                                 "category":  "ÇáÊæÇÕá",
+                                 "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                  "choco":  "na",
                                  "content":  "TeamSpeak 6",
                                  "description":  "TEAMSPEAK. YOUR TEAM. YOUR RULES. Use crystal clear sound to communicate with your teammates cross-platform with military-grade security, lag-free performance \u0026 unparalleled reliability and uptime.",
@@ -14875,7 +14875,7 @@ $sync.configs.applications = @'
                                  "foss":  false
                              },
     "WPFInstalltelegram":  {
-                               "category":  "ÇáÊæÇÕá",
+                               "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                "choco":  "telegram",
                                "content":  "Telegram",
                                "description":  "Telegram is a cloud-based instant messaging app known for its security features, speed, and simplicity.",
@@ -14884,7 +14884,7 @@ $sync.configs.applications = @'
                                "foss":  true
                            },
     "WPFInstallterminal":  {
-                               "category":  "ÃÏæÇÊ ãÇíßÑæÓæÝÊ",
+                               "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                "choco":  "microsoft-windows-terminal",
                                "content":  "Windows Terminal",
                                "description":  "Windows Terminal is a modern, fast, and efficient terminal application for command-line users, supporting multiple tabs, panes, and more.",
@@ -14893,7 +14893,7 @@ $sync.configs.applications = @'
                                "foss":  true
                            },
     "WPFInstallthunderbird":  {
-                                  "category":  "ÇáÊæÇÕá",
+                                  "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                   "choco":  "thunderbird",
                                   "content":  "Thunderbird",
                                   "description":  "Mozilla Thunderbird is a free and open-source email client, news client, and chat client with advanced features.",
@@ -14902,7 +14902,7 @@ $sync.configs.applications = @'
                                   "foss":  true
                               },
     "WPFInstallbetterbird":  {
-                                 "category":  "ÇáÊæÇÕá",
+                                 "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                  "choco":  "betterbird",
                                  "content":  "Betterbird",
                                  "description":  "Betterbird is a fork of Mozilla Thunderbird with additional features and bugfixes.",
@@ -14911,7 +14911,7 @@ $sync.configs.applications = @'
                                  "foss":  true
                              },
     "WPFInstalltor":  {
-                          "category":  "ÇáãÊÕÝÍÇÊ",
+                          "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                           "choco":  "tor-browser",
                           "content":  "Tor Browser",
                           "description":  "Tor Browser is designed for anonymous web browsing, utilizing the Tor network to protect user privacy and security.",
@@ -14920,7 +14920,7 @@ $sync.configs.applications = @'
                           "foss":  true
                       },
     "WPFInstalltotalcommander":  {
-                                     "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                                     "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                      "choco":  "TotalCommander",
                                      "content":  "Total Commander",
                                      "description":  "Total Commander is a file manager for Windows that provides a powerful and intuitive interface for file management.",
@@ -14929,7 +14929,7 @@ $sync.configs.applications = @'
                                      "foss":  false
                                  },
     "WPFInstalltreesize":  {
-                               "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                               "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                "choco":  "treesizefree",
                                "content":  "TreeSize Free",
                                "description":  "TreeSize Free is a disk space manager that helps you analyze and visualize the space usage on your drives.",
@@ -14938,7 +14938,7 @@ $sync.configs.applications = @'
                                "foss":  false
                            },
     "WPFInstallttaskbar":  {
-                               "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                               "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                "choco":  "translucenttb",
                                "content":  "TranslucentTB",
                                "description":  "TranslucentTB is a tool that allows you to customize the transparency of the Windows Taskbar.",
@@ -14947,7 +14947,7 @@ $sync.configs.applications = @'
                                "foss":  true
                            },
     "WPFInstallubisoft":  {
-                              "category":  "ÇáÃáÚÇÈ",
+                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "choco":  "ubisoft-connect",
                               "content":  "Ubisoft Connect",
                               "description":  "Ubisoft Connect is Ubisoft\u0027s digital distribution and online gaming service, providing access to Ubisoft\u0027s games and services.",
@@ -14956,7 +14956,7 @@ $sync.configs.applications = @'
                               "foss":  false
                           },
     "WPFInstallungoogled":  {
-                                "category":  "ÇáãÊÕÝÍÇÊ",
+                                "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                 "choco":  "ungoogled-chromium",
                                 "content":  "Ungoogled Chromium",
                                 "description":  "Ungoogled Chromium is a version of Chromium without Google\u0027s integration for enhanced privacy and control.",
@@ -14965,7 +14965,7 @@ $sync.configs.applications = @'
                                 "foss":  true
                             },
     "WPFInstallunity":  {
-                            "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                            "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                             "choco":  "unity-hub",
                             "content":  "Unity Game Engine",
                             "description":  "Unity is a powerful game development platform for creating 2D, 3D, augmented reality, and virtual reality games.",
@@ -14974,7 +14974,7 @@ $sync.configs.applications = @'
                             "foss":  false
                         },
     "WPFInstallvagrant":  {
-                              "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "choco":  "vagrant",
                               "content":  "Vagrant",
                               "description":  "Vagrant builds and manages reproducible virtual machine development environments from declarative configuration.",
@@ -14983,7 +14983,7 @@ $sync.configs.applications = @'
                               "foss":  false
                           },
     "WPFInstalleverything":  {
-                                 "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                                 "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                  "choco":  "everything",
                                  "content":  "Everything",
                                  "description":  "Everything is a search engine that locates files and folders by filename instantly for Windows. Unlike Windows search Everything initially displays every file and folder on your computer (hence the name Everything). You type in a search filter to limit what files and folders are displayed.",
@@ -14992,7 +14992,7 @@ $sync.configs.applications = @'
                                  "foss":  false
                              },
     "WPFInstallvc2015_32":  {
-                                "category":  "ÃÏæÇÊ ãÇíßÑæÓæÝÊ",
+                                "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                 "choco":  "vcredist2015",
                                 "content":  "Visual C++ 2015-2022 32-bit",
                                 "description":  "Visual C++ 2015-2022 32-bit redistributable package installs runtime components of Visual C++ libraries required to run 32-bit applications.",
@@ -15001,7 +15001,7 @@ $sync.configs.applications = @'
                                 "foss":  false
                             },
     "WPFInstallvc2015_64":  {
-                                "category":  "ÃÏæÇÊ ãÇíßÑæÓæÝÊ",
+                                "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                 "choco":  "vcredist2015",
                                 "content":  "Visual C++ 2015-2022 64-bit",
                                 "description":  "Visual C++ 2015-2022 64-bit redistributable package installs runtime components of Visual C++ libraries required to run 64-bit applications.",
@@ -15010,7 +15010,7 @@ $sync.configs.applications = @'
                                 "foss":  false
                             },
     "WPFInstallventoy":  {
-                             "category":  "ÃÏæÇÊ ÇÍÊÑÇÝíÉ",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "choco":  "ventoy",
                              "content":  "Ventoy",
                              "description":  "Ventoy is an open-source tool for creating bootable USB drives. It supports multiple ISO files on a single USB drive, making it a versatile solution for installing operating systems.",
@@ -15019,7 +15019,7 @@ $sync.configs.applications = @'
                              "foss":  true
                          },
     "WPFInstallvesktop":  {
-                              "category":  "ÇáÊæÇÕá",
+                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "choco":  "na",
                               "content":  "Vesktop",
                               "description":  "A cross-platform electron-based desktop app aiming to give you a snappier Discord experience with Vencord pre-installed.",
@@ -15028,7 +15028,7 @@ $sync.configs.applications = @'
                               "foss":  true
                           },
     "WPFInstallviber":  {
-                            "category":  "ÇáÊæÇÕá",
+                            "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                             "choco":  "viber",
                             "content":  "Viber",
                             "description":  "Viber is a free messaging and calling app with features like group chats, video calls, and more.",
@@ -15037,7 +15037,7 @@ $sync.configs.applications = @'
                             "foss":  false
                         },
     "WPFInstallvisualstudio2022":  {
-                                       "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                                       "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                        "choco":  "visualstudio2022community",
                                        "content":  "Visual Studio 2022",
                                        "description":  "Visual Studio 2022 is an integrated development environment (IDE) for building, debugging, and deploying applications.",
@@ -15046,7 +15046,7 @@ $sync.configs.applications = @'
                                        "foss":  false
                                    },
     "WPFInstallvisualstudio2026":  {
-                                       "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                                       "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                        "choco":  "visualstudio2026community",
                                        "content":  "Visual Studio 2026",
                                        "description":  "Visual Studio 2026 is an integrated development environment (IDE) for building, debugging, and deploying applications.",
@@ -15055,7 +15055,7 @@ $sync.configs.applications = @'
                                        "foss":  false
                                    },
     "WPFInstallvivaldi":  {
-                              "category":  "ÇáãÊÕÝÍÇÊ",
+                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "choco":  "vivaldi",
                               "content":  "Vivaldi",
                               "description":  "Vivaldi is a highly customizable web browser with a focus on user personalization and productivity features.",
@@ -15064,7 +15064,7 @@ $sync.configs.applications = @'
                               "foss":  false
                           },
     "WPFInstallvlc":  {
-                          "category":  "ÃÏæÇÊ ÇáæÓÇÆØ",
+                          "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                           "choco":  "vlc",
                           "content":  "VLC (Video Player)",
                           "description":  "VLC Media Player is a free and open-source multimedia player that supports a wide range of audio and video formats. It is known for its versatility and cross-platform compatibility.",
@@ -15073,7 +15073,7 @@ $sync.configs.applications = @'
                           "foss":  true
                       },
     "WPFInstallvrdesktopstreamer":  {
-                                        "category":  "ÇáÃáÚÇÈ",
+                                        "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                         "choco":  "na",
                                         "content":  "Virtual Desktop Streamer",
                                         "description":  "Virtual Desktop Streamer is a tool that allows you to stream your desktop screen to VR devices.",
@@ -15082,7 +15082,7 @@ $sync.configs.applications = @'
                                         "foss":  false
                                     },
     "WPFInstallvscode":  {
-                             "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "choco":  "vscode",
                              "content":  "VS Code",
                              "description":  "Visual Studio Code is a free, open-source code editor with support for multiple programming languages.",
@@ -15091,7 +15091,7 @@ $sync.configs.applications = @'
                              "foss":  true
                          },
     "WPFInstallvscodium":  {
-                               "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                               "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                "choco":  "vscodium",
                                "content":  "VS Codium",
                                "description":  "VSCodium is a community-driven, freely-licensed binary distribution of Microsoft\u0027s VS Code.",
@@ -15100,7 +15100,7 @@ $sync.configs.applications = @'
                                "foss":  true
                            },
     "WPFInstallwaterfox":  {
-                               "category":  "ÇáãÊÕÝÍÇÊ",
+                               "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                "choco":  "waterfox",
                                "content":  "Waterfox",
                                "description":  "Waterfox is a fast, privacy-focused web browser based on Firefox, designed to preserve user choice and privacy.",
@@ -15109,7 +15109,7 @@ $sync.configs.applications = @'
                                "foss":  true
                            },
     "WPFInstallwhatsapp":  {
-                               "category":  "ÇáÊæÇÕá",
+                               "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                "choco":  "na",
                                "content":  "WhatsApp Desktop",
                                "description":  "WhatsApp Desktop is the official Windows desktop messaging app from Meta, distributed through the Microsoft Store.",
@@ -15118,7 +15118,7 @@ $sync.configs.applications = @'
                                "foss":  false
                            },
     "WPFInstallwingetui":  {
-                               "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                               "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                "choco":  "wingetui",
                                "content":  "UniGetUI",
                                "description":  "UniGetUI is a GUI for WinGet, Chocolatey, and other Windows CLI package managers.",
@@ -15127,7 +15127,7 @@ $sync.configs.applications = @'
                                "foss":  true
                            },
     "WPFInstallwinrar":  {
-                             "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "choco":  "winrar",
                              "content":  "WinRAR",
                              "description":  "WinRAR is a powerful archive manager that allows you to create, manage, and extract compressed files.",
@@ -15136,7 +15136,7 @@ $sync.configs.applications = @'
                              "foss":  false
                          },
     "WPFInstallwinscp":  {
-                             "category":  "ÃÏæÇÊ ÇÍÊÑÇÝíÉ",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "choco":  "winscp",
                              "content":  "WinSCP",
                              "description":  "WinSCP is a popular open-source SFTP, FTP, and SCP client for Windows. It allows secure file transfers between a local and a remote computer.",
@@ -15145,7 +15145,7 @@ $sync.configs.applications = @'
                              "foss":  true
                          },
     "WPFInstallwireguard":  {
-                                "category":  "ÃÏæÇÊ ÇÍÊÑÇÝíÉ",
+                                "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                 "choco":  "wireguard",
                                 "content":  "WireGuard",
                                 "description":  "WireGuard is a fast and modern VPN (Virtual Private Network) protocol. It aims to be simpler and more efficient than other VPN protocols, providing secure and reliable connections.",
@@ -15154,7 +15154,7 @@ $sync.configs.applications = @'
                                 "foss":  true
                             },
     "WPFInstallwireshark":  {
-                                "category":  "ÃÏæÇÊ ÇÍÊÑÇÝíÉ",
+                                "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                 "choco":  "wireshark",
                                 "content":  "Wireshark",
                                 "description":  "Wireshark is a widely-used open-source network protocol analyzer. It allows users to capture and analyze network traffic in real-time, providing detailed insights into network activities.",
@@ -15163,7 +15163,7 @@ $sync.configs.applications = @'
                                 "foss":  true
                             },
     "WPFInstallwiztree":  {
-                              "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "choco":  "wiztree",
                               "content":  "WizTree",
                               "description":  "WizTree is a fast disk space analyzer that helps you quickly find the files and folders consuming the most space on your hard drive.",
@@ -15172,7 +15172,7 @@ $sync.configs.applications = @'
                               "foss":  false
                           },
     "WPFInstallxeheditor":  {
-                                "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                                "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                 "choco":  "HxD",
                                 "content":  "HxD Hex Editor",
                                 "description":  "HxD is a free hex editor that allows you to edit, view, search, and analyze binary files.",
@@ -15181,7 +15181,7 @@ $sync.configs.applications = @'
                                 "foss":  false
                             },
     "WPFInstallxournal":  {
-                              "category":  "ÇáãÓÊäÏÇÊ",
+                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "choco":  "xournalplusplus",
                               "content":  "Xournal++",
                               "description":  "Xournal++ is an open-source handwriting notetaking software with PDF annotation capabilities.",
@@ -15190,7 +15190,7 @@ $sync.configs.applications = @'
                               "foss":  true
                           },
     "WPFInstallyarn":  {
-                           "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                           "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                            "choco":  "yarn",
                            "content":  "Yarn",
                            "description":  "Yarn is a fast, reliable, and secure dependency management tool for JavaScript projects.",
@@ -15199,7 +15199,7 @@ $sync.configs.applications = @'
                            "foss":  true
                        },
     "WPFInstallzoom":  {
-                           "category":  "ÇáÊæÇÕá",
+                           "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                            "choco":  "zoom",
                            "content":  "Zoom",
                            "description":  "Zoom is a popular video conferencing and web conferencing service for online meetings, webinars, and collaborative projects.",
@@ -15208,7 +15208,7 @@ $sync.configs.applications = @'
                            "foss":  false
                        },
     "WPFInstalluv":  {
-                         "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                         "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                          "choco":  "uv",
                          "content":  "uv",
                          "description":  "uv is a fast Python package and project manager written in Rust.",
@@ -15217,7 +15217,7 @@ $sync.configs.applications = @'
                          "foss":  true
                      },
     "WPFInstalltightvnc":  {
-                               "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                               "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                "choco":  "TightVNC",
                                "content":  "TightVNC",
                                "description":  "TightVNC is a free and open-source remote desktop software that lets you access and control a computer over the network. With its intuitive interface, you can interact with the remote screen as if you were sitting in front of it. You can open files, launch applications, and perform other actions on the remote desktop almost as if you were physically there.",
@@ -15226,7 +15226,7 @@ $sync.configs.applications = @'
                                "foss":  true
                            },
     "WPFInstallglazewm":  {
-                              "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "choco":  "glazewm",
                               "content":  "GlazeWM",
                               "description":  "GlazeWM is a tiling window manager for Windows inspired by i3 and Polybar.",
@@ -15235,7 +15235,7 @@ $sync.configs.applications = @'
                               "foss":  true
                           },
     "WPFInstallOverwolf":  {
-                               "category":  "ÇáÃáÚÇÈ",
+                               "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                "content":  "CurseForge",
                                "description":  "CurseForge is a desktop application for managing mods and modpacks across multiple games, powered by Overwolf.",
                                "link":  "https://www.overwolf.com/app/overwolf-curseforge",
@@ -15243,7 +15243,7 @@ $sync.configs.applications = @'
                                "foss":  false
                            },
     "WPFInstallOFGB":  {
-                           "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                           "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                            "choco":  "ofgb",
                            "content":  "OFGB (Oh Frick Go Back)",
                            "description":  "GUI Tool to remove ads from various places around Windows 11",
@@ -15252,7 +15252,7 @@ $sync.configs.applications = @'
                            "foss":  true
                        },
     "WPFInstallZenBrowser":  {
-                                 "category":  "ÇáãÊÕÝÍÇÊ",
+                                 "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                  "choco":  "na",
                                  "content":  "Zen Browser",
                                  "description":  "The modern, privacy-focused, performance-driven browser built on Firefox.",
@@ -15261,7 +15261,7 @@ $sync.configs.applications = @'
                                  "foss":  true
                              },
     "WPFInstallZed":  {
-                          "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                          "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                           "choco":  "zed",
                           "content":  "Zed",
                           "description":  "Zed is a modern, high-performance code editor designed from the ground up for speed and collaboration.",
@@ -15270,7 +15270,7 @@ $sync.configs.applications = @'
                           "foss":  true
                       },
     "WPFInstallzotero":  {
-                             "category":  "ÇáãÓÊäÏÇÊ",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "choco":  "zotero",
                              "content":  "Zotero",
                              "description":  "Zotero is a free, easy-to-use tool to help you collect, organize, cite, and share your research materials.",
@@ -15279,7 +15279,7 @@ $sync.configs.applications = @'
                              "foss":  true
                          },
     "WPFInstalldeskflow":  {
-                               "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                               "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                "choco":  "deskflow",
                                "content":  "Deskflow",
                                "description":  "Deskflow is a free and open-source software KVM that lets you share a single keyboard and mouse across multiple computers.",
@@ -15288,7 +15288,7 @@ $sync.configs.applications = @'
                                "foss":  true
                            },
     "WPFInstallRuby":  {
-                           "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                           "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                            "choco":  "ruby",
                            "winget":  "RubyInstallerTeam.Ruby.4.0",
                            "description":  "A Ruby language execution environment with a MSYS2 installation.",
@@ -15297,7 +15297,7 @@ $sync.configs.applications = @'
                            "foss":  true
                        },
     "WPFInstallLua":  {
-                          "category":  "ÇáÊØæíÑ æÇáÈÑãÌÉ",
+                          "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                           "choco":  "lua",
                           "winget":  "rjpcomputing.luaforwindows",
                           "description":  "A \u0027batteries included environment\u0027 for the Lua scripting language on Windows.",
@@ -15306,7 +15306,7 @@ $sync.configs.applications = @'
                           "foss":  true
                       },
     "WPFInstallCloudflareWARP":  {
-                                     "category":  "ÃÏæÇÊ ãÓÇÚÏÉ",
+                                     "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                      "choco":  "warp",
                                      "winget":  "Cloudflare.Warp",
                                      "description":  "WARP is a freemium VPN service provided by Cloudflare. Includes usage of Cloudflare\u0027s DNS",
@@ -15319,355 +15319,355 @@ $sync.configs.applications = @'
 $sync.configs.appnavigation = @'
 {
     "WPFInstall":  {
-                       "Content":  "ÊËÈíÊ / ÊÑÞíÉ ÇáãÍÏÏ",
-                       "Category":  "____ÇáÅÌÑÇÁÇÊ",
+                       "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ / ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                       "Category":  "____ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                        "Type":  "Button",
                        "Order":  "1",
-                       "Description":  "ÊËÈíÊ Ãæ ÊÑÞíÉ ÇáÈÑÇãÌ ÇáãÍÏÏÉ"
+                       "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½"
                    },
     "WPFUninstall":  {
-                         "Content":  "ÅáÛÇÁ ÊËÈíÊ ÇáãÍÏÏ",
-                         "Category":  "____ÇáÅÌÑÇÁÇÊ",
+                         "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                         "Category":  "____ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                          "Type":  "Button",
                          "Order":  "2",
-                         "Description":  "ÅáÛÇÁ ÊËÈíÊ ÇáÈÑÇãÌ ÇáãÍÏÏÉ"
+                         "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½"
                      },
     "WPFInstallUpgrade":  {
-                              "Content":  "ÊÑÞíÉ ÌãíÚ ÇáÈÑÇãÌ",
-                              "Category":  "____ÇáÅÌÑÇÁÇÊ",
+                              "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                              "Category":  "____ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "Type":  "Button",
                               "Order":  "3",
-                              "Description":  "ÊÑÞíÉ ÌãíÚ ÇáÈÑÇãÌ ÇáãËÈÊÉ Åáì ÃÍÏË ÅÕÏÇÑ"
+                              "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½"
                           },
     "WingetRadioButton":  {
                               "Content":  "WinGet",
-                              "Category":  "__ãÏíÑ ÇáÍÒã",
+                              "Category":  "__ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "Type":  "RadioButton",
                               "GroupName":  "PackageManagerGroup",
                               "Checked":  true,
                               "Order":  "1",
-                              "Description":  "ÇÓÊÎÏÇã WinGet áÅÏÇÑÉ ÇáÍÒã æÇáÈÑÇãÌ"
+                              "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ WinGet ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½"
                           },
     "ChocoRadioButton":  {
                              "Content":  "Chocolatey",
-                             "Category":  "__ãÏíÑ ÇáÍÒã",
+                             "Category":  "__ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "Type":  "RadioButton",
                              "GroupName":  "PackageManagerGroup",
                              "Checked":  false,
                              "Order":  "2",
-                             "Description":  "ÇÓÊÎÏÇã Chocolatey áÅÏÇÑÉ ÇáÍÒã æÇáÈÑÇãÌ"
+                             "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ Chocolatey ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½"
                          },
     "WPFCollapseAllCategories":  {
-                                     "Content":  "Øí ÌãíÚ ÇáÝÆÇÊ",
-                                     "Category":  "__ÇáÊÍÏíÏ",
+                                     "Content":  "ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                     "Category":  "__ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                      "Type":  "Button",
                                      "Order":  "1",
-                                     "Description":  "Øí æÅÛáÇÞ ÌãíÚ ÝÆÇÊ ÇáÈÑÇãÌ"
+                                     "Description":  "ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½"
                                  },
     "WPFExpandAllCategories":  {
-                                   "Content":  "ÊæÓíÚ ÌãíÚ ÇáÝÆÇÊ",
-                                   "Category":  "__ÇáÊÍÏíÏ",
+                                   "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                   "Category":  "__ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                    "Type":  "Button",
                                    "Order":  "2",
-                                   "Description":  "ÊæÓíÚ æÝÊÍ ÌãíÚ ÝÆÇÊ ÇáÈÑÇãÌ"
+                                   "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½"
                                },
     "WPFClearInstallSelection":  {
-                                     "Content":  "ãÓÍ ÇáÊÍÏíÏ",
-                                     "Category":  "__ÇáÊÍÏíÏ",
+                                     "Content":  "ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                     "Category":  "__ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                      "Type":  "Button",
                                      "Order":  "3",
-                                     "Description":  "ÅáÛÇÁ ÊÍÏíÏ ÌãíÚ ÇáÈÑÇãÌ ÇáãÎÊÇÑÉ"
+                                     "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½"
                                  },
     "WPFGetInstalled":  {
-                            "Content":  "ÅÙåÇÑ ÇáÈÑÇãÌ ÇáãËÈÊÉ",
-                            "Category":  "__ÇáÊÍÏíÏ",
+                            "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                            "Category":  "__ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                             "Type":  "Button",
                             "Order":  "4",
-                            "Description":  "ÚÑÖ ÇáÈÑÇãÌ ÇáãËÈÊÉ ÍÇáíÇð Úáì ÇáÌåÇÒ"
+                            "Description":  "ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½"
                         },
     "WPFselectedAppsButton":  {
-                                  "Content":  "ÇáÈÑÇãÌ ÇáãÍÏÏÉ: 0",
-                                  "Category":  "__ÇáÊÍÏíÏ",
+                                  "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½: 0",
+                                  "Category":  "__ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                   "Type":  "Button",
                                   "Order":  "5",
-                                  "Description":  "ÚÑÖ ÞÇÆãÉ ÇáÈÑÇãÌ ÇáÊí Êã ÊÍÏíÏåÇ"
+                                  "Description":  "ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½"
                               },
     "WPFInstallFOSSInfo":  {
-                               "Content":  "ÈÑãÌíÇÊ ÍÑÉ æãÝÊæÍÉ ÇáãÕÏÑ",
-                               "Category":  "__ÇáÊÍÏíÏ",
+                               "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                               "Category":  "__ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                "Type":  "Note",
                                "Order":  "0",
-                               "Description":  "ãÚáæãÇÊ Íæá ÔÇÑÉ ÇáÈÑãÌíÇÊ ãÝÊæÍÉ ÇáãÕÏÑ #FOSS"
+                               "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ #FOSS"
                            }
 }
 '@ | ConvertFrom-Json
 $sync.configs.appx = @'
 {
     "WPFAppxMicrosoft_WindowsFeedbackHub":  {
-                                                "Category":  "ÊØÈíÞÇÊ ãÇíßÑæÓæÝÊ",
-                                                "Content":  "ãÑßÒ ÇáãáÇÍÙÇÊ (Feedback Hub)",
-                                                "Description":  "ÊØÈíÞ ÅÑÓÇá ÇáãáÇÍÙÇÊ æÇáÇÞÊÑÇÍÇÊ Åáì ãÇíßÑæÓæÝÊ.",
+                                                "Category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                                "Content":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (Feedback Hub)",
+                                                "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
                                                 "Panel":  "0",
                                                 "PackageId":  "Microsoft.WindowsFeedbackHub",
                                                 "StoreId":  "9NBLGGH4R32N"
                                             },
     "WPFAppxMicrosoft_GetHelp":  {
-                                     "Category":  "ÊØÈíÞÇÊ ãÇíßÑæÓæÝÊ",
-                                     "Content":  "ÇáÍÕæá Úáì ÇáÊÚáíãÇÊ (Get Help)",
-                                     "Description":  "ÊØÈíÞ ÇáÏÚã ÇáÝäí æÇáãÓÇÚÏÉ ÇáãÏãÌ Ýí æíäÏæÒ.",
+                                     "Category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                     "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (Get Help)",
+                                     "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
                                      "Panel":  "0",
                                      "PackageId":  "Microsoft.GetHelp",
                                      "StoreId":  "9PKDZBMV1H3T"
                                  },
     "WPFAppxMicrosoft_OutlookForWindows":  {
-                                               "Category":  "ÊØÈíÞÇÊ ãÇíßÑæÓæÝÊ",
-                                               "Content":  "ÊØÈíÞ Outlook áäÙÇã æíäÏæÒ",
-                                               "Description":  "ÊØÈíÞ ÇáÈÑíÏ ÇáÅáßÊÑæäí æÇáÊÞæíã ÇáÌÏíÏ ãä ãÇíßÑæÓæÝÊ.",
+                                               "Category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                               "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ Outlook ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                               "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
                                                "Panel":  "0",
                                                "PackageId":  "Microsoft.OutlookForWindows",
                                                "StoreId":  "9NRX63209R7B"
                                            },
     "WPFAppxMSTeams":  {
-                           "Category":  "ÊØÈíÞÇÊ ãÇíßÑæÓæÝÊ",
-                           "Content":  "ãÇíßÑæÓæÝÊ ÊíãÒ (Microsoft Teams)",
-                           "Description":  "ãäÕÉ ÇáÇÌÊãÇÚÇÊ æÇáÏÑÏÔÉ æÇáÚãá ÇáÌãÇÚí.",
+                           "Category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                           "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ (Microsoft Teams)",
+                           "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
                            "Panel":  "0",
                            "PackageId":  "MSTeams",
                            "StoreId":  "XP8BT8DW290MPQ"
                        },
     "WPFAppxClipchamp_Clipchamp":  {
-                                       "Category":  "ÇáÃÏæÇÊ æÇáÅäÊÇÌíÉ",
-                                       "Content":  "ãÍÑÑ ÇáÝíÏíæ (Clipchamp)",
-                                       "Description":  "ÃÏÇÉ ÊÍÑíÑ æãæäÊÇÌ ÇáÝíÏíæ ãä ãÇíßÑæÓæÝÊ.",
+                                       "Category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                       "Content":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (Clipchamp)",
+                                       "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
                                        "Panel":  "0",
                                        "PackageId":  "Clipchamp.Clipchamp",
                                        "StoreId":  "9P1J8S7CCWWT"
                                    },
     "WPFAppxMicrosoft_MicrosoftOfficeHub":  {
-                                                "Category":  "ÊØÈíÞÇÊ ãÇíßÑæÓæÝÊ",
-                                                "Content":  "ÊØÈíÞ Microsoft 365 (Office)",
-                                                "Description":  "ÈæÇÈÉ ÇáæÕæá ÇáÓÑíÚ áÊØÈíÞÇÊ ÃæÝíÓ ÇáÓÍÇÈíÉ.",
+                                                "Category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                                "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ Microsoft 365 (Office)",
+                                                "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
                                                 "Panel":  "0",
                                                 "PackageId":  "Microsoft.MicrosoftOfficeHub",
                                                 "StoreId":  "9WZDNCRD29V9"
                                             },
     "WPFAppxMicrosoft_ZuneMusic":  {
-                                       "Category":  "ÇáÃÏæÇÊ æÇáÅäÊÇÌíÉ",
-                                       "Content":  "ãÔÛá ÇáæÓÇÆØ (Media Player)",
-                                       "Description":  "ãÔÛá ÇáÕæÊíÇÊ æÇáÝíÏíæ ÇáÇÝÊÑÇÖí Ýí æíäÏæÒ.",
+                                       "Category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                       "Content":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (Media Player)",
+                                       "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
                                        "Panel":  "0",
                                        "PackageId":  "Microsoft.ZuneMusic",
                                        "StoreId":  "9WZDNCRFJ3PT"
                                    },
     "WPFAppxMicrosoft_BingSearch":  {
-                                        "Category":  "ÎÏãÇÊ ÈíäÌ æÇáæíÈ",
-                                        "Content":  "ÈÍË ÈíäÌ (Bing Search)",
-                                        "Description":  "ÊßÇãá ãÍÑß ÈÍË ÈíäÌ Ýí ÞÇÆãÉ ÇÈÏÃ æäÙÇã æíäÏæÒ.",
+                                        "Category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                        "Content":  "ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ (Bing Search)",
+                                        "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
                                         "Panel":  "1",
                                         "PackageId":  "Microsoft.BingSearch",
                                         "StoreId":  "9NZBF4GT040C"
                                     },
     "WPFAppxMicrosoftCorporationII_QuickAssist":  {
-                                                      "Category":  "ÇáÃÏæÇÊ æÇáÅäÊÇÌíÉ",
-                                                      "Content":  "ÇáãÓÇÚÏÉ ÇáÓÑíÚÉ (Quick Assist)",
-                                                      "Description":  "ÃÏÇÉ ÇáÊÍßã Úä ÈõÚÏ áÊÞÏíã ÇáÏÚã ÇáÝäí ááÂÎÑíä.",
+                                                      "Category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                                      "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (Quick Assist)",
+                                                      "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
                                                       "Panel":  "0",
                                                       "PackageId":  "MicrosoftCorporationII.QuickAssist",
                                                       "StoreId":  "9P7BP5VNWKX5"
                                                   },
     "WPFAppxMicrosoft_WindowsDevHome":  {
-                                            "Category":  "ÃÏæÇÊ ÇáãØæÑíä",
-                                            "Content":  "æÇÌåÉ ÇáãØæÑíä (Dev Home)",
-                                            "Description":  "áæÍÉ ÊÍßã æãÑÇÞÈÉ ãÎÕÕÉ ááãØæÑíä Ýí æíäÏæÒ 11.",
+                                            "Category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                            "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (Dev Home)",
+                                            "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ 11.",
                                             "Panel":  "1",
                                             "PackageId":  "Microsoft.Windows.DevHome",
                                             "StoreId":  "9N8MHTPHNGVV"
                                         },
     "WPFAppxMicrosoft_WindowsCrossDevice":  {
-                                                "Category":  "ãäÙæãÉ ãÇíßÑæÓæÝÊ",
-                                                "Content":  "ÇáÃÌåÒÉ ÇáãÍãæáÉ (Mobile Devices)",
-                                                "Description":  "ÑÈØ æãÒÇãäÉ ÇáÃÌåÒÉ ÇáãÍãæáÉ ãÚ äÙÇã æíäÏæÒ.",
+                                                "Category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                                "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (Mobile Devices)",
+                                                "Description":  "ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
                                                 "Panel":  "0",
                                                 "PackageId":  "MicrosoftWindows.CrossDevice",
                                                 "StoreId":  "9NTXGKQ8P7N0"
                                             },
     "WPFAppxMicrosoft_Todos":  {
-                                   "Category":  "ÇáÃÏæÇÊ æÇáÅäÊÇÌíÉ",
-                                   "Content":  "ÇáãåÇã (Microsoft To Do)",
-                                   "Description":  "ÊØÈíÞ ÅÏÇÑÉ ÇáãåÇã ÇáíæãíÉ æÇáÞæÇÆã.",
+                                   "Category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                   "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (Microsoft To Do)",
+                                   "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
                                    "Panel":  "0",
                                    "PackageId":  "Microsoft.Todos",
                                    "StoreId":  "9NBLGGH5R558"
                                },
     "WPFAppxMicrosoft_PowerAutomateDesktop":  {
-                                                  "Category":  "ÃÏæÇÊ ÇáãØæÑíä",
-                                                  "Content":  "ÃÊãÊÉ ÇáãåÇã (Power Automate)",
-                                                  "Description":  "ÃÏÇÉ ÃÊãÊÉ ÇáÅÌÑÇÁÇÊ ÇáãÊßÑÑÉ Úáì ÓØÍ ÇáãßÊÈ.",
+                                                  "Category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                                  "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (Power Automate)",
+                                                  "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
                                                   "Panel":  "1",
                                                   "PackageId":  "Microsoft.PowerAutomateDesktop",
                                                   "StoreId":  "9NFTCH6J7FHV"
                                               },
     "WPFAppxMicrosoft_YourPhone":  {
-                                       "Category":  "ãäÙæãÉ ãÇíßÑæÓæÝÊ",
-                                       "Content":  "ÑÇÈØ ÇáåÇÊÝ (Phone Link)",
-                                       "Description":  "ÚÑÖ ÅÔÚÇÑÇÊ æÑÓÇÆá æãßÇáãÇÊ ÇáåÇÊÝ Úáì ÇáßãÈíæÊÑ.",
+                                       "Category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                       "Content":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (Phone Link)",
+                                       "Description":  "ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
                                        "Panel":  "0",
                                        "PackageId":  "Microsoft.YourPhone",
                                        "StoreId":  "9NMPJ99VJBWV"
                                    },
     "WPFAppxMicrosoft_MicrosoftStickyNotes":  {
-                                                  "Category":  "ÇáÃÏæÇÊ æÇáÅäÊÇÌíÉ",
-                                                  "Content":  "ÇáãáÇÍÙÇÊ ÇáãáÕÞÉ (Sticky Notes)",
-                                                  "Description":  "ÊÏæíä ÇáãáÇÍÙÇÊ ÇáÓÑíÚÉ Úáì ÓØÍ ÇáãßÊÈ.",
+                                                  "Category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                                  "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (Sticky Notes)",
+                                                  "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
                                                   "Panel":  "0",
                                                   "PackageId":  "Microsoft.MicrosoftStickyNotes",
                                                   "StoreId":  "9NBLGGH4QGHW"
                                               },
     "WPFAppxMicrosoft_WindowsSoundRecorder":  {
-                                                  "Category":  "ÇáÃÏæÇÊ æÇáÅäÊÇÌíÉ",
-                                                  "Content":  "ãÓÌá ÇáÕæÊ (Sound Recorder)",
-                                                  "Description":  "ÊØÈíÞ ÊÓÌíá ÇáãÞÇØÚ ÇáÕæÊíÉ.",
+                                                  "Category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                                  "Content":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ (Sound Recorder)",
+                                                  "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
                                                   "Panel":  "0",
                                                   "PackageId":  "Microsoft.WindowsSoundRecorder",
                                                   "StoreId":  "9WZDNCRFHWKN"
                                               },
     "WPFAppxMicrosoft_WindowsAlarms":  {
-                                           "Category":  "ÇáÃÏæÇÊ æÇáÅäÊÇÌíÉ",
-                                           "Content":  "ÇáÓÇÚÉ æÇáãäÈå (Clock)",
-                                           "Description":  "ÊØÈíÞ ÇáãäÈå æÇáãÄÞÊ æÓÇÚÉ ÇáÅíÞÇÝ æÌáÓÇÊ ÇáÊÑßíÒ.",
+                                           "Category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                           "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (Clock)",
+                                           "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
                                            "Panel":  "0",
                                            "PackageId":  "Microsoft.WindowsAlarms",
                                            "StoreId":  "9WZDNCRFJ3PR"
                                        },
     "WPFAppxMicrosoft_Paint":  {
-                                   "Category":  "ÇáÃÏæÇÊ æÇáÅäÊÇÌíÉ",
-                                   "Content":  "ÇáÑÓÇã (Paint)",
-                                   "Description":  "ÈÑäÇãÌ ÇáÑÓã æÊÚÏíá ÇáÕæÑ ÇáÈÓíØ Ýí æíäÏæÒ.",
+                                   "Category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                   "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (Paint)",
+                                   "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
                                    "Panel":  "0",
                                    "PackageId":  "Microsoft.Paint",
                                    "StoreId":  "9PCFS5B6T72H"
                                },
     "WPFAppxMicrosoft_WindowsNotepad":  {
-                                            "Category":  "ÇáÃÏæÇÊ æÇáÅäÊÇÌíÉ",
-                                            "Content":  "ÇáãÝßÑÉ (Notepad)",
-                                            "Description":  "ãÍÑÑ ÇáäÕæÕ ÇáÃÓÇÓí ÇáÓÑíÚ Ýí æíäÏæÒ.",
+                                            "Category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                            "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (Notepad)",
+                                            "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
                                             "Panel":  "0",
                                             "PackageId":  "Microsoft.WindowsNotepad",
                                             "StoreId":  "9MSMLRH6LZF3"
                                         },
     "WPFAppxMicrosoft_ScreenSketch":  {
-                                          "Category":  "ÇáÃÏæÇÊ æÇáÅäÊÇÌíÉ",
-                                          "Content":  "ÃÏÇÉ ÇáÞÕ (Snipping Tool)",
-                                          "Description":  "ÃÏÇÉ ÇáÊÞÇØ ÕæÑ æÝíÏíæ ááÔÇÔÉ.",
+                                          "Category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                          "Content":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ (Snipping Tool)",
+                                          "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
                                           "Panel":  "0",
                                           "PackageId":  "Microsoft.ScreenSketch",
                                           "StoreId":  "9MZ95KL8MR0L"
                                       },
     "WPFAppxMicrosoft_Copilot":  {
-                                     "Category":  "ÎÏãÇÊ ÈíäÌ æÇáæíÈ",
-                                     "Content":  "ãÓÇÚÏ ÇáÐßÇÁ ÇáÇÕØäÇÚí (Copilot)",
-                                     "Description":  "ãÓÇÚÏ ãÇíßÑæÓæÝÊ ÇáÐßí ÇáãÏãÌ Ýí ÇáäÙÇã.",
+                                     "Category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                     "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (Copilot)",
+                                     "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
                                      "Panel":  "1",
                                      "PackageId":  "Microsoft.Copilot",
                                      "StoreId":  "9NHT9RB2F4HD"
                                  },
     "WPFAppxMicrosoft_WindowsCalculator":  {
-                                               "Category":  "ÇáÃÏæÇÊ æÇáÅäÊÇÌíÉ",
-                                               "Content":  "ÇáÂáÉ ÇáÍÇÓÈÉ (Calculator)",
-                                               "Description":  "ÇáÂáÉ ÇáÍÇÓÈÉ ÇáÞíÇÓíÉ æÇáÚáãíÉ æÇáãÈÑãÌ.",
+                                               "Category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                               "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (Calculator)",
+                                               "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
                                                "Panel":  "0",
                                                "PackageId":  "Microsoft.WindowsCalculator",
                                                "StoreId":  "9WZDNCRFHVN5"
                                            },
     "WPFAppxMicrosoft_WindowsCamera":  {
-                                           "Category":  "ÇáÃÏæÇÊ æÇáÅäÊÇÌíÉ",
-                                           "Content":  "ÇáßÇãíÑÇ (Camera)",
-                                           "Description":  "ÊØÈíÞ ÊÔÛíá ÇáßÇãíÑÇ æÇáÊÞÇØ ÇáÕæÑ æÇáÝíÏíæ.",
+                                           "Category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                           "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (Camera)",
+                                           "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
                                            "Panel":  "0",
                                            "PackageId":  "Microsoft.WindowsCamera",
                                            "StoreId":  "9WZDNCRFJBBG"
                                        },
     "WPFAppxMicrosoft_WindowsPhotos":  {
-                                           "Category":  "ÇáÃÏæÇÊ æÇáÅäÊÇÌíÉ",
-                                           "Content":  "ÇáÕæÑ (Photos)",
-                                           "Description":  "ÚÇÑÖ æãÍÑÑ ÇáÕæÑ ÇáÃÓÇÓí Ýí æíäÏæÒ.",
+                                           "Category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                           "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ (Photos)",
+                                           "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
                                            "Panel":  "0",
                                            "PackageId":  "Microsoft.Windows.Photos",
                                            "StoreId":  "9WZDNCRFJBH4"
                                        },
     "WPFAppxMicrosoft_BingNews":  {
-                                      "Category":  "ÎÏãÇÊ ÈíäÌ æÇáæíÈ",
-                                      "Content":  "ÇáÃÎÈÇÑ (News)",
-                                      "Description":  "ÊØÈíÞ ãæÌÒ ÇáÃÎÈÇÑ ãä Microsoft Start.",
+                                      "Category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                      "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (News)",
+                                      "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ Microsoft Start.",
                                       "Panel":  "1",
                                       "PackageId":  "Microsoft.BingNews",
                                       "StoreId":  "9WZDNCRFHVFW"
                                   },
     "WPFAppxMicrosoft_BingWeather":  {
-                                         "Category":  "ÎÏãÇÊ ÈíäÌ æÇáæíÈ",
-                                         "Content":  "ÇáØÞÓ (Weather)",
-                                         "Description":  "ÊØÈíÞ ÍÇáÉ ÇáØÞÓ æÇáÊæÞÚÇÊ ÇáÌæíÉ.",
+                                         "Category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                         "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ (Weather)",
+                                         "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
                                          "Panel":  "1",
                                          "PackageId":  "Microsoft.BingWeather",
                                          "StoreId":  "9WZDNCRFJ3Q2"
                                      },
     "WPFAppxMicrosoft_GamingApp":  {
-                                       "Category":  "ÅßÓ ÈæßÓ æÇáÃáÚÇÈ",
-                                       "Content":  "ÊØÈíÞ Xbox",
-                                       "Description":  "ãäÕÉ ÅÏÇÑÉ æÊÍãíá ÃáÚÇÈ Xbox Úáì ÇáßãÈíæÊÑ.",
+                                       "Category":  "ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                       "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ Xbox",
+                                       "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ Xbox ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
                                        "Panel":  "1",
                                        "PackageId":  "Microsoft.GamingApp",
                                        "StoreId":  "9MV0B5HZVK9Z"
                                    },
     "WPFAppxMicrosoft_XboxGamingOverlay":  {
-                                               "Category":  "ÅßÓ ÈæßÓ æÇáÃáÚÇÈ",
-                                               "Content":  "ÔÑíØ ÃáÚÇÈ Xbox (Game Bar)",
-                                               "Description":  "ÔÑíØ ÇáÃáÚÇÈ ááÊÓÌíá æãÑÇÞÈÉ ÇáÃÏÇÁ ÃËäÇÁ ÇááÚÈ.",
+                                               "Category":  "ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                               "Content":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ Xbox (Game Bar)",
+                                               "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½.",
                                                "Panel":  "1",
                                                "PackageId":  "Microsoft.XboxGamingOverlay",
                                                "StoreId":  "9NZKPSTSNW4P"
                                            },
     "WPFAppxMicrosoft_XboxIdentityProvider":  {
-                                                  "Category":  "ÅßÓ ÈæßÓ æÇáÃáÚÇÈ",
-                                                  "Content":  "ãæÝÑ åæíÉ Xbox",
-                                                  "Description":  "ãßæä ÊÓÌíá ÇáÏÎæá áÍÓÇÈÇÊ Xbox Ýí ÇáÃáÚÇÈ.",
+                                                  "Category":  "ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                                  "Content":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ Xbox",
+                                                  "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ Xbox ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
                                                   "Panel":  "1",
                                                   "PackageId":  "Microsoft.XboxIdentityProvider",
                                                   "StoreId":  "9WZDNCRD1HKW"
                                               },
     "WPFAppxMicrosoft_XboxSpeechToTextOverlay":  {
-                                                     "Category":  "ÅßÓ ÈæßÓ æÇáÃáÚÇÈ",
-                                                     "Content":  "ÊÍæíá ÇáÕæÊ Åáì äÕ Ýí Xbox",
-                                                     "Description":  "ãíÒÉ ÅÊÇÍÉ ÇáæÕæá ááÏÑÏÔÉ ÇáÕæÊíÉ Ýí ÇáÃáÚÇÈ.",
+                                                     "Category":  "ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                                     "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ Xbox",
+                                                     "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
                                                      "Panel":  "1",
                                                      "PackageId":  "Microsoft.XboxSpeechToTextOverlay"
                                                  },
     "WPFAppxMicrosoft_Xbox_TCUI":  {
-                                       "Category":  "ÅßÓ ÈæßÓ æÇáÃáÚÇÈ",
-                                       "Content":  "æÇÌåÉ ãÓÊÎÏã Xbox (TCUI)",
-                                       "Description":  "ãßæä æÇÌåÉ ÇáÊÝÇÚá ÇáÇÌÊãÇÚí áÎÏãÇÊ Xbox.",
+                                       "Category":  "ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                       "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ Xbox (TCUI)",
+                                       "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ Xbox.",
                                        "Panel":  "1",
                                        "PackageId":  "Microsoft.Xbox.TCUI"
                                    },
     "WPFAppxMicrosoft_StartExperiencesApp":  {
-                                                 "Category":  "ÎÏãÇÊ ÈíäÌ æÇáæíÈ",
-                                                 "Content":  "ÊÌÇÑÈ ÞÇÆãÉ ÇÈÏÃ (Start Experiences)",
-                                                 "Description":  "ãßæä ÚÑÖ ÇáÈØÇÞÇÊ æÇáãÍÊæì Ýí ÞÇÆãÉ ÇÈÏÃ.",
+                                                 "Category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                                 "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ (Start Experiences)",
+                                                 "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½.",
                                                  "Panel":  "1",
                                                  "PackageId":  "Microsoft.StartExperiencesApp",
                                                  "StoreId":  "9PC1H9VN18CM"
                                              },
     "WPFAppxMicrosoft_MicrosoftSolitaireCollection":  {
-                                                          "Category":  "ÅßÓ ÈæßÓ æÇáÃáÚÇÈ",
-                                                          "Content":  "ãÌãæÚÉ ÃáÚÇÈ ÓæáíÊíÑ",
-                                                          "Description":  "ÃáÚÇÈ ÇáæÑÞ ÇáßáÇÓíßíÉ ÇáãÏãÌÉ Ýí æíäÏæÒ.",
+                                                          "Category":  "ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                                          "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                                          "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
                                                           "Panel":  "1",
                                                           "PackageId":  "Microsoft.MicrosoftSolitaireCollection"
                                                       },
     "WPFAppxMicrosoft_ZuneVideo":  {
-                                       "Category":  "ÇáÃÏæÇÊ æÇáÅäÊÇÌíÉ",
-                                       "Content":  "ÇáÃÝáÇã æÇáÊáÝÇÒ (Movies \u0026 TV)",
-                                       "Description":  "ãÔÛá ãáÝÇÊ ÇáÝíÏíæ æÇáÃÝáÇã.",
+                                       "Category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                       "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (Movies \u0026 TV)",
+                                       "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
                                        "Panel":  "0",
                                        "PackageId":  "Microsoft.ZuneVideo",
                                        "StoreId":  "9WZDNCRFJ3P2"
@@ -15739,9 +15739,9 @@ $sync.configs.dns = @'
 $sync.configs.feature = @'
 {
     "WPFFeaturesdotnet":  {
-                              "Content":  ".NET Framework (ÇáÅÕÏÇÑÇÊ 2¡ 3¡ 4) - ÊÝÚíá",
-                              "Description":  "ãäÕÉ ÊØæíÑ ãä ãÇíßÑæÓæÝÊ ÊÖã ÃÏæÇÊ æãßÊÈÇÊ ÈÑãÌíÉ ÖÑæÑíÉ áÊÔÛíá ÇáÚÏíÏ ãä ÇáÊØÈíÞÇÊ æÇáÈÑÇãÌ.",
-                              "category":  "ãíÒÇÊ æíäÏæÒ",
+                              "Content":  ".NET Framework (ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ 2ï¿½ 3ï¿½ 4) - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                              "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "panel":  "1",
                               "feature":  [
                                               "NetFx4-AdvSrvs",
@@ -15753,9 +15753,9 @@ $sync.configs.feature = @'
                               "link":  "https://winutil.christitus.com/code-reference/features/features/dotnet"
                           },
     "WPFFixesNTPPool":  {
-                            "Content":  "ÎÇÏã ãÒÇãäÉ ÇáæÞÊ (NTP Server) - ÊÝÚíá",
-                            "Description":  "íÓÊÈÏá ÎÇÏã æÞÊ æíäÏæÒ ÇáÇÝÊÑÇÖí ÈÜ pool.ntp.org áÊÍÓíä ÏÞÉ æãæËæÞíÉ ãÒÇãäÉ ÇáÓÇÚÉ.",
-                            "category":  "ÅÕáÇÍÇÊ ÇáäÙÇã",
+                            "Content":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ (NTP Server) - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                            "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ pool.ntp.org ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                            "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                             "panel":  "1",
                             "Type":  "Button",
                             "ButtonWidth":  "300",
@@ -15763,9 +15763,9 @@ $sync.configs.feature = @'
                             "link":  "https://winutil.christitus.com/code-reference/features/fixes/ntppool"
                         },
     "WPFFeatureshyperv":  {
-                              "Content":  "ÇáãÍÇßÇÉ ÇáÇÝÊÑÇÖíÉ (Hyper-V) - ÊÝÚíá",
-                              "Description":  "ÊÞäíÉ ãÍÇßÇÉ ÇÝÊÑÇÖíÉ ãä ãÇíßÑæÓæÝÊ ÊÊíÍ ÅäÔÇÁ æÅÏÇÑÉ ÇáÃÌåÒÉ ÇáæåãíÉ Úáì äÙÇãß.",
-                              "category":  "ãíÒÇÊ æíäÏæÒ",
+                              "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (Hyper-V) - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                              "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "panel":  "1",
                               "feature":  [
                                               "Microsoft-Hyper-V-All"
@@ -15773,9 +15773,9 @@ $sync.configs.feature = @'
                               "link":  "https://winutil.christitus.com/code-reference/features/features/hyperv"
                           },
     "WPFFeatureslegacymedia":  {
-                                   "Content":  "ãßæäÇÊ ÇáæÓÇÆØ ÇáÞÏíãÉ (WMP, DirectPlay) - ÊÝÚíá",
-                                   "Description":  "ÊÝÚíá ãßæäÇÊ ÇáæÓÇÆØ ÇáÞÏíãÉ ÇááÇÒãÉ áÊÔÛíá ÇáÈÑÇãÌ æÇáÃáÚÇÈ ÇáßáÇÓíßíÉ.",
-                                   "category":  "ãíÒÇÊ æíäÏæÒ",
+                                   "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (WMP, DirectPlay) - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                   "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                                   "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                    "panel":  "1",
                                    "feature":  [
                                                    "WindowsMediaPlayer",
@@ -15789,9 +15789,9 @@ $sync.configs.feature = @'
                                    "link":  "https://winutil.christitus.com/code-reference/features/features/legacymedia"
                                },
     "WPFFeaturewsl":  {
-                          "Content":  "äÙÇã áíäßÓ ÇáÝÑÚí (WSL) - ÊÝÚíá",
-                          "Description":  "ãíÒÉ ÇÎÊíÇÑíÉ Ýí æíäÏæÒ ÊÊíÍ ÊÔÛíá ÈÑÇãÌ æÃæÇãÑ áíäßÓ ãÈÇÔÑÉ ÏÇÎá æíäÏæÒ Ïæä ÇáÍÇÌÉ áÌåÇÒ æåãí ãäÝÕá.",
-                          "category":  "ãíÒÇÊ æíäÏæÒ",
+                          "Content":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (WSL) - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                          "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                          "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                           "panel":  "1",
                           "feature":  [
                                           "VirtualMachinePlatform",
@@ -15803,9 +15803,9 @@ $sync.configs.feature = @'
                           "link":  "https://winutil.christitus.com/code-reference/features/features/wsl"
                       },
     "WPFFeaturenfs":  {
-                          "Content":  "äÙÇã ãáÝÇÊ ÇáÔÈßÉ (NFS) - ÊÝÚíá",
-                          "Description":  "ÈÑæÊæßæá áãÔÇÑßÉ æÊÎÒíä ÇáãáÝÇÊ æÇáæÕæá ÅáíåÇ ÚÈÑ ÇáÔÈßÉ.",
-                          "category":  "ãíÒÇÊ æíäÏæÒ",
+                          "Content":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (NFS) - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                          "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                          "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                           "panel":  "1",
                           "feature":  [
                                           "ServicesForNFS-ClientOnly",
@@ -15822,9 +15822,9 @@ $sync.configs.feature = @'
                           "link":  "https://winutil.christitus.com/code-reference/features/features/nfs"
                       },
     "WPFFeatureRegBackup":  {
-                                "Content":  "ÇáäÓÎ ÇáÇÍÊíÇØí ááÓÌá (íæãíÇð 12:30 Õ) - ÊÝÚíá",
-                                "Description":  "íÝÚøá ÇáäÓÎ ÇáÇÍÊíÇØí ÇáÊáÞÇÆí Çáíæãí áÓÌá ÇáäÙÇã (Registry) ÇáÐí ÚØøáÊå ãÇíßÑæÓæÝÊ ãäÐ æíäÏæÒ 10 (1803).",
-                                "category":  "ãíÒÇÊ æíäÏæÒ",
+                                "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ (ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ 12:30 ï¿½) - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (Registry) ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ 10 (1803).",
+                                "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                 "panel":  "1",
                                 "feature":  [
 
@@ -15839,9 +15839,9 @@ $sync.configs.feature = @'
                                 "link":  "https://winutil.christitus.com/code-reference/features/features/regbackup"
                             },
     "WPFFeatureEnableLegacyRecovery":  {
-                                           "Content":  "ÞÇÆãÉ ÇáÇÓÊÑÏÇÏ ÇáßáÇÓíßíÉ (F8) - ÊÝÚíá",
-                                           "Description":  "íÝÚøá ÔÇÔÉ ÎíÇÑÇÊ ÇáÅÞáÇÚ ÇáãÊÞÏãÉ (F8) áÈÏÁ ÊÔÛíá æíäÏæÒ Ýí ÇáæÖÚ ÇáÂãä Ãæ ÃæÖÇÚ ÇáÅÕáÇÍ.",
-                                           "category":  "ãíÒÇÊ æíäÏæÒ",
+                                           "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (F8) - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                           "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (F8) ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                                           "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                            "panel":  "1",
                                            "feature":  [
 
@@ -15852,9 +15852,9 @@ $sync.configs.feature = @'
                                            "link":  "https://winutil.christitus.com/code-reference/features/features/enablelegacyrecovery"
                                        },
     "WPFFeatureDisableLegacyRecovery":  {
-                                            "Content":  "ÞÇÆãÉ ÇáÇÓÊÑÏÇÏ ÇáßáÇÓíßíÉ (F8) - ÊÚØíá",
-                                            "Description":  "íÚíÏ ÔÇÔÉ ÎíÇÑÇÊ ÇáÅÞáÇÚ Åáì ÇáæÖÚ ÇáÞíÇÓí ÇáÍÏíË.",
-                                            "category":  "ãíÒÇÊ æíäÏæÒ",
+                                            "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (F8) - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                            "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                                            "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                             "panel":  "1",
                                             "feature":  [
 
@@ -15865,9 +15865,9 @@ $sync.configs.feature = @'
                                             "link":  "https://winutil.christitus.com/code-reference/features/features/disablelegacyrecovery"
                                         },
     "WPFFeaturesSandbox":  {
-                               "Content":  "ÈíÆÉ ÇáÚÒá ÇáÂãäÉ (Windows Sandbox) - ÊÝÚíá",
-                               "Description":  "ÈíÆÉ ÓØÍ ãßÊÈ ãÄÞÊÉ æÎÝíÝÉ áÊÌÑÈÉ ÇáÈÑÇãÌ æÇáãáÝÇÊ ÇáãÔÈæåÉ ÈÃãÇä ÊÇã Ïæä ÇáÊÃËíÑ Úáì äÙÇãß ÇáÃÓÇÓí.",
-                               "category":  "ãíÒÇÊ æíäÏæÒ",
+                               "Content":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (Windows Sandbox) - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                               "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                               "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                "panel":  "1",
                                "feature":  [
                                                "Containers-DisposableClientVM"
@@ -15875,8 +15875,8 @@ $sync.configs.feature = @'
                                "link":  "https://winutil.christitus.com/code-reference/features/features/sandbox"
                            },
     "WPFFeatureInstall":  {
-                              "Content":  "ÊËÈíÊ ÇáãíÒÇÊ ÇáãÍÏÏÉ",
-                              "category":  "ãíÒÇÊ æíäÏæÒ",
+                              "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "panel":  "1",
                               "Type":  "Button",
                               "ButtonWidth":  "300",
@@ -15884,8 +15884,8 @@ $sync.configs.feature = @'
                               "link":  "https://winutil.christitus.com/code-reference/features/features/install"
                           },
     "WPFPanelAutologin":  {
-                              "Content":  "ÊÓÌíá ÇáÏÎæá ÇáÊáÞÇÆí (AutoLogon) - ÊÔÛíá",
-                              "category":  "ÅÕáÇÍÇÊ ÇáäÙÇã",
+                              "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (AutoLogon) - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "panel":  "1",
                               "Type":  "Button",
                               "ButtonWidth":  "300",
@@ -15893,8 +15893,8 @@ $sync.configs.feature = @'
                               "link":  "https://winutil.christitus.com/code-reference/features/fixes/autologin"
                           },
     "WPFFixesUpdate":  {
-                           "Content":  "ÊÍÏíËÇÊ æíäÏæÒ - ÅÚÇÏÉ ÊÚííä æÅÕáÇÍ",
-                           "category":  "ÅÕáÇÍÇÊ ÇáäÙÇã",
+                           "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                           "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                            "panel":  "1",
                            "Type":  "Button",
                            "ButtonWidth":  "300",
@@ -15902,8 +15902,8 @@ $sync.configs.feature = @'
                            "link":  "https://winutil.christitus.com/code-reference/features/fixes/update"
                        },
     "WPFFixesNetwork":  {
-                            "Content":  "ÅÚÏÇÏÇÊ ÇáÔÈßÉ - ÅÚÇÏÉ ÊÚííä",
-                            "category":  "ÅÕáÇÍÇÊ ÇáäÙÇã",
+                            "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½",
+                            "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                             "panel":  "1",
                             "Type":  "Button",
                             "ButtonWidth":  "300",
@@ -15911,8 +15911,8 @@ $sync.configs.feature = @'
                             "link":  "https://winutil.christitus.com/code-reference/features/fixes/network"
                         },
     "WPFPanelDISM":  {
-                         "Content":  "ÝÍÕ æÅÕáÇÍ ãáÝÇÊ ÇáäÙÇã (DISM/SFC) - ÊÔÛíá",
-                         "category":  "ÅÕáÇÍÇÊ ÇáäÙÇã",
+                         "Content":  "ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (DISM/SFC) - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                         "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                          "panel":  "1",
                          "Type":  "Button",
                          "ButtonWidth":  "300",
@@ -15920,8 +15920,8 @@ $sync.configs.feature = @'
                          "link":  "https://winutil.christitus.com/code-reference/features/fixes/dism"
                      },
     "WPFFixesWinget":  {
-                           "Content":  "ãÏíÑ ÇáÍÒã (WinGet) - ÅÚÇÏÉ ÊËÈíÊ",
-                           "category":  "ÅÕáÇÍÇÊ ÇáäÙÇã",
+                           "Content":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ (WinGet) - ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½",
+                           "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                            "panel":  "1",
                            "Type":  "Button",
                            "ButtonWidth":  "300",
@@ -15929,8 +15929,8 @@ $sync.configs.feature = @'
                            "link":  "https://winutil.christitus.com/code-reference/features/fixes/winget"
                        },
     "WPFPanelComputer":  {
-                             "Content":  "ÅÏÇÑÉ ÇáßãÈíæÊÑ",
-                             "category":  "áæÍÇÊ ÊÍßã æíäÏæÒ ÇáßáÇÓíßíÉ",
+                             "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "panel":  "2",
                              "Type":  "Button",
                              "ButtonWidth":  "300",
@@ -15940,8 +15940,8 @@ $sync.configs.feature = @'
                              "link":  "https://winutil.christitus.com/code-reference/features/legacy-windows-panels/computer"
                          },
     "WPFPanelControl":  {
-                            "Content":  "áæÍÉ ÇáÊÍßã",
-                            "category":  "áæÍÇÊ ÊÍßã æíäÏæÒ ÇáßáÇÓíßíÉ",
+                            "Content":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                            "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                             "panel":  "2",
                             "Type":  "Button",
                             "ButtonWidth":  "300",
@@ -15951,8 +15951,8 @@ $sync.configs.feature = @'
                             "link":  "https://winutil.christitus.com/code-reference/features/legacy-windows-panels/control"
                         },
     "WPFPanelMouse":  {
-                          "Content":  "ÎÕÇÆÕ ÇáÝÃÑÉ",
-                          "category":  "áæÍÇÊ ÊÍßã æíäÏæÒ ÇáßáÇÓíßíÉ",
+                          "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                          "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                           "panel":  "2",
                           "Type":  "Button",
                           "ButtonWidth":  "300",
@@ -15962,8 +15962,8 @@ $sync.configs.feature = @'
                           "link":  "https://winutil.christitus.com/code-reference/features/legacy-windows-panels/mouse"
                       },
     "WPFPanelNetwork":  {
-                            "Content":  "ÇÊÕÇáÇÊ ÇáÔÈßÉ",
-                            "category":  "áæÍÇÊ ÊÍßã æíäÏæÒ ÇáßáÇÓíßíÉ",
+                            "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                            "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                             "panel":  "2",
                             "Type":  "Button",
                             "ButtonWidth":  "300",
@@ -15973,8 +15973,8 @@ $sync.configs.feature = @'
                             "link":  "https://winutil.christitus.com/code-reference/features/legacy-windows-panels/network"
                         },
     "WPFPanelPower":  {
-                          "Content":  "ÎíÇÑÇÊ ÇáØÇÞÉ",
-                          "category":  "áæÍÇÊ ÊÍßã æíäÏæÒ ÇáßáÇÓíßíÉ",
+                          "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                          "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                           "panel":  "2",
                           "Type":  "Button",
                           "ButtonWidth":  "300",
@@ -15984,8 +15984,8 @@ $sync.configs.feature = @'
                           "link":  "https://winutil.christitus.com/code-reference/features/legacy-windows-panels/power"
                       },
     "WPFPanelPrinter":  {
-                            "Content":  "ÇáÃÌåÒÉ æÇáØÇÈÚÇÊ",
-                            "category":  "áæÍÇÊ ÊÍßã æíäÏæÒ ÇáßáÇÓíßíÉ",
+                            "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                            "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                             "panel":  "2",
                             "Type":  "Button",
                             "ButtonWidth":  "300",
@@ -15995,8 +15995,8 @@ $sync.configs.feature = @'
                             "link":  "https://winutil.christitus.com/code-reference/features/legacy-windows-panels/printer"
                         },
     "WPFPanelPrograms":  {
-                             "Content":  "ÇáÈÑÇãÌ æÇáãíÒÇÊ",
-                             "category":  "áæÍÇÊ ÊÍßã æíäÏæÒ ÇáßáÇÓíßíÉ",
+                             "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "panel":  "2",
                              "Type":  "Button",
                              "ButtonWidth":  "300",
@@ -16006,8 +16006,8 @@ $sync.configs.feature = @'
                              "link":  "https://winutil.christitus.com/code-reference/features/legacy-windows-panels/programs"
                          },
     "WPFPanelRegion":  {
-                           "Content":  "ÇáãäØÞÉ æÇááÛÉ",
-                           "category":  "áæÍÇÊ ÊÍßã æíäÏæÒ ÇáßáÇÓíßíÉ",
+                           "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                           "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                            "panel":  "2",
                            "Type":  "Button",
                            "ButtonWidth":  "300",
@@ -16017,8 +16017,8 @@ $sync.configs.feature = @'
                            "link":  "https://winutil.christitus.com/code-reference/features/legacy-windows-panels/region"
                        },
     "WPFPanelSecurity":  {
-                             "Content":  "ÇáÃãÇä æÇáÕíÇäÉ",
-                             "category":  "áæÍÇÊ ÊÍßã æíäÏæÒ ÇáßáÇÓíßíÉ",
+                             "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "panel":  "2",
                              "Type":  "Button",
                              "ButtonWidth":  "300",
@@ -16028,8 +16028,8 @@ $sync.configs.feature = @'
                              "link":  "https://winutil.christitus.com/code-reference/features/legacy-windows-panels/security"
                          },
     "WPFPanelSound":  {
-                          "Content":  "ÅÚÏÇÏÇÊ ÇáÕæÊ",
-                          "category":  "áæÍÇÊ ÊÍßã æíäÏæÒ ÇáßáÇÓíßíÉ",
+                          "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½",
+                          "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                           "panel":  "2",
                           "Type":  "Button",
                           "ButtonWidth":  "300",
@@ -16039,8 +16039,8 @@ $sync.configs.feature = @'
                           "link":  "https://winutil.christitus.com/code-reference/features/legacy-windows-panels/sound"
                       },
     "WPFPanelSystem":  {
-                           "Content":  "ÎÕÇÆÕ ÇáäÙÇã",
-                           "category":  "áæÍÇÊ ÊÍßã æíäÏæÒ ÇáßáÇÓíßíÉ",
+                           "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                           "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                            "panel":  "2",
                            "Type":  "Button",
                            "ButtonWidth":  "300",
@@ -16050,8 +16050,8 @@ $sync.configs.feature = @'
                            "link":  "https://winutil.christitus.com/code-reference/features/legacy-windows-panels/system"
                        },
     "WPFPanelTimedate":  {
-                             "Content":  "ÇáÊÇÑíÎ æÇáæÞÊ",
-                             "category":  "áæÍÇÊ ÊÍßã æíäÏæÒ ÇáßáÇÓíßíÉ",
+                             "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "panel":  "2",
                              "Type":  "Button",
                              "ButtonWidth":  "300",
@@ -16061,8 +16061,8 @@ $sync.configs.feature = @'
                              "link":  "https://winutil.christitus.com/code-reference/features/legacy-windows-panels/timedate"
                          },
     "WPFPanelFirewall":  {
-                             "Content":  "ÌÏÇÑ ÍãÇíÉ Windows Defender",
-                             "category":  "áæÍÇÊ ÊÍßã æíäÏæÒ ÇáßáÇÓíßíÉ",
+                             "Content":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ Windows Defender",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "panel":  "2",
                              "Type":  "Button",
                              "ButtonWidth":  "300",
@@ -16072,8 +16072,8 @@ $sync.configs.feature = @'
                              "link":  "https://winutil.christitus.com/code-reference/features/legacy-windows-panels/firewall"
                          },
     "WPFPanelRestore":  {
-                            "Content":  "ÇÓÊÚÇÏÉ ÇáäÙÇã",
-                            "category":  "áæÍÇÊ ÊÍßã æíäÏæÒ ÇáßáÇÓíßíÉ",
+                            "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                            "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                             "panel":  "2",
                             "Type":  "Button",
                             "ButtonWidth":  "300",
@@ -16083,8 +16083,8 @@ $sync.configs.feature = @'
                             "link":  "https://winutil.christitus.com/code-reference/features/legacy-windows-panels/restore"
                         },
     "WPFWinUtilInstallPSProfile":  {
-                                       "Content":  "ãáÝ ÊÚÑíÝ CTT PowerShell - ÊËÈíÊ",
-                                       "category":  "ãáÝ ÊÚÑíÝ PowerShell (ÇáÅÕÏÇÑ 7+ ÝÞØ)",
+                                       "Content":  "ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ CTT PowerShell - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                       "category":  "ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ PowerShell (ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ 7+ ï¿½ï¿½ï¿½)",
                                        "panel":  "2",
                                        "Type":  "Button",
                                        "ButtonWidth":  "300",
@@ -16092,8 +16092,8 @@ $sync.configs.feature = @'
                                        "link":  "https://winutil.christitus.com/code-reference/features/powershell-profile-powershell-7--only/installpsprofile"
                                    },
     "WPFWinUtilUninstallPSProfile":  {
-                                         "Content":  "ãáÝ ÊÚÑíÝ CTT PowerShell - ÅÒÇáÉ",
-                                         "category":  "ãáÝ ÊÚÑíÝ PowerShell (ÇáÅÕÏÇÑ 7+ ÝÞØ)",
+                                         "Content":  "ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ CTT PowerShell - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                         "category":  "ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ PowerShell (ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ 7+ ï¿½ï¿½ï¿½)",
                                          "panel":  "2",
                                          "Type":  "Button",
                                          "ButtonWidth":  "300",
@@ -16101,8 +16101,8 @@ $sync.configs.feature = @'
                                          "link":  "https://winutil.christitus.com/code-reference/features/powershell-profile-powershell-7--only/uninstallpsprofile"
                                      },
     "WPFWinUtilSSHServer":  {
-                                "Content":  "ÎÇÏã OpenSSH - ÊÝÚíá",
-                                "category":  "ÇáæÕæá Úä ÈõÚÏ",
+                                "Content":  "ï¿½ï¿½ï¿½ï¿½ OpenSSH - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½",
                                 "panel":  "2",
                                 "Type":  "Button",
                                 "ButtonWidth":  "300",
@@ -16321,9 +16321,9 @@ $sync.configs.themes = @'
 $sync.configs.tweaks = @'
 {
     "WPFTweaksActivity":  {
-                              "Content":  "ÓÌá ÇáäÔÇØ - ÊÚØíá",
-                              "Description":  "íãÓÍ ÓÌá ÇáÃäÔØÉ æíãäÚ æíäÏæÒ ãä ÌãÚ ÈíÇäÇÊ ÇÓÊÎÏÇãß ááÊØÈíÞÇÊ æÇáãáÝÇÊ.",
-                              "category":  "ÊÚÏíáÇÊ ÃÓÇÓíÉ",
+                              "Content":  "ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                              "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "panel":  "1",
                               "registry":  [
                                                {
@@ -16351,9 +16351,9 @@ $sync.configs.tweaks = @'
                               "link":  "https://winutil.christitus.com/code-reference/tweaks/essential-tweaks/activity"
                           },
     "WPFTweaksHiber":  {
-                           "Content":  "æÖÚ ÇáÅÓÈÇÊ (Hibernation) - ÊÚØíá",
-                           "Description":  "íÚØøá æÖÚ ÇáÅÓÈÇÊ æíÍÐÝ ãáÝ hiberfil.sys áÊæÝíÑ ãÓÇÍÉ ßÈíÑÉ Úáì ÞÑÕ ÇáäÙÇã.",
-                           "category":  "ÊÚÏíáÇÊ ÃÓÇÓíÉ",
+                           "Content":  "ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (Hibernation) - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                           "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ hiberfil.sys ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                           "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                            "panel":  "1",
                            "registry":  [
                                             {
@@ -16380,9 +16380,9 @@ $sync.configs.tweaks = @'
                            "link":  "https://winutil.christitus.com/code-reference/tweaks/essential-tweaks/hiber"
                        },
     "WPFTweaksWidget":  {
-                            "Content":  "ÇáÃÏæÇÊ ÇáãÕÛÑÉ (Widgets) - ÅÒÇáÉ",
-                            "Description":  "íÒíá áæÍÉ ÇáÃÏæÇÊ ÇáãÕÛÑÉ æÇáÃÎÈÇÑ ãä ÔÑíØ ÇáãåÇã.",
-                            "category":  "ÊÚÏíáÇÊ ÃÓÇÓíÉ",
+                            "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (Widgets) - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                            "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                            "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                             "panel":  "1",
                             "InvokeScript":  [
                                                  "\r\n      # Sometimes if you dont stop the Widgets process the removal may fail\r\n\r\n      Get-Process *Widget* | Stop-Process\r\n      Get-AppxPackage Microsoft.WidgetsPlatformRuntime -AllUsers | Remove-AppxPackage -AllUsers\r\n      Get-AppxPackage MicrosoftWindows.Client.WebExperience -AllUsers | Remove-AppxPackage -AllUsers\r\n\r\n      Invoke-WinUtilExplorerUpdate -action \"restart\"\r\n      Write-Host \"Removed widgets\"\r\n      "
@@ -16390,9 +16390,9 @@ $sync.configs.tweaks = @'
                             "link":  "https://winutil.christitus.com/code-reference/tweaks/essential-tweaks/widget"
                         },
     "WPFTweaksRevertStartMenu":  {
-                                     "Content":  "ÊÎØíØ ÞÇÆãÉ ÇÈÏÃ ÇáßáÇÓíßí - ÇÓÊÚÇÏÉ",
-                                     "Description":  "íÚíÏ ÊÕãíã ÞÇÆãÉ ÇÈÏÃ ÇáßáÇÓíßíÉ Ýí æíäÏæÒ 10.",
-                                     "category":  "ÊÚÏíáÇÊ ÃÓÇÓíÉ",
+                                     "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                     "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ 10.",
+                                     "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                      "panel":  "1",
                                      "registry":  [
                                                       {
@@ -16406,9 +16406,9 @@ $sync.configs.tweaks = @'
                                      "link":  "https://winutil.christitus.com/code-reference/tweaks/essential-tweaks/revertstartmenu"
                                  },
     "WPFTweaksDisableStoreSearch":  {
-                                        "Content":  "ÊæÕíÇÊ ãÊÌÑ ãÇíßÑæÓæÝÊ Ýí ÇáÈÍË - ÊÚØíá",
-                                        "Description":  "íãäÚ ÙåæÑ ÇÞÊÑÇÍÇÊ ÊØÈíÞÇÊ ÇáãÊÌÑ ÚäÏ ÇáÈÍË Ýí ÞÇÆãÉ ÇÈÏÃ.",
-                                        "category":  "ÊÚÏíáÇÊ ÃÓÇÓíÉ",
+                                        "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                        "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½.",
+                                        "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                         "panel":  "1",
                                         "InvokeScript":  [
                                                              "icacls \"$Env:LocalAppData\\Packages\\Microsoft.WindowsStore_8wekyb3d8bbwe\\LocalState\\store.db\" /deny *S-1-1-0:F"
@@ -16419,9 +16419,9 @@ $sync.configs.tweaks = @'
                                         "link":  "https://winutil.christitus.com/code-reference/tweaks/essential-tweaks/disablestoresearch"
                                     },
     "WPFTweaksLocation":  {
-                              "Content":  "ÊÊÈÚ ÇáãæÞÚ ÇáÌÛÑÇÝí - ÊÚØíá",
-                              "Description":  "íæÞÝ ÎÏãÇÊ ÊÍÏíÏ ÇáãæÞÚ ÇáÌÛÑÇÝí ááäÙÇã æÇáÊØÈíÞÇÊ.",
-                              "category":  "ÊÚÏíáÇÊ ÃÓÇÓíÉ",
+                              "Content":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                              "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "panel":  "1",
                               "service":  [
                                               {
@@ -16456,9 +16456,9 @@ $sync.configs.tweaks = @'
                               "link":  "https://winutil.christitus.com/code-reference/tweaks/essential-tweaks/location"
                           },
     "WPFTweaksServices":  {
-                              "Content":  "ÎÏãÇÊ ÇáäÙÇã ÛíÑ ÇáÖÑæÑíÉ - ÖÈØ Åáì íÏæí",
-                              "Description":  "íÖÈØ ÚÔÑÇÊ ÇáÎÏãÇÊ ÇáÎáÝíÉ áÊÚãá ÚäÏ ÇáÍÇÌÉ ÝÞØ ÈÏáÇð ãä ÇáÊÔÛíá ÇáÊáÞÇÆí ÇáÏÇÆã.",
-                              "category":  "ÊÚÏíáÇÊ ÃÓÇÓíÉ",
+                              "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½",
+                              "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "panel":  "1",
                               "service":  [
                                               {
@@ -16490,9 +16490,9 @@ $sync.configs.tweaks = @'
                               "link":  "https://winutil.christitus.com/code-reference/tweaks/essential-tweaks/services"
                           },
     "WPFTweaksSvcHostSplitting":  {
-                                      "Content":  "ÊÞÓíã ÚãáíÇÊ svchost.exe - ÊÚØíá",
-                                      "Description":  "íÏãÌ ÚãáíÇÊ ÇáäÙÇã Ýí ÐÇßÑÉ ãæÍÏÉ ááÃÌåÒÉ ÐÇÊ ÇáÐÇßÑÉ ÇáÃßÈÑ ãä 4 ÌíÌÇÈÇíÊ.",
-                                      "category":  "z__ÊÚÏíáÇÊ ãÊÞÏãÉ - ÇÍÐÑ",
+                                      "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ svchost.exe - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                      "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ 4 ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                                      "category":  "z__ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½",
                                       "panel":  "1",
                                       "InvokeScript":  [
                                                            "\r\n      # A threshold above the physical memory disables svchost service splitting\r\n      $Memory = (Get-CimInstance Win32_PhysicalMemory | Measure-Object Capacity -Sum).Sum / 1KB\r\n      Set-ItemProperty -Path \"HKLM:\\SYSTEM\\CurrentControlSet\\Control\" -Name SvcHostSplitThresholdInKB -Value $Memory -Type DWord\r\n      "
@@ -16503,9 +16503,9 @@ $sync.configs.tweaks = @'
                                       "link":  "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/svchostsplitting"
                                   },
     "WPFTweaksBraveDebloat":  {
-                                  "Content":  "ãÊÕÝÍ Brave - ÅÒÇáÉ ÇáãíÒÇÊ ÛíÑ ÇáÖÑæÑíÉ",
-                                  "Description":  "íÚØøá ÇáãßÇÝÂÊ æÇáÚãáÇÊ ÇáÑÞãíÉ æÇáÐßÇÁ ÇáÇÕØäÇÚí æÇáÊÊÈÚ Ýí ãÊÕÝÍ Brave.",
-                                  "category":  "z__ÊÚÏíáÇÊ ãÊÞÏãÉ - ÇÍÐÑ",
+                                  "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ Brave - ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                  "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ Brave.",
+                                  "category":  "z__ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½",
                                   "panel":  "1",
                                   "registry":  [
                                                    {
@@ -16596,9 +16596,9 @@ $sync.configs.tweaks = @'
                                   "link":  "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/bravedebloat"
                               },
     "WPFTweaksDisableWarningForUnsignedRdp":  {
-                                                  "Content":  "ÊÍÐíÑ ãáÝÇÊ RDP ÛíÑ ÇáãæÞøÚÉ - ÊÚØíá",
-                                                  "Description":  "íáÛí ÑÓÇáÉ ÇáÊÍÐíÑ ÇáÃãäí ÚäÏ ÝÊÍ ÇÎÊÕÇÑÇÊ ÇáÇÊÕÇá ÈÓØÍ ÇáãßÊÈ ÇáÈÚíÏ.",
-                                                  "category":  "z__ÊÚÏíáÇÊ ãÊÞÏãÉ - ÇÍÐÑ",
+                                                  "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ RDP ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                                  "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                                                  "category":  "z__ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½",
                                                   "panel":  "1",
                                                   "registry":  [
                                                                    {
@@ -16619,9 +16619,9 @@ $sync.configs.tweaks = @'
                                                   "link":  "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/disablewarningforunsignedrdp"
                                               },
     "WPFTweaksEdgeDebloat":  {
-                                 "Content":  "ãÊÕÝÍ Microsoft Edge - ÊÞáíá ÇáãíÒÇÊ ÇáÒÇÆÏÉ",
-                                 "Description":  "íÚØøá ÇáÊÊÈÚ¡ ÇáãÓÇÚÏ ÇáÐßí¡ ÇáÊÍÏíËÇÊ ÇáÎáÝíÉ¡ æÇáãíÒÇÊ ÇáÊÓæíÞíÉ Ýí Edge.",
-                                 "category":  "z__ÊÚÏíáÇÊ ãÊÞÏãÉ - ÇÍÐÑ",
+                                 "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ Microsoft Edge - ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                 "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½Ú¡ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½É¡ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ Edge.",
+                                 "category":  "z__ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½",
                                  "panel":  "1",
                                  "registry":  [
                                                   {
@@ -16747,9 +16747,9 @@ $sync.configs.tweaks = @'
                                  "link":  "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/edgedebloat"
                              },
     "WPFTweaksConsumerFeatures":  {
-                                      "Content":  "ãíÒÇÊ ÇáãÓÊåáß æÇáÊØÈíÞÇÊ ÇáÊáÞÇÆíÉ - ÊÚØíá",
-                                      "Description":  "íãäÚ æíäÏæÒ ãä ÊËÈíÊ ÊØÈíÞÇÊ æÃáÚÇÈ ÊÑæíÌíÉ ÊáÞÇÆíÇð Ïæä ÅÐäß.",
-                                      "category":  "ÊÚÏíáÇÊ ÃÓÇÓíÉ",
+                                      "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                      "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½.",
+                                      "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                       "panel":  "1",
                                       "registry":  [
                                                        {
@@ -16763,9 +16763,9 @@ $sync.configs.tweaks = @'
                                       "link":  "https://winutil.christitus.com/code-reference/tweaks/essential-tweaks/consumerfeatures"
                                   },
     "WPFTweaksTelemetry":  {
-                               "Content":  "ÇáÊÊÈÚ æÌãÚ ÇáÈíÇäÇÊ (Telemetry) - ÊÚØíá",
-                               "Description":  "íæÞÝ ÅÑÓÇá ÈíÇäÇÊ ÇáÇÓÊÎÏÇã æÇáÊÔÎíÕ æÇáãåÇã ÇáãÌÏæáÉ ÇáÎÇÕÉ ÈÇáÊÊÈÚ Åáì ãÇíßÑæÓæÝÊ.",
-                               "category":  "ÊÚÏíáÇÊ ÃÓÇÓíÉ",
+                               "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (Telemetry) - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                               "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                               "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                "panel":  "1",
                                "service":  [
                                                {
@@ -16881,9 +16881,9 @@ $sync.configs.tweaks = @'
                                "link":  "https://winutil.christitus.com/code-reference/tweaks/essential-tweaks/telemetry"
                            },
     "WPFTweaksDeliveryOptimization":  {
-                                          "Content":  "ÊÍÓíä ÇáÊÓáíã (P2P Updates) - ÊÚØíá",
-                                          "Description":  "íãäÚ ÌåÇÒß ãä ãÔÇÑßÉ æÑÝÚ ãáÝÇÊ ÊÍÏíËÇÊ æíäÏæÒ áÃÌåÒÉ ÃÎÑì ÚÈÑ ÇáÅäÊÑäÊ.",
-                                          "category":  "ÊÚÏíáÇÊ ÃÓÇÓíÉ",
+                                          "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (P2P Updates) - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                          "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                                          "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                           "panel":  "1",
                                           "registry":  [
                                                            {
@@ -16897,9 +16897,9 @@ $sync.configs.tweaks = @'
                                           "link":  "https://winutil.christitus.com/code-reference/tweaks/essential-tweaks/deliveryoptimization"
                                       },
     "WPFTweaksRemoveEdge":  {
-                                "Content":  "ãÊÕÝÍ Microsoft Edge - ÅÒÇáÉ",
-                                "Description":  "íÒíá ãÊÕÝÍ ãÇíßÑæÓæÝÊ ÅíÏÌ ãä ÇáäÙÇã.",
-                                "category":  "z__ÊÚÏíáÇÊ ãÊÞÏãÉ - ÇÍÐÑ",
+                                "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ Microsoft Edge - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                                "category":  "z__ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½",
                                 "panel":  "1",
                                 "InvokeScript":  [
                                                      "\r\n      $EdgeAppDir = \"$Env:ProgramFiles (x86)\\Microsoft\\Edge\\Application\"\r\n      $Path = $null\r\n      if (Test-Path -LiteralPath $EdgeAppDir -ErrorAction Stop) {\r\n          $InstallerPattern = Join-Path $EdgeAppDir \"*\\Installer\\setup.exe\"\r\n          if (Test-Path -Path $InstallerPattern -ErrorAction Stop) {\r\n              $Path = Resolve-Path -Path $InstallerPattern -ErrorAction Stop | Select-Object -Last 1\r\n          }\r\n      }\r\n\r\n      if ($Path) {\r\n          New-Item -Path \"$Env:SystemRoot\\SystemApps\\Microsoft.MicrosoftEdge_8wekyb3d8bbwe\\MicrosoftEdge.exe\" -Force\r\n          Start-Process -FilePath $Path -ArgumentList \"--uninstall --system-level --force-uninstall --delete-profile\" -Wait\r\n          Write-Host \"Microsoft Edge was removed\"\r\n      } else {\r\n          Write-Host \"Microsoft Edge is not installed\"\r\n      }\r\n      "
@@ -16910,9 +16910,9 @@ $sync.configs.tweaks = @'
                                 "link":  "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/removeedge"
                             },
     "WPFTweaksDisableBitLocker":  {
-                                      "Content":  "ÊÔÝíÑ ÇáÃÞÑÇÕ (BitLocker) - ÊÚØíá",
-                                      "Description":  "íÚØøá ÇáÊÔÝíÑ ÇáÊáÞÇÆí ááÃÞÑÇÕ Ýí æíäÏæÒ 11.",
-                                      "category":  "ÊÚÏíáÇÊ ÃÓÇÓíÉ",
+                                      "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (BitLocker) - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                      "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ 11.",
+                                      "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                       "panel":  "1",
                                       "InvokeScript":  [
                                                            "\r\n      $bitLockerVolume = Get-BitLockerVolume -MountPoint $Env:SystemDrive -ErrorAction Stop\r\n\r\n      if ($bitLockerVolume.VolumeStatus -eq \u0027FullyDecrypted\u0027) {\r\n          Write-Host \"BitLocker is already disabled on $($Env:SystemDrive).\"\r\n      } else {\r\n          Disable-BitLocker -MountPoint $Env:SystemDrive -ErrorAction Stop\r\n      }\r\n      "
@@ -16923,9 +16923,9 @@ $sync.configs.tweaks = @'
                                       "link":  "https://winutil.christitus.com/code-reference/tweaks/essential-tweaks/disablebitlocker"
                                   },
     "WPFTweaksUTC":  {
-                         "Content":  "ÇáÊÇÑíÎ æÇáæÞÊ - ÖÈØ ÇáÓÇÚÉ Úáì ÇáÊæÞíÊ ÇáÚÇáãí (UTC)",
-                         "Description":  "ãÝíÏ ÚäÏ ÊËÈíÊ áíäßÓ ÈÌÇäÈ æíäÏæÒ áãäÚ ÇÎÊáÇÝ ÇáÓÇÚÉ Èíä ÇáäÙÇãíä.",
-                         "category":  "z__ÊÚÏíáÇÊ ãÊÞÏãÉ - ÇÍÐÑ",
+                         "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (UTC)",
+                         "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                         "category":  "z__ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½",
                          "panel":  "1",
                          "registry":  [
                                           {
@@ -16939,9 +16939,9 @@ $sync.configs.tweaks = @'
                          "link":  "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/utc"
                      },
     "WPFTweaksRemoveOneDrive":  {
-                                    "Content":  "ÊØÈíÞ OneDrive - ÅÒÇáÉ ßÇãáÉ",
-                                    "Description":  "íÒíá ÈÑäÇãÌ ÇáÊÎÒíä ÇáÓÍÇÈí OneDrive æÊßÇãáå ãä ãÓÊßÔÝ ÇáãáÝÇÊ.",
-                                    "category":  "z__ÊÚÏíáÇÊ ãÊÞÏãÉ - ÇÍÐÑ",
+                                    "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ OneDrive - ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                    "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ OneDrive ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                                    "category":  "z__ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½",
                                     "panel":  "1",
                                     "InvokeScript":  [
                                                          "\r\n      $OneDrivePath = $Env:OneDrive\r\n      $OneDriveFolderExists = -not [string]::IsNullOrWhiteSpace($OneDrivePath) -and (Test-Path -LiteralPath $OneDrivePath -PathType Container -ErrorAction Stop)\r\n\r\n      if ($OneDriveFolderExists) {\r\n          $OneDriveAcl = Get-Acl -LiteralPath $OneDrivePath -ErrorAction Stop\r\n      } else {\r\n          Write-Host \"OneDrive folder is already absent; skipping folder permissions and cleanup.\"\r\n      }\r\n\r\n      try {\r\n          if ($OneDriveFolderExists) {\r\n              # Protect user files while the uninstaller runs.\r\n              icacls $OneDrivePath /deny \"*S-1-5-32-544:(D,DC)\"\r\n              if ($LASTEXITCODE -ne 0) { throw \"Unable to protect the OneDrive folder (icacls exit code $LASTEXITCODE).\" }\r\n          }\r\n\r\n          Write-Host \"Uninstalling OneDrive...\"\r\n          Start-Process -FilePath (Join-Path $Env:SystemRoot \"System32\\OneDriveSetup.exe\") -ArgumentList \u0027/uninstall\u0027 -Wait -ErrorAction Stop\r\n\r\n          # Some of OneDrive files use explorer, and OneDrive uses FileCoAuth\r\n          Write-Host \"Removing leftover OneDrive Files...\"\r\n\r\n          Get-Process -ErrorAction Stop | Where-Object ProcessName -eq \u0027FileCoAuth\u0027 | Stop-Process -ErrorAction Stop\r\n          Get-Process -ErrorAction Stop | Where-Object ProcessName -eq \u0027Explorer\u0027 | Stop-Process -ErrorAction Stop\r\n\r\n          $OneDriveLeftovers = @(\"$Env:LocalAppData\\Microsoft\\OneDrive\", \"$Env:ProgramData\\Microsoft OneDrive\")\r\n          foreach ($LeftoverPath in $OneDriveLeftovers) {\r\n              if (Test-Path -LiteralPath $LeftoverPath -ErrorAction Stop) {\r\n                  Remove-Item -LiteralPath $LeftoverPath -Recurse -Force -ErrorAction Stop\r\n              }\r\n          }\r\n      } finally {\r\n          if ($OneDriveFolderExists) {\r\n              # Restore access even when uninstall or leftover cleanup fails.\r\n              Set-Acl -LiteralPath $OneDrivePath -AclObject $OneDriveAcl -ErrorAction Stop\r\n          }\r\n      }\r\n\r\n      if ($OneDriveFolderExists -and -not (Get-ChildItem -LiteralPath $OneDrivePath -Force -ErrorAction Stop)) {\r\n          # Refuse to delete if files appeared after the emptiness check.\r\n          [System.IO.Directory]::Delete($OneDrivePath, $false)\r\n          [Environment]::SetEnvironmentVariable(\u0027OneDrive\u0027, $null, \u0027User\u0027)\r\n      }\r\n\r\n      # OneSyncSvc is a per-user template; Get-Service only exposes user instances.\r\n      # Skip the operation if this Windows installation has no template.\r\n      if (Test-Path -LiteralPath \u0027HKLM:\\SYSTEM\\CurrentControlSet\\Services\\OneSyncSvc\u0027) {\r\n          Set-Service -Name OneSyncSvc -StartupType Disabled\r\n      }\r\n      "
@@ -16952,9 +16952,9 @@ $sync.configs.tweaks = @'
                                     "link":  "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/removeonedrive"
                                 },
     "WPFTweaksRemoveHomeAndGallery":  {
-                                          "Content":  "ÇáÕÝÍÉ ÇáÑÆíÓíÉ æÇáãÚÑÖ Ýí ãÓÊßÔÝ ÇáãáÝÇÊ - ÅÒÇáÉ",
-                                          "Description":  "íÎÝí ÃíÞæäÊí Home æ Gallery ãä ÇáÞÇÆãÉ ÇáÌÇäÈíÉ áãÓÊßÔÝ ÇáãáÝÇÊ.",
-                                          "category":  "z__ÊÚÏíáÇÊ ãÊÞÏãÉ - ÇÍÐÑ",
+                                          "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                          "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ Home ï¿½ Gallery ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                                          "category":  "z__ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½",
                                           "panel":  "1",
                                           "registry":  [
                                                            {
@@ -16982,9 +16982,9 @@ $sync.configs.tweaks = @'
                                           "link":  "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/removehomeandgallery"
                                       },
     "WPFTweaksDisplay":  {
-                             "Content":  "ÇáÊÃËíÑÇÊ ÇáÈÕÑíÉ - ÖÈØ áÃÝÖá ÃÏÇÁ",
-                             "Description":  "íÚØøá ÍÑßÇÊ ÇáäæÇÝÐ æÇáÙáÇá ÛíÑ ÇáÖÑæÑíÉ áÊÓÑíÚ ÇÓÊÌÇÈÉ ÇáæÇÌåÉ.",
-                             "category":  "z__ÊÚÏíáÇÊ ãÊÞÏãÉ - ÇÍÐÑ",
+                             "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½",
+                             "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                             "category":  "z__ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½",
                              "panel":  "1",
                              "registry":  [
                                               {
@@ -17067,9 +17067,9 @@ $sync.configs.tweaks = @'
                              "link":  "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/display"
                          },
     "WPFTweaksReservedStorage":  {
-                                     "Content":  "ÇáãÓÇÍÉ ÇáãÍÌæÒÉ ááÊÍÏíËÇÊ - ÊÚØíá",
-                                     "Description":  "íÍÑÑ ÍæÇáí 7 ÌíÌÇÈÇíÊ íÍÌÒåÇ æíäÏæÒ ãÓÈÞÇð ááÊÍÏíËÇÊ.",
-                                     "category":  "z__ÊÚÏíáÇÊ ãÊÞÏãÉ - ÇÍÐÑ",
+                                     "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                     "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ 7 ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                                     "category":  "z__ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½",
                                      "panel":  "1",
                                      "InvokeScript":  [
                                                           "DISM /Online /Set-ReservedStorageState /State:Disabled"
@@ -17080,9 +17080,9 @@ $sync.configs.tweaks = @'
                                      "link":  "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/reservedstorage"
                                  },
     "WPFTweaksRestorePoint":  {
-                                  "Content":  "äÞØÉ ÇÓÊÚÇÏÉ ááäÙÇã - ÅäÔÇÁ ÇáÂä",
-                                  "Description":  "íäÔÆ äÞØÉ ÇÓÊÚÇÏÉ ÝæÑíÉ áÍãÇíÉ äÙÇãß ÞÈá ÊØÈíÞ ÇáÊÚÏíáÇÊ.",
-                                  "category":  "ÊÚÏíáÇÊ ÃÓÇÓíÉ",
+                                  "Content":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½",
+                                  "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                                  "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                   "panel":  "1",
                                   "Checked":  "False",
                                   "registry":  [
@@ -17100,9 +17100,9 @@ $sync.configs.tweaks = @'
                                   "link":  "https://winutil.christitus.com/code-reference/tweaks/essential-tweaks/restorepoint"
                               },
     "WPFTweaksEndTaskOnTaskbar":  {
-                                      "Content":  "ÅäåÇÁ ÇáãåãÉ ÈÇáÒÑ ÇáÃíãä Úáì ÔÑíØ ÇáãåÇã - ÊÝÚíá",
-                                      "Description":  "íÖíÝ ÎíÇÑ (ÅäåÇÁ ÇáãåãÉ) ãÈÇÔÑÉ ÚäÏ ÇáäÞÑ ÈÇáÒÑ ÇáÃíãä Úáì ÃíÞæäÉ ÇáÈÑäÇãÌ Ýí ÔÑíØ ÇáãåÇã.",
-                                      "category":  "ÊÚÏíáÇÊ ÃÓÇÓíÉ",
+                                      "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                      "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ (ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½) ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                                      "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                       "panel":  "1",
                                       "registry":  [
                                                        {
@@ -17116,9 +17116,9 @@ $sync.configs.tweaks = @'
                                       "link":  "https://winutil.christitus.com/code-reference/tweaks/essential-tweaks/endtaskontaskbar"
                                   },
     "WPFTweaksStorage":  {
-                             "Content":  "ÇÓÊÔÚÇÑ ÇáÊÎÒíä (Storage Sense) - ÊÚØíá",
-                             "Description":  "íæÞÝ ÇáÊäÙíÝ ÇáÊáÞÇÆí ááãáÝÇÊ ÇáãÄÞÊÉ æÓáÉ ÇáãÍÐæÝÇÊ.",
-                             "category":  "z__ÊÚÏíáÇÊ ãÊÞÏãÉ - ÇÍÐÑ",
+                             "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (Storage Sense) - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                             "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                             "category":  "z__ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½",
                              "panel":  "1",
                              "registry":  [
                                               {
@@ -17132,9 +17132,9 @@ $sync.configs.tweaks = @'
                              "link":  "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/storage"
                          },
     "WPFTweaksWindowsAI":  {
-                               "Content":  "ÇáÐßÇÁ ÇáÇÕØäÇÚí Ýí æíäÏæÒ (Copilot \u0026 Recall) - ÊÚØíá æÅÒÇáÉ",
-                               "Description":  "íÒíá ãßæäÇÊ Copilot æ Recall æãíÒÇÊ ÇáÐßÇÁ ÇáÇÕØäÇÚí ÇáãÏãÌÉ Ýí ÇáäÙÇã.",
-                               "category":  "z__ÊÚÏíáÇÊ ãÊÞÏãÉ - ÇÍÐÑ",
+                               "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (Copilot \u0026 Recall) - ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                               "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ Copilot ï¿½ Recall ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                               "category":  "z__ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½",
                                "panel":  "1",
                                "registry":  [
                                                 {
@@ -17158,9 +17158,9 @@ $sync.configs.tweaks = @'
                                "link":  "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/windowsai"
                            },
     "WPFTweaksWPBT":  {
-                          "Content":  "ÌÏæá ÇáÈÑÇãÌ ÇáËÇÈÊÉ (WPBT) - ÊÚØíá",
-                          "Description":  "íãäÚ ÇáÔÑßÇÊ ÇáãÕäÚÉ ááæÍÉ ÇáÃã ãä ÍÞä ÈÑÇãÌ ÊáÞÇÆíÉ Ýí æíäÏæÒ ÚäÏ ÇáÅÞáÇÚ.",
-                          "category":  "ÊÚÏíáÇÊ ÃÓÇÓíÉ",
+                          "Content":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (WPBT) - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                          "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                          "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                           "panel":  "1",
                           "registry":  [
                                            {
@@ -17174,9 +17174,9 @@ $sync.configs.tweaks = @'
                           "link":  "https://winutil.christitus.com/code-reference/tweaks/essential-tweaks/wpbt"
                       },
     "WPFTweaksPreventDeviceMetadataFromNetwork":  {
-                                                      "Content":  "ÌáÈ ÈíÇäÇÊ ÇáÊÚÑíÝ ááÃÌåÒÉ ãä ÇáÔÈßÉ - ãäÚ",
-                                                      "Description":  "íãäÚ æíäÏæÒ ãä ÊÍãíá ÃíÞæäÇÊ æãÚáæãÇÊ ÇáÃÌåÒÉ ÊáÞÇÆíÇð ãä ÇáÅäÊÑäÊ.",
-                                                      "category":  "ÊÚÏíáÇÊ ÃÓÇÓíÉ",
+                                                      "Content":  "ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½",
+                                                      "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                                                      "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                                       "panel":  "1",
                                                       "registry":  [
                                                                        {
@@ -17190,9 +17190,9 @@ $sync.configs.tweaks = @'
                                                       "link":  "https://winutil.christitus.com/code-reference/tweaks/essential-tweaks/preventdevicemetadatafromnetwork"
                                                   },
     "WPFTweaksRazerBlock":  {
-                                "Content":  "ÇáÊËÈíÊ ÇáÊáÞÇÆí áÈÑÇãÌ Razer - ÍÙÑ",
-                                "Description":  "íãäÚ ÊËÈíÊ ÈÑäÇãÌ Razer Synapse ÊáÞÇÆíÇð ÚäÏ ÊæÕíá ÝÃÑÉ Ãæ áæÍÉ ãÝÇÊíÍ Razer.",
-                                "category":  "z__ÊÚÏíáÇÊ ãÊÞÏãÉ - ÇÍÐÑ",
+                                "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ Razer - ï¿½ï¿½ï¿½",
+                                "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ Razer Synapse ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ Razer.",
+                                "category":  "z__ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½",
                                 "panel":  "1",
                                 "registry":  [
                                                  {
@@ -17219,9 +17219,9 @@ $sync.configs.tweaks = @'
                                 "link":  "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/razerblock"
                             },
     "WPFTweaksLogiBlock":  {
-                               "Content":  "ãÓÇÚÏ ÊÍãíá Logitech - ÍÙÑ",
-                               "Description":  "íãäÚ ÊËÈíÊ ÈÑäÇãÌ Logitech Download Assistant ÊáÞÇÆíÇð ÚäÏ ÊæÕíá ãáÍÞÇÊ áæÌíÊß.",
-                               "category":  "z__ÊÚÏíáÇÊ ãÊÞÏãÉ - ÇÍÐÑ",
+                               "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ Logitech - ï¿½ï¿½ï¿½",
+                               "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ Logitech Download Assistant ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                               "category":  "z__ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½",
                                "panel":  "1",
                                "InvokeScript":  [
                                                     "\r\n      Stop-Process -Name \"logi_download_assistant\" -Force -ErrorAction SilentlyContinue\r\n\r\n      $ProgramFiles64 = if ($Env:ProgramW6432) { $Env:ProgramW6432 } else { $Env:ProgramFiles }\r\n      $LogiPath = \"$ProgramFiles64\\LogiDownloadAssistant\"\r\n\r\n      if (Test-Path $LogiPath) {\r\n        Remove-Item $LogiPath\\* -Recurse -Force\r\n      } else {\r\n        New-Item -Path $LogiPath -ItemType Directory\r\n      }\r\n\r\n      icacls $LogiPath /deny \"*S-1-1-0:(W)\"\r\n      if ($LASTEXITCODE -ne 0) { throw \"icacls failed to deny write access on $LogiPath (exit code $LASTEXITCODE)\" }\r\n      "
@@ -17232,9 +17232,9 @@ $sync.configs.tweaks = @'
                                "link":  "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/logiblock"
                            },
     "WPFTweaksDisableNotifications":  {
-                                          "Content":  "ÅÔÚÇÑÇÊ ÇáäÙÇã æÔÑíØ ÇáãåÇã - ÊÚØíá",
-                                          "Description":  "íæÞÝ ÙåæÑ ÇáÅÔÚÇÑÇÊ ÇáãäÈËÞÉ Ýí ÔÑíØ ÇáãåÇã.",
-                                          "category":  "z__ÊÚÏíáÇÊ ãÊÞÏãÉ - ÇÍÐÑ",
+                                          "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                          "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                                          "category":  "z__ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½",
                                           "panel":  "1",
                                           "registry":  [
                                                            {
@@ -17255,9 +17255,9 @@ $sync.configs.tweaks = @'
                                           "link":  "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/disablenotifications"
                                       },
     "WPFTweaksBlockAdobeNet":  {
-                                   "Content":  "ÍÙÑ ÎæÇÏã ÊÊÈÚ Adobe - ÊÝÚíá",
-                                   "Description":  "íÖíÝ äØÇÞÇÊ ÇáÊÊÈÚ æÇáÊÍÞÞ ÇáÎÇÕÉ ÈÔÑßÉ Adobe Åáì ãáÝ Hosts.",
-                                   "category":  "z__ÊÚÏíáÇÊ ãÊÞÏãÉ - ÇÍÐÑ",
+                                   "Content":  "ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ Adobe - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                   "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ Adobe ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ Hosts.",
+                                   "category":  "z__ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½",
                                    "panel":  "1",
                                    "InvokeScript":  [
                                                         "\r\n      $hostsUrl = Invoke-RestMethod -Uri https://github.com/Ruddernation-Designs/Adobe-URL-Block-List/raw/refs/heads/master/hosts\r\n      Add-Content -Path \"$Env:SystemRoot\\System32\\drivers\\etc\\hosts\" -Value $hostsUrl\r\n\r\n      ipconfig /flushdns\r\n      Write-Host \u0027Added Adobe url block list from host file\u0027\r\n      "
@@ -17268,9 +17268,9 @@ $sync.configs.tweaks = @'
                                    "link":  "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/blockadobenet"
                                },
     "WPFTweaksRightClickMenu":  {
-                                    "Content":  "ÞÇÆãÉ ÇáäÞÑ ÇáÃíãä ÇáßáÇÓíßíÉ - ÇÓÊÚÇÏÉ",
-                                    "Description":  "íÚíÏ ÞÇÆãÉ ÇáÓíÇÞ ÇáßÇãáÉ ÚäÏ ÇáäÞÑ ÈÇáÒÑ ÇáÃíãä Ýí æíäÏæÒ 11 Ïæä ÇáÍÇÌÉ ááÖÛØ Úáì ÎíÇÑÇÊ ÅÖÇÝíÉ.",
-                                    "category":  "z__ÊÚÏíáÇÊ ãÊÞÏãÉ - ÇÍÐÑ",
+                                    "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                    "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ 11 ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                                    "category":  "z__ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½",
                                     "panel":  "1",
                                     "InvokeScript":  [
                                                          "Set-WinUtilClassicContextMenu"
@@ -17281,9 +17281,9 @@ $sync.configs.tweaks = @'
                                     "link":  "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/rightclickmenu"
                                 },
     "WPFTweaksDiskCleanup":  {
-                                 "Content":  "ÊäÙíÝ ÇáÞÑÕ (Disk Cleanup) - ÊÔÛíá",
-                                 "Description":  "íÔÛøá ÃÏÇÉ ÊäÙíÝ ÇáÞÑÕ áÍÐÝ ãáÝÇÊ ÇáÊÍÏíËÇÊ ÇáÞÏíãÉ æÇáãáÝÇÊ ÇáãÄÞÊÉ.",
-                                 "category":  "ÊÚÏíáÇÊ ÃÓÇÓíÉ",
+                                 "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ (Disk Cleanup) - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                 "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                                 "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                  "panel":  "1",
                                  "InvokeScript":  [
                                                       "\r\n      cleanmgr.exe /d C: /VERYLOWDISK\r\n      Dism.exe /online /Cleanup-Image /StartComponentCleanup /ResetBase\r\n      "
@@ -17291,9 +17291,9 @@ $sync.configs.tweaks = @'
                                  "link":  "https://winutil.christitus.com/code-reference/tweaks/essential-tweaks/diskcleanup"
                              },
     "WPFTweaksDeleteTempFiles":  {
-                                     "Content":  "ÇáãáÝÇÊ ÇáãÄÞÊÉ - ÍÐÝ",
-                                     "Description":  "íãÓÍ ÇáãáÝÇÊ ÇáãÄÞÊÉ ãä ãÌáÏÇÊ Temp æ Prefetch áÊæÝíÑ ÇáãÓÇÍÉ.",
-                                     "category":  "ÊÚÏíáÇÊ ÃÓÇÓíÉ",
+                                     "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½",
+                                     "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ Temp ï¿½ Prefetch ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                                     "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                      "panel":  "1",
                                      "InvokeScript":  [
                                                           "\r\n      # A temp folder always holds files something has open, including this run\u0027s own, and\r\n      # the job layer counts a logged error as a failed step\r\n      Remove-Item -Path \"$Env:Temp\\*\" -Recurse -Force -ErrorAction SilentlyContinue\r\n      Remove-Item -Path \"$Env:SystemRoot\\Temp\\*\" -Recurse -Force -ErrorAction SilentlyContinue\r\n      "
@@ -17301,9 +17301,9 @@ $sync.configs.tweaks = @'
                                      "link":  "https://winutil.christitus.com/code-reference/tweaks/essential-tweaks/deletetempfiles"
                                  },
     "WPFTweaksIPv46":  {
-                           "Content":  "ÊÝÖíá ÈÑæÊæßæá IPv4 Úáì IPv6",
-                           "Description":  "íÌÚá ÇáäÙÇã íÚØí ÇáÃæáæíÉ áÚäÇæíä IPv4 áÍá ÈØÁ ÇáÇÊÕÇá Ýí ÈÚÖ ÇáÔÈßÇÊ.",
-                           "category":  "z__ÊÚÏíáÇÊ ãÊÞÏãÉ - ÇÍÐÑ",
+                           "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ IPv4 ï¿½ï¿½ï¿½ IPv6",
+                           "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ IPv4 ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                           "category":  "z__ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½",
                            "panel":  "1",
                            "registry":  [
                                             {
@@ -17317,9 +17317,9 @@ $sync.configs.tweaks = @'
                            "link":  "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/ipv46"
                        },
     "WPFTweaksTeredo":  {
-                            "Content":  "äÝÞ ÇáÔÈßÉ Teredo - ÊÚØíá",
-                            "Description":  "íÚØøá ÈÑæÊæßæá Teredo áÊÍÓíä ÃãÇä ÇáÔÈßÉ æÊÞáíá ÇÓÊåáÇß ÇáãæÇÑÏ.",
-                            "category":  "z__ÊÚÏíáÇÊ ãÊÞÏãÉ - ÇÍÐÑ",
+                            "Content":  "ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ Teredo - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                            "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ Teredo ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                            "category":  "z__ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½",
                             "panel":  "1",
                             "registry":  [
                                              {
@@ -17339,9 +17339,9 @@ $sync.configs.tweaks = @'
                             "link":  "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/teredo"
                         },
     "WPFTweaksDisableSearchIndexing":  {
-                                           "Content":  "ÝåÑÓÉ ÇáÈÍË Ýí æíäÏæÒ - ÊÚØíá",
-                                           "Description":  "íæÞÝ ÎÏãÉ ÝåÑÓÉ ÇáãáÝÇÊ Ýí ÇáÎáÝíÉ áÊÞáíá ÇÓÊåáÇß ÇáÞÑÕ ÇáÕáÈ.",
-                                           "category":  "z__ÊÚÏíáÇÊ ãÊÞÏãÉ - ÇÍÐÑ",
+                                           "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                           "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                                           "category":  "z__ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½",
                                            "panel":  "1",
                                            "service":  [
                                                            {
@@ -17359,9 +17359,9 @@ $sync.configs.tweaks = @'
                                            "link":  "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/disablesearchindexing"
                                        },
     "WPFTweaksDisableIPv6":  {
-                                 "Content":  "ÈÑæÊæßæá IPv6 - ÊÚØíá ßÇãá",
-                                 "Description":  "íÚØøá IPv6 Úáì ÌãíÚ ãÍæáÇÊ ÇáÔÈßÉ.",
-                                 "category":  "z__ÊÚÏíáÇÊ ãÊÞÏãÉ - ÇÍÐÑ",
+                                 "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ IPv6 - ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½",
+                                 "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ IPv6 ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                                 "category":  "z__ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½",
                                  "panel":  "1",
                                  "registry":  [
                                                   {
@@ -17381,9 +17381,9 @@ $sync.configs.tweaks = @'
                                  "link":  "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/disableipv6"
                              },
     "WPFTweaksDisableBGapps":  {
-                                   "Content":  "ÊØÈíÞÇÊ ÇáÎáÝíÉ - ÊÚØíá",
-                                   "Description":  "íãäÚ ÊØÈíÞÇÊ ÇáãÊÌÑ ãä ÇáÚãá æÇÓÊåáÇß ÇáãæÇÑÏ Ýí ÇáÎáÝíÉ.",
-                                   "category":  "z__ÊÚÏíáÇÊ ãÊÞÏãÉ - ÇÍÐÑ",
+                                   "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                   "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                                   "category":  "z__ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½",
                                    "panel":  "1",
                                    "registry":  [
                                                     {
@@ -17397,9 +17397,9 @@ $sync.configs.tweaks = @'
                                    "link":  "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/disablebgapps"
                                },
     "WPFTweaksDisableExplorerAutoDiscovery":  {
-                                                  "Content":  "ÇáÇßÊÔÇÝ ÇáÊáÞÇÆí áäæÚ ÇáãÌáÏÇÊ - ÊÚØíá",
-                                                  "Description":  "íãäÚ ãÓÊßÔÝ ÇáãáÝÇÊ ãä ÊÛííÑ ØÑíÞÉ ÚÑÖ ÇáãÌáÏÇÊ ÊáÞÇÆíÇð æíÓÑøÚ ÝÊÍåÇ.",
-                                                  "category":  "ÊÚÏíáÇÊ ÃÓÇÓíÉ",
+                                                  "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                                  "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                                                  "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                                   "panel":  "1",
                                                   "InvokeScript":  [
                                                                        "\r\n      # Previously detected folders\r\n      $bags = \"HKCU:\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\Bags\"\r\n\r\n      # Folder types lookup table\r\n      $bagMRU = \"HKCU:\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\BagMRU\"\r\n\r\n      # Flush Explorer view database. Explorer creates these keys only after a folder\r\n      # view has been saved, so skip them when missing or already removed\r\n      if (Test-Path $bags) {\r\n        Remove-Item -Path $bags -Recurse -Force\r\n        Write-Host \"Removed $bags\"\r\n      }\r\n\r\n      if (Test-Path $bagMRU) {\r\n        Remove-Item -Path $bagMRU -Recurse -Force\r\n        Write-Host \"Removed $bagMRU\"\r\n      }\r\n\r\n      # Every folder\r\n      $allFolders = \"HKCU:\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\Bags\\AllFolders\\Shell\"\r\n\r\n      if (!(Test-Path $allFolders)) {\r\n        New-Item -Path $allFolders -Force\r\n        Write-Host \"Created $allFolders\"\r\n      }\r\n\r\n      # Generic view\r\n      New-ItemProperty -Path $allFolders -Name \"FolderType\" -Value \"NotSpecified\" -PropertyType String -Force\r\n      Write-Host \"Set FolderType to NotSpecified\"\r\n\r\n      Write-Host Please sign out and back in, or restart your computer to apply the changes!\r\n      "
@@ -17410,9 +17410,9 @@ $sync.configs.tweaks = @'
                                                   "link":  "https://winutil.christitus.com/code-reference/tweaks/essential-tweaks/disableexplorerautodiscovery"
                                               },
     "WPFToggleDetailedBSoD":  {
-                                  "Content":  "æÖÚ ÇáÊÝÇÕíá ÇáßÇãáÉ áÔÇÔÉ ÇáãæÊ ÇáÒÑÞÇÁ (BSoD)",
-                                  "Description":  "íÚÑÖ ÃßæÇÏ ÇáÎØÃ æÇáÊÝÇÕíá ÇáÊÞäíÉ ÇáßÇãáÉ ÈÏáÇð ãä ÇáæÌå ÇáÍÒíä ÇáãÎÊÕÑ.",
-                                  "category":  "ÊÎÕíÕ ÇáÊÝÖíáÇÊ",
+                                  "Content":  "ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (BSoD)",
+                                  "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                                  "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                   "panel":  "2",
                                   "Type":  "Toggle",
                                   "registry":  [
@@ -17436,9 +17436,9 @@ $sync.configs.tweaks = @'
                                   "link":  "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/detailedbsod"
                               },
     "WPFToggleBatteryPercentage":  {
-                                       "Content":  "äÓÈÉ ÔÍä ÇáÈØÇÑíÉ Ýí ÔÑíØ ÇáãåÇã",
-                                       "Description":  "íÚÑÖ ÇáäÓÈÉ ÇáãÆæíÉ ááÈØÇÑíÉ ÈÌÇäÈ ÇáÃíÞæäÉ.",
-                                       "category":  "ÊÎÕíÕ ÇáÊÝÖíáÇÊ",
+                                       "Content":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                       "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                                       "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                        "panel":  "2",
                                        "Type":  "Toggle",
                                        "registry":  [
@@ -17454,9 +17454,9 @@ $sync.configs.tweaks = @'
                                        "link":  "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/batterypercentage"
                                    },
     "WPFToggleDarkMode":  {
-                              "Content":  "ÇáæÖÚ ÇáÏÇßä áäÙÇã æíäÏæÒ (Dark Theme)",
-                              "Description":  "íÝÚøá Ãæ íÚØøá ÇáÓãÉ ÇáÏÇßäÉ ááäÙÇã æÇáÊØÈíÞÇÊ.",
-                              "category":  "ÊÎÕíÕ ÇáÊÝÖíáÇÊ",
+                              "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (Dark Theme)",
+                              "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "panel":  "2",
                               "Type":  "Toggle",
                               "registry":  [
@@ -17486,9 +17486,9 @@ $sync.configs.tweaks = @'
                               "link":  "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/darkmode"
                           },
     "WPFToggleShowExt":  {
-                             "Content":  "ÅÙåÇÑ ÇãÊÏÇÏÇÊ ÇáãáÝÇÊ Ýí ãÓÊßÔÝ ÇáãáÝÇÊ",
-                             "Description":  "íÚÑÖ ÕíÛ ÇáãáÝÇÊ ãËá .exe æ .txt æ .pdf ÈæÖæÍ.",
-                             "category":  "ÊÎÕíÕ ÇáÊÝÖíáÇÊ",
+                             "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                             "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ .exe ï¿½ .txt ï¿½ .pdf ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "panel":  "2",
                              "Type":  "Toggle",
                              "registry":  [
@@ -17510,9 +17510,9 @@ $sync.configs.tweaks = @'
                              "link":  "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/showext"
                          },
     "WPFToggleHiddenFiles":  {
-                                 "Content":  "ÅÙåÇÑ ÇáãáÝÇÊ æÇáãÌáÏÇÊ ÇáãÎÝíÉ",
-                                 "Description":  "íÚÑÖ ÇáãáÝÇÊ ÇáãÎÝíÉ Ýí ãÓÊßÔÝ ÇáãáÝÇÊ.",
-                                 "category":  "ÊÎÕíÕ ÇáÊÝÖíáÇÊ",
+                                 "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                 "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                                 "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                  "panel":  "2",
                                  "Type":  "Toggle",
                                  "registry":  [
@@ -17534,9 +17534,9 @@ $sync.configs.tweaks = @'
                                  "link":  "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/hiddenfiles"
                              },
     "WPFToggleVerboseLogon":  {
-                                  "Content":  "ÚÑÖ ÑÓÇÆá ÇáÍÇáÉ ÇáÊÝÕíáíÉ ÚäÏ ÊÓÌíá ÇáÏÎæá",
-                                  "Description":  "íÙåÑ ãÇ íÞæã Èå ÇáäÙÇã ÎØæÉ ÈÎØæÉ ÃËäÇÁ ÇáÅÞáÇÚ æÊÓÌíá ÇáÏÎæá.",
-                                  "category":  "ÊÎÕíÕ ÇáÊÝÖíáÇÊ",
+                                  "Content":  "ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                  "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                                  "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                   "panel":  "2",
                                   "Type":  "Toggle",
                                   "registry":  [
@@ -17552,9 +17552,9 @@ $sync.configs.tweaks = @'
                                   "link":  "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/verboselogon"
                               },
     "WPFToggleNewOutlook":  {
-                                "Content":  "ÅÕÏÇÑ Outlook ÇáÌÏíÏ",
-                                "Description":  "ÇáÊÈÏíá Èíä ÊØÈíÞ Outlook ÇáÌÏíÏ æÇáÅÕÏÇÑ ÇáßáÇÓíßí.",
-                                "category":  "ÊÎÕíÕ ÇáÊÝÖíáÇÊ",
+                                "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ Outlook ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ Outlook ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                                "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                 "panel":  "2",
                                 "Type":  "Toggle",
                                 "registry":  [
@@ -17594,9 +17594,9 @@ $sync.configs.tweaks = @'
                                 "link":  "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/newoutlook"
                             },
     "WPFToggleScrollbars":  {
-                                "Content":  "ÅÙåÇÑ ÃÔÑØÉ ÇáÊãÑíÑ ÈÔßá ÏÇÆã",
-                                "Description":  "íãäÚ ÇÎÊÝÇÁ ÃÔÑØÉ ÇáÊãÑíÑ ÇáÊáÞÇÆí Ýí äæÇÝÐ æíäÏæÒ.",
-                                "category":  "ÊÎÕíÕ ÇáÊÝÖíáÇÊ",
+                                "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½",
+                                "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                                "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                 "panel":  "2",
                                 "Type":  "Toggle",
                                 "registry":  [
@@ -17612,9 +17612,9 @@ $sync.configs.tweaks = @'
                                 "link":  "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/scrollbars"
                             },
     "WPFMultiplaneOverlay":  {
-                                 "Content":  "ÊÑÇßÈ ÇáãÓÊæíÇÊ ÇáãÊÚÏÏÉ (MPO)",
-                                 "Description":  "ÊÚØíá ãíÒÉ MPO áÍá ãÔÇßá æãíÖ ÇáÔÇÔÉ æÊÞØÚ ÇáÃáÚÇÈ Ýí ÈÚÖ ßÑæÊ ÇáÔÇÔÉ.",
-                                 "category":  "ÊÎÕíÕ ÇáÊÝÖíáÇÊ",
+                                 "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (MPO)",
+                                 "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ MPO ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                                 "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                  "panel":  "2",
                                  "Type":  "Combobox",
                                  "ComboItems":  "Enabled|Disabled (Compatibility)|Fully Disabled",
@@ -17650,9 +17650,9 @@ $sync.configs.tweaks = @'
                                  "link":  "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/multiplaneoverlay"
                              },
     "WPFToggleMouseAcceleration":  {
-                                       "Content":  "ÊÓÑíÚ ÇáãÄÔÑ (Mouse Acceleration)",
-                                       "Description":  "íÝÚøá Ãæ íÚØøá ÎíÇÑ ÊÍÓíä ÏÞÉ ÇáãÄÔÑ Ýí ÅÚÏÇÏÇÊ ÇáÝÃÑÉ.",
-                                       "category":  "ÊÎÕíÕ ÇáÊÝÖíáÇÊ",
+                                       "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (Mouse Acceleration)",
+                                       "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                                       "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                        "panel":  "2",
                                        "Type":  "Toggle",
                                        "registry":  [
@@ -17684,9 +17684,9 @@ $sync.configs.tweaks = @'
                                        "link":  "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/mouseacceleration"
                                    },
     "WPFToggleNumLock":  {
-                             "Content":  "ÊÝÚíá ãÝÊÇÍ ÇáÃÑÞÇã (Num Lock) ÚäÏ ÇáÅÞáÇÚ",
-                             "Description":  "íÔÛøá áæÍÉ ÇáÃÑÞÇã ÇáÌÇäÈíÉ ÊáÞÇÆíÇð ÚäÏ ÈÏÁ ÊÔÛíá æíäÏæÒ.",
-                             "category":  "ÊÎÕíÕ ÇáÊÝÖíáÇÊ",
+                             "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (Num Lock) ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                             "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "panel":  "2",
                              "Type":  "Toggle",
                              "registry":  [
@@ -17710,9 +17710,9 @@ $sync.configs.tweaks = @'
                              "link":  "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/numlock"
                          },
     "WPFToggleWindowSnapping":  {
-                                    "Content":  "ãÍÇÐÇÉ æÊÞÓíã ÇáäæÇÝÐ (Window Snapping)",
-                                    "Description":  "íÝÚøá Ãæ íÚØøá ÎÇÕíÉ ÓÍÈ ÇáäæÇÝÐ áÃØÑÇÝ ÇáÔÇÔÉ áÊÞÓíãåÇ.",
-                                    "category":  "ÊÎÕíÕ ÇáÊÝÖíáÇÊ",
+                                    "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (Window Snapping)",
+                                    "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                                    "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                     "panel":  "2",
                                     "Type":  "Toggle",
                                     "registry":  [
@@ -17728,9 +17728,9 @@ $sync.configs.tweaks = @'
                                     "link":  "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/windowsnapping"
                                 },
     "WPFToggleStandbyFix":  {
-                                "Content":  "ÇÊÕÇá ÇáÔÈßÉ ÃËäÇÁ ÇáÓßæä ÇáÍÏíË (S0 Sleep)",
-                                "Description":  "íÊÍßã Ýí ÈÞÇÁ ÇáÇÊÕÇá ÈÇáÔÈßÉ ÃËäÇÁ æÖÚ ÇáÇÓÊÚÏÇÏ ÇáÍÏíË.",
-                                "category":  "ÊÎÕíÕ ÇáÊÝÖíáÇÊ",
+                                "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (S0 Sleep)",
+                                "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                                "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                 "panel":  "2",
                                 "Type":  "Toggle",
                                 "registry":  [
@@ -17746,9 +17746,9 @@ $sync.configs.tweaks = @'
                                 "link":  "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/standbyfix"
                             },
     "WPFToggleS3Sleep":  {
-                             "Content":  "æÖÚ ÇáÓßæä ÇáÊÞáíÏí (S3 Sleep)",
-                             "Description":  "íÝÚøá æÖÚ ÇáÓßæä ÇáÚãíÞ ÇáßáÇÓíßí ÈÏáÇð ãä ÇáÓßæä ÇáÍÏíË áÊæÝíÑ ÇáÈØÇÑíÉ.",
-                             "category":  "ÊÎÕíÕ ÇáÊÝÖíáÇÊ",
+                             "Content":  "ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (S3 Sleep)",
+                             "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                             "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "panel":  "2",
                              "Type":  "Toggle",
                              "registry":  [
@@ -17764,9 +17764,9 @@ $sync.configs.tweaks = @'
                              "link":  "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/s3sleep"
                          },
     "WPFToggleHideSettingsHome":  {
-                                      "Content":  "ÇáÕÝÍÉ ÇáÑÆíÓíÉ Ýí ÊØÈíÞ ÇáÅÚÏÇÏÇÊ",
-                                      "Description":  "íÎÝí Ãæ íÙåÑ ÊÈæíÈ ÇáÕÝÍÉ ÇáÑÆíÓíÉ Ýí ÅÚÏÇÏÇÊ æíäÏæÒ 11.",
-                                      "category":  "ÊÎÕíÕ ÇáÊÝÖíáÇÊ",
+                                      "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                      "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ 11.",
+                                      "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                       "panel":  "2",
                                       "Type":  "Toggle",
                                       "registry":  [
@@ -17782,9 +17782,9 @@ $sync.configs.tweaks = @'
                                       "link":  "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/hidesettingshome"
                                   },
     "WPFToggleBingSearch":  {
-                                "Content":  "ÈÍË ÇáæíÈ ÚÈÑ Bing Ýí ÞÇÆãÉ ÇÈÏÃ",
-                                "Description":  "íÝÚøá Ãæ íÚØøá ÙåæÑ äÊÇÆÌ ÇáÅäÊÑäÊ ãä ãÍÑß Bing ÏÇÎá ÈÍË ÞÇÆãÉ ÇÈÏÃ.",
-                                "category":  "ÊÎÕíÕ ÇáÊÝÖíáÇÊ",
+                                "Content":  "ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ Bing ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½",
+                                "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ Bing ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½.",
+                                "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                 "panel":  "2",
                                 "Type":  "Toggle",
                                 "registry":  [
@@ -17800,9 +17800,9 @@ $sync.configs.tweaks = @'
                                 "link":  "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/bingsearch"
                             },
     "WPFToggleLoginBlur":  {
-                               "Content":  "ÊÃËíÑ ÇáÖÈÇÈíÉ Ýí ÔÇÔÉ ÊÓÌíá ÇáÏÎæá",
-                               "Description":  "íÝÚøá Ãæ íÚØøá ÖÈÇÈíÉ ÇáÎáÝíÉ ÚäÏ ÙåæÑ ãÑÈÚ ÅÏÎÇá ßáãÉ ÇáãÑæÑ.",
-                               "category":  "ÊÎÕíÕ ÇáÊÝÖíáÇÊ",
+                               "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                               "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                               "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                "panel":  "2",
                                "Type":  "Toggle",
                                "registry":  [
@@ -17818,9 +17818,9 @@ $sync.configs.tweaks = @'
                                "link":  "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/loginblur"
                            },
     "WPFToggleDisableLockscreen":  {
-                                       "Content":  "ÔÇÔÉ ÇáÞÝá (Lock Screen) - ÊÚØíá",
-                                       "Description":  "íÊÌÇæÒ ÔÇÔÉ ÇáÞÝá æíäÊÞá ãÈÇÔÑÉ Åáì ÔÇÔÉ ÊÓÌíá ÇáÏÎæá.",
-                                       "category":  "ÊÎÕíÕ ÇáÊÝÖíáÇÊ",
+                                       "Content":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ (Lock Screen) - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                       "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                                       "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                        "panel":  "2",
                                        "Type":  "Toggle",
                                        "registry":  [
@@ -17835,9 +17835,9 @@ $sync.configs.tweaks = @'
                                        "link":  "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/disablelockscreen"
                                    },
     "WPFToggleStartMenuRecommendations":  {
-                                              "Content":  "ÇáÊæÕíÇÊ æÇáãáÝÇÊ ÇáãÞÊÑÍÉ Ýí ÞÇÆãÉ ÇÈÏÃ",
-                                              "Description":  "íÎÝí Ãæ íÙåÑ ÞÓã ÇáãáÝÇÊ æÇáÊØÈíÞÇÊ ÇáãÞÊÑÍÉ Ýí ÞÇÆãÉ ÇÈÏÃ.",
-                                              "category":  "ÊÎÕíÕ ÇáÊÝÖíáÇÊ",
+                                              "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½",
+                                              "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½.",
+                                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                               "panel":  "2",
                                               "Type":  "Toggle",
                                               "registry":  [
@@ -17875,9 +17875,9 @@ $sync.configs.tweaks = @'
                                               "link":  "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/startmenurecommendations"
                                           },
     "WPFToggleStickyKeys":  {
-                                "Content":  "ãÝÇÊíÍ ÇáËÈÇÊ (Sticky Keys)",
-                                "Description":  "íÝÚøá Ãæ íÚØøá ÇÎÊÕÇÑ ÇáÖÛØ ÇáãÊßÑÑ Úáì ãÝÊÇÍ Shift ÎãÓ ãÑÇÊ.",
-                                "category":  "ÊÎÕíÕ ÇáÊÝÖíáÇÊ",
+                                "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (Sticky Keys)",
+                                "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ Shift ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½.",
+                                "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                 "panel":  "2",
                                 "Type":  "Toggle",
                                 "registry":  [
@@ -17893,9 +17893,9 @@ $sync.configs.tweaks = @'
                                 "link":  "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/stickykeys"
                             },
     "WPFToggleTaskbarAlignment":  {
-                                      "Content":  "ÊæÓíØ ÃíÞæäÇÊ ÔÑíØ ÇáãåÇã",
-                                      "Description":  "íÈÏøá ãÍÇÐÇÉ ÃíÞæäÇÊ ÔÑíØ ÇáãåÇã Ýí æíäÏæÒ 11 Èíä ÇáãäÊÕÝ æÇáØÑÝ.",
-                                      "category":  "ÊÎÕíÕ ÇáÊÝÖíáÇÊ",
+                                      "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                      "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ 11 ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                                      "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                       "panel":  "2",
                                       "Type":  "Toggle",
                                       "registry":  [
@@ -17917,9 +17917,9 @@ $sync.configs.tweaks = @'
                                       "link":  "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/taskbaralignment"
                                   },
     "WPFToggleTaskbarSearch":  {
-                                   "Content":  "ÃíÞæäÉ ÇáÈÍË Ýí ÔÑíØ ÇáãåÇã",
-                                   "Description":  "íÙåÑ Ãæ íÎÝí ãÑÈÚ/ÃíÞæäÉ ÇáÈÍË Ýí ÔÑíØ ÇáãåÇã.",
-                                   "category":  "ÊÎÕíÕ ÇáÊÝÖíáÇÊ",
+                                   "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                                   "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½/ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                                   "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                    "panel":  "2",
                                    "Type":  "Toggle",
                                    "registry":  [
@@ -17935,9 +17935,9 @@ $sync.configs.tweaks = @'
                                    "link":  "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/taskbarsearch"
                                },
     "WPFToggleTaskView":  {
-                              "Content":  "ÃíÞæäÉ ÚÑÖ ÇáãåÇã (Task View) Ýí ÔÑíØ ÇáãåÇã",
-                              "Description":  "íÙåÑ Ãæ íÎÝí ÒÑ ÇáÊÈÏíá Èíä ÃÓØÍ ÇáãßÊÈ ÇáÇÝÊÑÇÖíÉ.",
-                              "category":  "ÊÎÕíÕ ÇáÊÝÖíáÇÊ",
+                              "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (Task View) ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
+                              "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "panel":  "2",
                               "Type":  "Toggle",
                               "registry":  [
@@ -17953,9 +17953,9 @@ $sync.configs.tweaks = @'
                               "link":  "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/taskview"
                           },
     "WPFToggleGameMode":  {
-                              "Content":  "æÖÚ ÇáÃáÚÇÈ (Game Mode)",
-                              "Description":  "íÝÚøá æÖÚ ÊÍÓíä ÃæáæíÉ ÇáãæÇÑÏ ááÃáÚÇÈ Ýí æíäÏæÒ.",
-                              "category":  "ÊÎÕíÕ ÇáÊÝÖíáÇÊ",
+                              "Content":  "ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (Game Mode)",
+                              "Description":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                              "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                               "panel":  "2",
                               "Type":  "Toggle",
                               "registry":  [
@@ -17979,9 +17979,9 @@ $sync.configs.tweaks = @'
                               "link":  "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/gamemode"
                           },
     "WPFToggleLongPaths":  {
-                               "Content":  "ÊÝÚíá ÇáãÓÇÑÇÊ ÇáØæíáÉ ááãáÝÇÊ (ÃßËÑ ãä 260 ÍÑÝÇð)",
-                               "Description":  "íÓãÍ ááäÙÇã æÇáÈÑÇãÌ ÈÇáÊÚÇãá ãÚ ãÓÇÑÇÊ ÇáãÌáÏÇÊ ÇáØæíáÉ Ïæä ÃÎØÇÁ.",
-                               "category":  "ÊÎÕíÕ ÇáÊÝÖíáÇÊ",
+                               "Content":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ 260 ï¿½ï¿½ï¿½ï¿½ï¿½)",
+                               "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                               "category":  "ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                                "panel":  "2",
                                "Type":  "Toggle",
                                "registry":  [
@@ -17997,32 +17997,32 @@ $sync.configs.tweaks = @'
                                "link":  "https://winutil.christitus.com/code-reference/tweaks/customize-preferences/longpaths"
                            },
     "WPFOOSUbutton":  {
-                          "Content":  "ÃÏÇÉ ÇáÎÕæÕíÉ O\u0026O ShutUp10++ - ÊÔÛíá",
-                          "Description":  "íÍãá æíÔÛøá ÃÏÇÉ O\u0026O ShutUp10++ áÖÈØ ÅÚÏÇÏÇÊ ÇáÎÕæÕíÉ ÇáãÊÞÏãÉ.",
-                          "category":  "z__ÊÚÏíáÇÊ ãÊÞÏãÉ - ÇÍÐÑ",
+                          "Content":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ O\u0026O ShutUp10++ - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                          "Description":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ O\u0026O ShutUp10++ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.",
+                          "category":  "z__ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½",
                           "panel":  "1",
                           "Type":  "Button",
                           "link":  "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/oosubutton"
                       },
     "WPFchangedns":  {
-                         "Content":  "ÎÇÏã ÃÓãÇÁ ÇáäØÇÞÇÊ (DNS) - ÖÈØ Åáì:",
-                         "category":  "z__ÊÚÏíáÇÊ ãÊÞÏãÉ - ÇÍÐÑ",
+                         "Content":  "ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (DNS) - ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½:",
+                         "category":  "z__ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½",
                          "panel":  "1",
                          "Type":  "Combobox",
                          "ComboItems":  "Default DHCP Fastest Google Cloudflare Cloudflare_Malware Cloudflare_Malware_Adult Open_DNS Quad9 AdGuard_Ads_Trackers AdGuard_Ads_Trackers_Malware_Adult",
                          "link":  "https://winutil.christitus.com/code-reference/tweaks/z--advanced-tweaks---caution/changedns"
                      },
     "WPFAddUltPerf":  {
-                          "Content":  "ÎØÉ ØÇÞÉ ÇáÃÏÇÁ ÇáÝÇÆÞ (Ultimate Performance) - ÅÖÇÝÉ",
-                          "category":  "ÎØØ ÇáÃÏÇÁ - áíÓÊ áÃÌåÒÉ ÇááÇÈÊæÈ",
+                          "Content":  "ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (Ultimate Performance) - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                          "category":  "ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                           "panel":  "2",
                           "Type":  "Button",
                           "ButtonWidth":  "300",
                           "link":  "https://winutil.christitus.com/code-reference/tweaks/performance-plans---not-for-laptops/addultperf"
                       },
     "WPFRemoveUltPerf":  {
-                             "Content":  "ÎØÉ ØÇÞÉ ÇáÃÏÇÁ ÇáÝÇÆÞ (Ultimate Performance) - ÅÒÇáÉ",
-                             "category":  "ÎØØ ÇáÃÏÇÁ - áíÓÊ áÃÌåÒÉ ÇááÇÈÊæÈ",
+                             "Content":  "ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (Ultimate Performance) - ï¿½ï¿½ï¿½ï¿½ï¿½",
+                             "category":  "ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
                              "panel":  "2",
                              "Type":  "Button",
                              "ButtonWidth":  "300",
@@ -18287,7 +18287,7 @@ $inputXML = @'
         Height="Auto"
         MinWidth="800"
         MinHeight="600"
-        FlowDirection="RightToLeft" Title="ÃÏÇÉ æíäÏæÒ - WinUtil">
+        FlowDirection="RightToLeft" Title="ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - WinUtil">
     <WindowChrome.WindowChrome>
         <WindowChrome CaptionHeight="0" CornerRadius="10" UseAeroCaptionButtons="False"/>
     </WindowChrome.WindowChrome>
@@ -19162,9 +19162,9 @@ $inputXML = @'
                                         <ControlTemplate TargetType="ContextMenu">
                                             <Border Background="{DynamicResource MainBackgroundColor}" BorderBrush="{DynamicResource BorderColor}" BorderThickness="1" CornerRadius="5" Padding="5">
                                                 <StackPanel>
-                                                    <MenuItem Command="Cut" Header="ÞÕ"/>
-                                                    <MenuItem Command="Copy" Header="äÓÎ"/>
-                                                    <MenuItem Command="Paste" Header="áÕÞ"/>
+                                                    <MenuItem Command="Cut" Header="ï¿½ï¿½"/>
+                                                    <MenuItem Command="Copy" Header="ï¿½ï¿½ï¿½"/>
+                                                    <MenuItem Command="Paste" Header="ï¿½ï¿½ï¿½"/>
                                                 </StackPanel>
                                             </Border>
                                         </ControlTemplate>
@@ -19266,7 +19266,7 @@ $inputXML = @'
                 </Setter.Value>
             </Setter>
         </Style>
-        <!-- Filter Chip Style — used by the Install tab category filter buttons -->
+        <!-- Filter Chip Style ï¿½ used by the Install tab category filter buttons -->
         <Style x:Key="FilterChipStyle" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
             <Setter Property="Margin" Value="2"/>
             <Setter Property="Padding" Value="12,0,12,0"/>
@@ -19357,7 +19357,7 @@ $inputXML = @'
         </Grid.ColumnDefinitions>
         <!-- Offline banner -->
         <Border Name="WPFOfflineBanner" Grid.Row="0" Background="#8B0000" Visibility="Collapsed" Padding="6,4">
-            <TextBlock Text="&#x26A0; æÖÚ ÚÏã ÇáÇÊÕÇá - áÇ íæÌÏ ÇÊÕÇá ÈÇáÅäÊÑäÊ" Foreground="White" FontWeight="Bold"
+            <TextBlock Text="&#x26A0; ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ - ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½" Foreground="White" FontWeight="Bold"
                 HorizontalAlignment="Center" FontSize="13" Background="Transparent"/>
         </Border>
         <Grid Grid.Row="1" Background="Transparent">
@@ -19374,7 +19374,7 @@ $inputXML = @'
                     Background="{DynamicResource ButtonInstallBackgroundColor}" Foreground="white" FontWeight="Bold" Name="WPFTab1BT">
                     <ToggleButton.Content>
                         <TextBlock FontSize="{DynamicResource TabButtonFontSize}" Background="Transparent" Foreground="{DynamicResource ButtonInstallForegroundColor}" >
-                            ÊËÈíÊ ÇáÈÑÇãÌ
+                            ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
                         </TextBlock>
                     </ToggleButton.Content>
                 </ToggleButton>
@@ -19382,7 +19382,7 @@ $inputXML = @'
                     Background="{DynamicResource ButtonTweaksBackgroundColor}" Foreground="{DynamicResource ButtonTweaksForegroundColor}" FontWeight="Bold" Name="WPFTab2BT">
                     <ToggleButton.Content>
                         <TextBlock FontSize="{DynamicResource TabButtonFontSize}" Background="Transparent" Foreground="{DynamicResource ButtonTweaksForegroundColor}">
-                            ÇáÊÚÏíáÇÊ
+                            ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
                         </TextBlock>
                     </ToggleButton.Content>
                 </ToggleButton>
@@ -19390,7 +19390,7 @@ $inputXML = @'
                     Background="{DynamicResource ButtonConfigBackgroundColor}" Foreground="{DynamicResource ButtonConfigForegroundColor}" FontWeight="Bold" Name="WPFTab3BT">
                     <ToggleButton.Content>
                         <TextBlock FontSize="{DynamicResource TabButtonFontSize}" Background="Transparent" Foreground="{DynamicResource ButtonConfigForegroundColor}">
-                            ÇáÅÚÏÇÏÇÊ
+                            ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
                         </TextBlock>
                     </ToggleButton.Content>
                 </ToggleButton>
@@ -19398,7 +19398,7 @@ $inputXML = @'
                     Background="{DynamicResource ButtonUpdatesBackgroundColor}" Foreground="{DynamicResource ButtonUpdatesForegroundColor}" FontWeight="Bold" Name="WPFTab4BT">
                     <ToggleButton.Content>
                         <TextBlock FontSize="{DynamicResource TabButtonFontSize}" Background="Transparent" Foreground="{DynamicResource ButtonUpdatesForegroundColor}">
-                            ÇáÊÍÏíËÇÊ
+                            ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
                         </TextBlock>
                     </ToggleButton.Content>
                 </ToggleButton>
@@ -19406,7 +19406,7 @@ $inputXML = @'
                     Background="{DynamicResource ButtonWin11ISOBackgroundColor}" Foreground="{DynamicResource ButtonWin11ISOForegroundColor}" FontWeight="Bold" Name="WPFTab5BT">
                     <ToggleButton.Content>
                         <TextBlock FontSize="{DynamicResource TabButtonFontSize}" Background="Transparent" Foreground="{DynamicResource ButtonWin11ISOForegroundColor}">
-                            ÕÇäÚ æíäÏæÒ 11
+                            ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ 11
                         </TextBlock>
                     </ToggleButton.Content>
                 </ToggleButton>
@@ -19429,7 +19429,7 @@ $inputXML = @'
                             Name="SearchBar"
                             Foreground="{DynamicResource MainForegroundColor}" Background="{DynamicResource MainBackgroundColor}"
                             Padding="3,3,30,0"
-                            ToolTip="ÇÖÛØ Ctrl-F æÇßÊÈ ÇÓã ÇáÈÑäÇãÌ áÊÕÝíÉ ÇáÞÇÆãÉ ÃÏäÇå. ÇÖÛØ Esc áÅáÛÇÁ ÇáÊÕÝíÉ"
+                            ToolTip="ï¿½ï¿½ï¿½ï¿½ Ctrl-F ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½. ï¿½ï¿½ï¿½ï¿½ Esc ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½"
                             AutomationProperties.Name="Search">
                         </TextBox>
                         <TextBlock
@@ -19461,7 +19461,7 @@ $inputXML = @'
                         HorizontalAlignment="Right" VerticalAlignment="Center"
                         Margin="0,0,2,0"
                         Visibility="Collapsed"
-                        ToolTip="ÇáÚãáíÇÊ ÇáÌÇÑíÉ æÝí ÞÇÆãÉ ÇáÇäÊÙÇÑ"
+                        ToolTip="ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½"
                         AutomationProperties.Name="Queue">
                         <StackPanel Orientation="Horizontal">
                             <TextBlock FontFamily="Segoe MDL2 Assets" FontSize="{DynamicResource SettingsIconFontSize}" VerticalAlignment="Center">&#xE823;</TextBlock>
@@ -19496,7 +19496,7 @@ $inputXML = @'
                     Margin="0,0,2,0"
                     FontFamily="Segoe MDL2 Assets"
                     Content="N/A"
-                    ToolTip="ÊÛííÑ ãÙåÑ æÓãÉ ÇáæÇÌåÉ"
+                    ToolTip="ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½"
                     AutomationProperties.Name="Theme"
                 />
                     <Popup Name="ThemePopup"
@@ -19505,17 +19505,17 @@ $inputXML = @'
                     HorizontalAlignment="Right" VerticalAlignment="Top">
                     <Border Background="{DynamicResource MainBackgroundColor}" BorderBrush="{DynamicResource MainForegroundColor}" BorderThickness="1" CornerRadius="0" Margin="0">
                         <StackPanel Background="{DynamicResource MainBackgroundColor}" HorizontalAlignment="Stretch" VerticalAlignment="Stretch">
-                            <MenuItem FontSize="{DynamicResource ButtonFontSize}" Header="ÊáÞÇÆí" Name="AutoThemeMenuItem" Foreground="{DynamicResource MainForegroundColor}">
+                            <MenuItem FontSize="{DynamicResource ButtonFontSize}" Header="ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½" Name="AutoThemeMenuItem" Foreground="{DynamicResource MainForegroundColor}">
                                 <MenuItem.ToolTip>
                                     <ToolTip Content="Follow the Windows Theme"/>
                                 </MenuItem.ToolTip>
                             </MenuItem>
-                            <MenuItem FontSize="{DynamicResource ButtonFontSize}" Header="ÏÇßä" Name="DarkThemeMenuItem" Foreground="{DynamicResource MainForegroundColor}">
+                            <MenuItem FontSize="{DynamicResource ButtonFontSize}" Header="ï¿½ï¿½ï¿½ï¿½" Name="DarkThemeMenuItem" Foreground="{DynamicResource MainForegroundColor}">
                                 <MenuItem.ToolTip>
                                     <ToolTip Content="Use Dark Theme"/>
                                 </MenuItem.ToolTip>
                             </MenuItem>
-                            <MenuItem FontSize="{DynamicResource ButtonFontSize}" Header="ÝÇÊÍ" Name="LightThemeMenuItem" Foreground="{DynamicResource MainForegroundColor}">
+                            <MenuItem FontSize="{DynamicResource ButtonFontSize}" Header="ï¿½ï¿½ï¿½ï¿½" Name="LightThemeMenuItem" Foreground="{DynamicResource MainForegroundColor}">
                                 <MenuItem.ToolTip>
                                     <ToolTip Content="Use Light Theme"/>
                                 </MenuItem.ToolTip>
@@ -19535,7 +19535,7 @@ $inputXML = @'
                     Margin="0,0,2,0"
                     FontFamily="Segoe MDL2 Assets"
                     Content="&#xE8D3;"
-                    ToolTip="ÊÚÏíá ÍÌã ÇáÎØ áÓåæáÉ ÇáÞÑÇÁÉ"
+                    ToolTip="ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½"
                     AutomationProperties.Name="Font Scaling"
                 />
                     <Popup Name="FontScalingPopup"
@@ -19544,7 +19544,7 @@ $inputXML = @'
                     HorizontalAlignment="Right" VerticalAlignment="Top">
                     <Border Background="{DynamicResource MainBackgroundColor}" BorderBrush="{DynamicResource MainForegroundColor}" BorderThickness="1" CornerRadius="0" Margin="0">
                         <StackPanel Background="{DynamicResource MainBackgroundColor}" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" MinWidth="200">
-                            <TextBlock Text="ãÞíÇÓ ÇáÎØ"
+                            <TextBlock Text="ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½"
                                        FontSize="{DynamicResource ButtonFontSize}"
                                        Foreground="{DynamicResource MainForegroundColor}"
                                        HorizontalAlignment="Center"
@@ -19552,7 +19552,7 @@ $inputXML = @'
                                        FontWeight="Bold"/>
                             <Separator Margin="5,0,5,5"/>
                             <StackPanel Orientation="Horizontal" Margin="10,5,10,10">
-                                <TextBlock Text="ÕÛíÑ"
+                                <TextBlock Text="ï¿½ï¿½ï¿½ï¿½"
                                            FontSize="{DynamicResource ButtonFontSize}"
                                            Foreground="{DynamicResource MainForegroundColor}"
                                            VerticalAlignment="Center"
@@ -19569,7 +19569,7 @@ $inputXML = @'
                                         Width="120"
                                         VerticalAlignment="Center"
                                         AutomationProperties.Name="Font Scaling"/>
-                                <TextBlock Text="ßÈíÑ"
+                                <TextBlock Text="ï¿½ï¿½ï¿½ï¿½"
                                            FontSize="{DynamicResource ButtonFontSize}"
                                            Foreground="{DynamicResource MainForegroundColor}"
                                            VerticalAlignment="Center"
@@ -19583,12 +19583,12 @@ $inputXML = @'
                                        Margin="10,0,10,5"/>
                             <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="10,0,10,10">
                                 <Button Name="FontScalingResetButton"
-                                        Content="ÅÚÇÏÉ ÊÚííä"
+                                        Content="ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½"
                                         Style="{StaticResource HoverButtonStyle}"
                                         Width="60" Height="25"
                                         Margin="5,0,5,0"/>
                                 <Button Name="FontScalingApplyButton"
-                                        Content="ÊØÈíÞ"
+                                        Content="ï¿½ï¿½ï¿½ï¿½ï¿½"
                                         Style="{StaticResource HoverButtonStyle}"
                                         Width="60" Height="25"
                                         Margin="5,0,5,0"/>
@@ -19607,7 +19607,7 @@ $inputXML = @'
                     HorizontalAlignment="Right" VerticalAlignment="Center"
                     Margin="0,0,2,0"
                     FontFamily="Segoe MDL2 Assets"
-                    ToolTip="ÇáÅÚÏÇÏÇÊ æÇáÎíÇÑÇÊ"
+                    ToolTip="ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½"
                     AutomationProperties.Name="Settings"
                     Content="&#xE713;"/>
                     <Popup Name="SettingsPopup"
@@ -19616,26 +19616,26 @@ $inputXML = @'
                     HorizontalAlignment="Right" VerticalAlignment="Top">
                     <Border Background="{DynamicResource MainBackgroundColor}" BorderBrush="{DynamicResource MainForegroundColor}" BorderThickness="1" CornerRadius="0" Margin="0">
                         <StackPanel Background="{DynamicResource MainBackgroundColor}" HorizontalAlignment="Stretch" VerticalAlignment="Stretch">
-                            <MenuItem FontSize="{DynamicResource ButtonFontSize}" Header="ÇÓÊíÑÇÏ" Name="ImportMenuItem" Foreground="{DynamicResource MainForegroundColor}">
+                            <MenuItem FontSize="{DynamicResource ButtonFontSize}" Header="ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½" Name="ImportMenuItem" Foreground="{DynamicResource MainForegroundColor}">
                                 <MenuItem.ToolTip>
                                     <ToolTip Content="Import Configuration from exported file."/>
                                 </MenuItem.ToolTip>
                             </MenuItem>
-                            <MenuItem FontSize="{DynamicResource ButtonFontSize}" Header="ÊÕÏíÑ" Name="ExportMenuItem" Foreground="{DynamicResource MainForegroundColor}">
+                            <MenuItem FontSize="{DynamicResource ButtonFontSize}" Header="ï¿½ï¿½ï¿½ï¿½ï¿½" Name="ExportMenuItem" Foreground="{DynamicResource MainForegroundColor}">
                                 <MenuItem.ToolTip>
                                     <ToolTip Content="Export Selected Elements and copy execution command to clipboard."/>
                                 </MenuItem.ToolTip>
                             </MenuItem>
                             <Separator/>
-                            <MenuItem FontSize="{DynamicResource ButtonFontSize}" Header="ÊÕÏíÑ ÊÞÑíÑ ÇáÈíÆÉ" Name="ExportEnvironmentReportMenuItem" Foreground="{DynamicResource MainForegroundColor}">
+                            <MenuItem FontSize="{DynamicResource ButtonFontSize}" Header="ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½" Name="ExportEnvironmentReportMenuItem" Foreground="{DynamicResource MainForegroundColor}">
                                 <MenuItem.ToolTip>
                                     <ToolTip Content="Export a read-only diagnostics report for troubleshooting."/>
                                 </MenuItem.ToolTip>
                             </MenuItem>
                             <Separator/>
-                            <MenuItem FontSize="{DynamicResource ButtonFontSize}" Header="Íæá ÇáÈÑäÇãÌ" Name="AboutMenuItem" Foreground="{DynamicResource MainForegroundColor}"/>
-                            <MenuItem FontSize="{DynamicResource ButtonFontSize}" Header="ÇáÊæËíÞ" Name="DocumentationMenuItem" Foreground="{DynamicResource MainForegroundColor}"/>
-                            <MenuItem FontSize="{DynamicResource ButtonFontSize}" Header="ÇáÏÇÚãæä" Name="SponsorMenuItem" Foreground="{DynamicResource MainForegroundColor}"/>
+                            <MenuItem FontSize="{DynamicResource ButtonFontSize}" Header="ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½" Name="AboutMenuItem" Foreground="{DynamicResource MainForegroundColor}"/>
+                            <MenuItem FontSize="{DynamicResource ButtonFontSize}" Header="ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½" Name="DocumentationMenuItem" Foreground="{DynamicResource MainForegroundColor}"/>
+                            <MenuItem FontSize="{DynamicResource ButtonFontSize}" Header="ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½" Name="SponsorMenuItem" Foreground="{DynamicResource MainForegroundColor}"/>
                         </StackPanel>
                     </Border>
                 </Popup>
@@ -19652,7 +19652,7 @@ $inputXML = @'
                         FontFamily="Segoe MDL2 Assets"
                         Foreground="{DynamicResource MainForegroundColor}"
                         FontSize="{DynamicResource CloseIconFontSize}"
-                        ToolTip="ÊÕÛíÑ"
+                        ToolTip="ï¿½ï¿½ï¿½ï¿½ï¿½"
                         AutomationProperties.Name="Minimize"
                         Name="WPFMinimizeButton" />
                     <Button
@@ -19694,7 +19694,7 @@ $inputXML = @'
                         FontFamily="Segoe MDL2 Assets"
                         Foreground="{DynamicResource MainForegroundColor}"
                         FontSize="{DynamicResource CloseIconFontSize}"
-                        ToolTip="ÅÛáÇÞ"
+                        ToolTip="ï¿½ï¿½ï¿½ï¿½ï¿½"
                         AutomationProperties.Name="Close"
                         Name="WPFCloseButton" />
                 </StackPanel>
@@ -19718,18 +19718,18 @@ $inputXML = @'
                                    Background="Transparent"
                                    VerticalAlignment="Center"
                                    Margin="10,0,10,0"
-                                   ToolTip="ÊÕÝíÉ ÍÓÈ ÇáÝÆÉ. ÇÖÛØ Ctrl ãÚ ÇáäÞÑ áÊÍÏíÏ ÃßËÑ ãä ÝÆÉ"/>
-                        <ToggleButton Name="WPFSearchChipAll"             Content="Çáßá"               Style="{StaticResource FilterChipToggleStyle}" IsChecked="True"/>
-                        <ToggleButton Name="WPFSearchChipBrowsers"        Content="ÇáãÊÕÝÍÇÊ"          Style="{StaticResource FilterChipToggleStyle}"/>
-                        <ToggleButton Name="WPFSearchChipCommunications"  Content="ÇáÊæÇÕá"    Style="{StaticResource FilterChipToggleStyle}"/>
-                        <ToggleButton Name="WPFSearchChipDevelopment"     Content="ÇáÊØæíÑ æÇáÈÑãÌÉ"       Style="{StaticResource FilterChipToggleStyle}"/>
-                        <ToggleButton Name="WPFSearchChipDocument"        Content="ÇáãÓÊäÏÇÊ"          Style="{StaticResource FilterChipToggleStyle}"/>
-                        <ToggleButton Name="WPFSearchChipGames"           Content="ÇáÃáÚÇÈ"             Style="{StaticResource FilterChipToggleStyle}"/>
-                        <ToggleButton Name="WPFSearchChipMicrosoftTools"  Content="ÃÏæÇÊ ãÇíßÑæÓæÝÊ"   Style="{StaticResource FilterChipToggleStyle}"/>
-                        <ToggleButton Name="WPFSearchChipMultimediaTools" Content="ÃÏæÇÊ ÇáæÓÇÆØ"  Style="{StaticResource FilterChipToggleStyle}"/>
-                        <ToggleButton Name="WPFSearchChipProTools"        Content="ÃÏæÇÊ ÇÍÊÑÇÝíÉ"         Style="{StaticResource FilterChipToggleStyle}"/>
-                        <ToggleButton Name="WPFSearchChipSelfhostedTools" Content="ÃÏæÇÊ ÇáÇÓÊÖÇÝÉ ÇáÐÇÊíÉ"  Style="{StaticResource FilterChipToggleStyle}"/>
-                        <ToggleButton Name="WPFSearchChipUtilities"       Content="ÃÏæÇÊ ãÓÇÚÏÉ"         Style="{StaticResource FilterChipToggleStyle}"/>
+                                   ToolTip="ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½. ï¿½ï¿½ï¿½ï¿½ Ctrl ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½"/>
+                        <ToggleButton Name="WPFSearchChipAll"             Content="ï¿½ï¿½ï¿½ï¿½"               Style="{StaticResource FilterChipToggleStyle}" IsChecked="True"/>
+                        <ToggleButton Name="WPFSearchChipBrowsers"        Content="ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½"          Style="{StaticResource FilterChipToggleStyle}"/>
+                        <ToggleButton Name="WPFSearchChipCommunications"  Content="ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½"    Style="{StaticResource FilterChipToggleStyle}"/>
+                        <ToggleButton Name="WPFSearchChipDevelopment"     Content="ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½"       Style="{StaticResource FilterChipToggleStyle}"/>
+                        <ToggleButton Name="WPFSearchChipDocument"        Content="ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½"          Style="{StaticResource FilterChipToggleStyle}"/>
+                        <ToggleButton Name="WPFSearchChipGames"           Content="ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½"             Style="{StaticResource FilterChipToggleStyle}"/>
+                        <ToggleButton Name="WPFSearchChipMicrosoftTools"  Content="ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½"   Style="{StaticResource FilterChipToggleStyle}"/>
+                        <ToggleButton Name="WPFSearchChipMultimediaTools" Content="ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½"  Style="{StaticResource FilterChipToggleStyle}"/>
+                        <ToggleButton Name="WPFSearchChipProTools"        Content="ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½"         Style="{StaticResource FilterChipToggleStyle}"/>
+                        <ToggleButton Name="WPFSearchChipSelfhostedTools" Content="ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½"  Style="{StaticResource FilterChipToggleStyle}"/>
+                        <ToggleButton Name="WPFSearchChipUtilities"       Content="ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½"         Style="{StaticResource FilterChipToggleStyle}"/>
                     </WrapPanel>
 
                     <Grid Grid.Row="1" Margin="{DynamicResource TabContentMargin}">
@@ -19798,7 +19798,7 @@ $inputXML = @'
                                            TextAlignment="Center"
                                            TextWrapping="Wrap"
                                            Margin="0,0,0,6"
-                                           Text="ÌÇÑò ÇáÊËÈíÊ..."/>
+                                           Text="ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½..."/>
                                 <TextBlock FontSize="{DynamicResource FontSize}"
                                            Foreground="{DynamicResource MainForegroundColor}"
                                            Background="Transparent"
@@ -19808,7 +19808,7 @@ $inputXML = @'
                                            TextWrapping="Wrap"
                                            MaxWidth="520"
                                            Margin="0,0,0,20"
-                                           Text="ÞÏ ÊÓÊÛÑÞ åÐå ÇáÚãáíÉ ÚÏÉ ÏÞÇÆÞ. íÙåÑ ÔÑíØ ÇáÊÞÏã Ýí ÇáÃÓÝá."/>
+                                           Text="ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½. ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½."/>
                             </StackPanel>
                         </Grid>
                     </Grid>
@@ -19831,14 +19831,14 @@ $inputXML = @'
                             </Grid.RowDefinitions>
 
                             <StackPanel Background="Transparent" Orientation="Vertical" Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="2" Margin="5">
-                                <Label Content="ÇáÊÍÏíÏÇÊ ÇáãæÕì ÈåÇ:" FontSize="{DynamicResource FontSize}" VerticalAlignment="Center" Margin="2"/>
+                                <Label Content="ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½:" FontSize="{DynamicResource FontSize}" VerticalAlignment="Center" Margin="2"/>
                                 <WrapPanel Orientation="Horizontal" HorizontalAlignment="Left" Margin="0,2,0,0">
-                                    <Button Name="WPFstandard" Content=" ÞíÇÓí " Margin="2" Width="{DynamicResource ButtonWidth}" Height="{DynamicResource ButtonHeight}"/>
-                                    <Button Name="WPFminimal" Content=" ÃÓÇÓí " Margin="2" Width="{DynamicResource ButtonWidth}" Height="{DynamicResource ButtonHeight}"/>
-                                    <Button Name="WPFAdvanced" Content=" ãÊÞÏã " Margin="2" Width="{DynamicResource ButtonWidth}" Height="{DynamicResource ButtonHeight}"/>
-                                    <Button Name="WPFClearTweaksSelection" Content=" ãÓÍ ÇáÊÍÏíÏ " Margin="2" Width="{DynamicResource ButtonWidth}" Height="{DynamicResource ButtonHeight}"/>
-                                    <Button Name="WPFGetInstalledTweaks" Content=" ÊÍÏíÏ ÇáÊÚÏíáÇÊ ÇáãØÈÞÉ " Margin="2" Width="{DynamicResource ButtonWidth}" Height="{DynamicResource ButtonHeight}"/>
-                                    <Button Name="WPFAppxRemoval" Content=" ÅÒÇáÉ ÊØÈíÞÇÊ ÇáäÙÇã (AppX) " Margin="2" Width="{DynamicResource ButtonWidth}" Height="{DynamicResource ButtonHeight}"/>
+                                    <Button Name="WPFstandard" Content=" ï¿½ï¿½ï¿½ï¿½ï¿½ " Margin="2" Width="{DynamicResource ButtonWidth}" Height="{DynamicResource ButtonHeight}"/>
+                                    <Button Name="WPFminimal" Content=" ï¿½ï¿½ï¿½ï¿½ï¿½ " Margin="2" Width="{DynamicResource ButtonWidth}" Height="{DynamicResource ButtonHeight}"/>
+                                    <Button Name="WPFAdvanced" Content=" ï¿½ï¿½ï¿½ï¿½ï¿½ " Margin="2" Width="{DynamicResource ButtonWidth}" Height="{DynamicResource ButtonHeight}"/>
+                                    <Button Name="WPFClearTweaksSelection" Content=" ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ " Margin="2" Width="{DynamicResource ButtonWidth}" Height="{DynamicResource ButtonHeight}"/>
+                                    <Button Name="WPFGetInstalledTweaks" Content=" ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ " Margin="2" Width="{DynamicResource ButtonWidth}" Height="{DynamicResource ButtonHeight}"/>
+                                    <Button Name="WPFAppxRemoval" Content=" ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (AppX) " Margin="2" Width="{DynamicResource ButtonWidth}" Height="{DynamicResource ButtonHeight}"/>
                                 </WrapPanel>
                             </StackPanel>
 
@@ -19849,8 +19849,8 @@ $inputXML = @'
                             <Border Grid.ColumnSpan="2" Grid.Row="2" Grid.Column="0" Style="{StaticResource BorderStyle}">
                                 <StackPanel Background="Transparent" Orientation="Horizontal" HorizontalAlignment="Left">
                                     <TextBlock Padding="10">
-                                        ãáÇÍÙÉ: ãÑøÑ ãÄÔÑ ÇáÝÃÑÉ ÝæÞ ÇáÚäÇÕÑ ááÍÕæá Úáì æÕÝ ÊÝÕíáí. íõÑÌì ÇáÍÐÑ áÃä ÇáÚÏíÏ ãä åÐå ÇáÊÚÏíáÇÊ ÊõÌÑí ÊÛííÑÇÊ ÌæåÑíÉ Úáì ÇáäÙÇã.
-                                        <LineBreak/>ÇáÊÍÏíÏÇÊ ÇáãæÕì ÈåÇ ãÎÕÕÉ ááãÓÊÎÏãíä ÇáÚÇÏííä¡ æÅÐÇ áã Êßä ãÊÃßÏÇð ÝáÇ ÊÍÏÏ Ãí ÎíÇÑÇÊ ÅÖÇÝíÉ!
+                                        ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½: ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½. ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½.
+                                        <LineBreak/>ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½!
                                     </TextBlock>
                                 </StackPanel>
                             </Border>
@@ -19858,8 +19858,8 @@ $inputXML = @'
                     </ScrollViewer>
                     <Border Name="WPFTweaksActionBar" Grid.Row="1" Background="{DynamicResource SurfaceBackgroundColor}" BorderBrush="{DynamicResource BorderColor}" BorderThickness="1" CornerRadius="5" HorizontalAlignment="Stretch" Padding="10">
                         <WrapPanel Orientation="Horizontal" HorizontalAlignment="Left" VerticalAlignment="Center" Grid.Column="0">
-                            <Button Name="WPFTweaksbutton" Content="ÊäÝíÐ ÇáÊÚÏíáÇÊ" Margin="5" Width="{DynamicResource ButtonWidth}" Height="{DynamicResource ButtonHeight}"/>
-                            <Button Name="WPFUndoall" Content="ÇáÊÑÇÌÚ Úä ÇáÊÚÏíáÇÊ ÇáãÍÏÏÉ" Margin="5" Width="{DynamicResource ButtonWidth}" Height="{DynamicResource ButtonHeight}"/>
+                            <Button Name="WPFTweaksbutton" Content="ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½" Margin="5" Width="{DynamicResource ButtonWidth}" Height="{DynamicResource ButtonHeight}"/>
+                            <Button Name="WPFUndoall" Content="ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½" Margin="5" Width="{DynamicResource ButtonWidth}" Height="{DynamicResource ButtonHeight}"/>
                         </WrapPanel>
                     </Border>
 
@@ -19916,7 +19916,7 @@ $inputXML = @'
                                        TextAlignment="Center"
                                        TextWrapping="Wrap"
                                        Margin="0,0,0,6"
-                                       Text="ÌÇÑò ÊØÈíÞ ÇáÊÚÏíáÇÊ..."/>
+                                       Text="ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½..."/>
                             <TextBlock FontSize="{DynamicResource FontSize}"
                                        Foreground="{DynamicResource MainForegroundColor}"
                                        Background="Transparent"
@@ -19926,7 +19926,7 @@ $inputXML = @'
                                        TextWrapping="Wrap"
                                        MaxWidth="520"
                                        Margin="0,0,0,20"
-                                       Text="ÞÏ ÊÓÊÛÑÞ åÐå ÇáÚãáíÉ ÚÏÉ ÏÞÇÆÞ. íÙåÑ ÔÑíØ ÇáÊÞÏã Ýí ÇáÃÓÝá."/>
+                                       Text="ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½. ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½."/>
                         </StackPanel>
                     </Grid>
                 </Grid>
@@ -19947,11 +19947,11 @@ $inputXML = @'
                         </Grid.RowDefinitions>
 
                         <StackPanel Grid.Row="0" Margin="10,10,10,14">
-                            <TextBlock Text="ÃæÖÇÚ ÊÍÏíËÇÊ æíäÏæÒ"
+                            <TextBlock Text="ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½"
                                        FontSize="24"
                                        FontWeight="Bold"
                                        Foreground="{DynamicResource MainForegroundColor}"/>
-                            <TextBlock Text="ÇÎÊÑ ÇáØÑíÞÉ ÇáÊí íÓÊÞÈá ÈåÇ äÙÇã æíäÏæÒ ÇáÊÍÏíËÇÊ. íÓÊÈÏá ßá æÖÚ ÅÚÏÇÏÇÊ ÊÍÏíË æíäÏæÒ ÇáÊí ÊÏíÑåÇ ÇáÃÏÇÉ."
+                            <TextBlock Text="ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½. ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½."
                                        Margin="0,6,0,0"
                                        FontSize="13"
                                        TextWrapping="Wrap"
@@ -19971,21 +19971,21 @@ $inputXML = @'
                                         <RowDefinition Height="Auto"/>
                                     </Grid.RowDefinitions>
                                     <StackPanel Grid.Row="0" Margin="0,0,0,14">
-                                        <TextBlock Text="ãæÕì Èå"
+                                        <TextBlock Text="ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½"
                                                    FontSize="20"
                                                    FontWeight="Bold"
                                                    Foreground="{DynamicResource MainForegroundColor}"/>
-                                        <TextBlock Text="ÊæÇÒä Èíä ÇáÃãÇä æÇáÇÓÊÞÑÇÑ"
+                                        <TextBlock Text="ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½"
                                                    Margin="0,4,0,0"
                                                    FontSize="13"
                                                    Foreground="{DynamicResource MainForegroundColor}"/>
                                     </StackPanel>
                                     <StackPanel Grid.Row="1">
-                                        <TextBlock Text="- ÊÃÌíá ÊÍÏíËÇÊ ÇáãíÒÇÊ ÇáÑÆíÓíÉ áãÏÉ 365 íæãÇð" TextWrapping="Wrap" Margin="0,0,0,7" Foreground="{DynamicResource MainForegroundColor}"/>
-                                        <TextBlock Text="- ÊÃÌíá ÊÍÏíËÇÊ ÇáÌæÏÉ æÇáÃãÇä áãÏÉ 4 ÃíÇã" TextWrapping="Wrap" Margin="0,0,0,7" Foreground="{DynamicResource MainForegroundColor}"/>
-                                        <TextBlock Text="- ÇÓÊÈÚÇÏ ÊÍÏíËÇÊ ÇáÊÚÑíÝÇÊ ãä ÊÍÏíËÇÊ ÇáÌæÏÉ" TextWrapping="Wrap" Margin="0,0,0,7" Foreground="{DynamicResource MainForegroundColor}"/>
-                                        <TextBlock Text="- ÅÑÓÇá ÅÔÚÇÑ ÚäÏ ÌÇåÒíÉ ÇáÊÍÏíËÇÊ ÇáãÍãøáÉ ááÊËÈíÊ" TextWrapping="Wrap" Margin="0,0,0,12" Foreground="{DynamicResource MainForegroundColor}"/>
-                                        <TextBlock Text="ãÊÇÍ áÅÕÏÇÑÇÊ æíäÏæÒ Pro æ Enterprise æ Education."
+                                        <TextBlock Text="- ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ 365 ï¿½ï¿½ï¿½ï¿½ï¿½" TextWrapping="Wrap" Margin="0,0,0,7" Foreground="{DynamicResource MainForegroundColor}"/>
+                                        <TextBlock Text="- ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ 4 ï¿½ï¿½ï¿½ï¿½" TextWrapping="Wrap" Margin="0,0,0,7" Foreground="{DynamicResource MainForegroundColor}"/>
+                                        <TextBlock Text="- ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½" TextWrapping="Wrap" Margin="0,0,0,7" Foreground="{DynamicResource MainForegroundColor}"/>
+                                        <TextBlock Text="- ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½" TextWrapping="Wrap" Margin="0,0,0,12" Foreground="{DynamicResource MainForegroundColor}"/>
+                                        <TextBlock Text="ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ Pro ï¿½ Enterprise ï¿½ Education."
                                                    FontSize="11"
                                                    FontStyle="Italic"
                                                    TextWrapping="Wrap"
@@ -19993,7 +19993,7 @@ $inputXML = @'
                                     </StackPanel>
                                     <Button Name="WPFUpdatessecurity"
                                             Grid.Row="2"
-                                            Content="ÊØÈíÞ ÇáæÖÚ ÇáãæÕì Èå"
+                                            Content="ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½"
                                             FontSize="{DynamicResource ConfigTabButtonFontSize}"
                                             Margin="0,16,0,0"
                                             Padding="10"/>
@@ -20008,20 +20008,20 @@ $inputXML = @'
                                         <RowDefinition Height="Auto"/>
                                     </Grid.RowDefinitions>
                                     <StackPanel Grid.Row="0" Margin="0,0,0,14">
-                                        <TextBlock Text="ÇÝÊÑÇÖí æíäÏæÒ"
+                                        <TextBlock Text="ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½"
                                                    FontSize="20"
                                                    FontWeight="Bold"
                                                    Foreground="{DynamicResource MainForegroundColor}"/>
-                                        <TextBlock Text="ÅÚÇÏÉ ÇáÊÍßã ÇáßÇãá áäÙÇã æíäÏæÒ"
+                                        <TextBlock Text="ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½"
                                                    Margin="0,4,0,0"
                                                    FontSize="13"
                                                    Foreground="{DynamicResource MainForegroundColor}"/>
                                     </StackPanel>
                                     <StackPanel Grid.Row="1">
-                                        <TextBlock Text="- ÅÒÇáÉ ÓíÇÓÇÊ ÊÍÏíË æíäÏæÒ ÇáãØÈÞÉ ÚÈÑ ÇáÃÏÇÉ" TextWrapping="Wrap" Margin="0,0,0,7" Foreground="{DynamicResource MainForegroundColor}"/>
-                                        <TextBlock Text="- ÇÓÊÚÇÏÉ ÅÚÏÇÏÇÊ ÈÏÁ ÇáÊÔÛíá ÇáÇÝÊÑÇÖíÉ áÎÏãÇÊ ÇáÊÍÏíË" TextWrapping="Wrap" Margin="0,0,0,7" Foreground="{DynamicResource MainForegroundColor}"/>
-                                        <TextBlock Text="- ÅÚÇÏÉ ÊÝÚíá ÇáãåÇã ÇáãÌÏæáÉ ááÊÍÏíËÇÊ" TextWrapping="Wrap" Margin="0,0,0,12" Foreground="{DynamicResource MainForegroundColor}"/>
-                                        <TextBlock Text="ÇÓÊÎÏã åÐÇ ÇáÎíÇÑ ááÊÑÇÌÚ Úä ÇáæÖÚ ÇáãæÕì Èå Ãæ æÖÚ ÇáÊÚØíá."
+                                        <TextBlock Text="- ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½" TextWrapping="Wrap" Margin="0,0,0,7" Foreground="{DynamicResource MainForegroundColor}"/>
+                                        <TextBlock Text="- ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½" TextWrapping="Wrap" Margin="0,0,0,7" Foreground="{DynamicResource MainForegroundColor}"/>
+                                        <TextBlock Text="- ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½" TextWrapping="Wrap" Margin="0,0,0,12" Foreground="{DynamicResource MainForegroundColor}"/>
+                                        <TextBlock Text="ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½."
                                                    FontSize="11"
                                                    FontStyle="Italic"
                                                    TextWrapping="Wrap"
@@ -20029,7 +20029,7 @@ $inputXML = @'
                                     </StackPanel>
                                     <Button Name="WPFUpdatesdefault"
                                             Grid.Row="2"
-                                            Content="ÇÓÊÚÇÏÉ ÇáÅÚÏÇÏÇÊ ÇáÇÝÊÑÇÖíÉ"
+                                            Content="ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½"
                                             FontSize="{DynamicResource ConfigTabButtonFontSize}"
                                             Margin="0,16,0,0"
                                             Padding="10"/>
@@ -20044,21 +20044,21 @@ $inputXML = @'
                                         <RowDefinition Height="Auto"/>
                                     </Grid.RowDefinitions>
                                     <StackPanel Grid.Row="0" Margin="0,0,0,14">
-                                        <TextBlock Text="ÊÚØíá ÇáÊÍÏíËÇÊ"
+                                        <TextBlock Text="ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½"
                                                    FontSize="20"
                                                    FontWeight="Bold"
                                                    Foreground="Red"/>
-                                        <TextBlock Text="ááÇÓÊÎÏÇã ÇáãÊÞÏã ÝÞØ"
+                                        <TextBlock Text="ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½"
                                                    Margin="0,4,0,0"
                                                    FontSize="13"
                                                    FontWeight="SemiBold"
                                                    Foreground="Red"/>
                                     </StackPanel>
                                     <StackPanel Grid.Row="1">
-                                        <TextBlock Text="- ÊÚØíá ÓíÇÓÉ ÇáÊÍÏíË ÇáÊáÞÇÆí" TextWrapping="Wrap" Margin="0,0,0,7" Foreground="{DynamicResource MainForegroundColor}"/>
-                                        <TextBlock Text="- ÅíÞÇÝ ÎÏãÇÊ ÇáÊÍÏíË æÇáãåÇã ÇáãÌÏæáÉ" TextWrapping="Wrap" Margin="0,0,0,7" Foreground="{DynamicResource MainForegroundColor}"/>
-                                        <TextBlock Text="- ãÓÍ ãáÝÇÊ ÇáÊÍÏíËÇÊ ÇáãÍãøáÉ" TextWrapping="Wrap" Margin="0,0,0,12" Foreground="{DynamicResource MainForegroundColor}"/>
-                                        <TextBlock Text="áä íÊã ÊËÈíÊ ÇáÊÍÏíËÇÊ ÇáÃãäíÉ ØÇáãÇ Ãä åÐÇ ÇáæÖÚ ãÝÚøá."
+                                        <TextBlock Text="- ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½" TextWrapping="Wrap" Margin="0,0,0,7" Foreground="{DynamicResource MainForegroundColor}"/>
+                                        <TextBlock Text="- ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½" TextWrapping="Wrap" Margin="0,0,0,7" Foreground="{DynamicResource MainForegroundColor}"/>
+                                        <TextBlock Text="- ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½" TextWrapping="Wrap" Margin="0,0,0,12" Foreground="{DynamicResource MainForegroundColor}"/>
+                                        <TextBlock Text="ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½."
                                                    FontSize="11"
                                                    FontStyle="Italic"
                                                    TextWrapping="Wrap"
@@ -20066,7 +20066,7 @@ $inputXML = @'
                                     </StackPanel>
                                     <Button Name="WPFUpdatesdisable"
                                             Grid.Row="2"
-                                            Content="ÊÚØíá ÇáÊÍÏíËÇÊ"
+                                            Content="ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½"
                                             FontSize="{DynamicResource ConfigTabButtonFontSize}"
                                             Foreground="Red"
                                             Margin="0,16,0,0"
@@ -20076,7 +20076,7 @@ $inputXML = @'
                         </UniformGrid>
 
                         <Border Grid.Row="2" Style="{StaticResource BorderStyle}" Margin="8,14,8,8" Padding="12">
-                            <TextBlock Text="ÊõØÈøÞ ÇáÊÛííÑÇÊ Úáì ãÓÊæì ÇáäÙÇã ÈÇáßÇãá. ÃÚÏ ÊÔÛíá æíäÏæÒ ÈÚÏ ÇáÊÈÏíá Èíä ÇáÃæÖÇÚ. ÇÓÊÎÏã (ÇÓÊÚÇÏÉ ÇáÅÚÏÇÏÇÊ ÇáÇÝÊÑÇÖíÉ) ááÊÑÇÌÚ."
+                            <TextBlock Text="ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½. ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½. ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ (ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½) ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½."
                                        TextWrapping="Wrap"
                                        HorizontalAlignment="Center"
                                        Foreground="{DynamicResource MainForegroundColor}"/>
@@ -20111,7 +20111,7 @@ $inputXML = @'
                                 HorizontalAlignment="Right" VerticalAlignment="Center"
                                 Panel.ZIndex="1"
                                 AutomationProperties.Name="Previous Step"
-                                ToolTip="ÇáÚæÏÉ Åáì ÇáÎØæÉ ÇáÓÇÈÞÉ">
+                                ToolTip="ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½">
                             <Button.Style>
                                 <Style TargetType="Button" BasedOn="{StaticResource HoverButtonStyle}">
                                     <Setter Property="Visibility" Value="Hidden"/>
@@ -20134,7 +20134,7 @@ $inputXML = @'
                                 HorizontalAlignment="Left" VerticalAlignment="Center"
                                 Panel.ZIndex="1"
                                 AutomationProperties.Name="Next Step"
-                                ToolTip="ÇáÇäÊÞÇá Åáì ÇáÎØæÉ ÇáÊÇáíÉ">
+                                ToolTip="ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½">
                             <Button.Style>
                                 <Style TargetType="Button" BasedOn="{StaticResource HoverButtonStyle}">
                                     <Setter Property="Visibility" Value="Hidden"/>
@@ -20336,7 +20336,7 @@ $inputXML = @'
                             </TabControl.Resources>
 
                             <!-- ??? STEP 1 : Select Windows 11 ISO ??????????????? -->
-                            <TabItem Name="WPFWin11ISOSelectSection" Tag="&#xE958;" Header="1   ÇÎÊíÇÑ ãáÝ ISO">
+                            <TabItem Name="WPFWin11ISOSelectSection" Tag="&#xE958;" Header="1   ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ISO">
                                 <StackPanel Style="{StaticResource Win11StepColumn}">
                                     <TextBlock Text="&#xE958;" Style="{StaticResource Win11StepHero}"/>
                                     <TextBlock Style="{StaticResource Win11StepTitle}" Text="Select your Windows 11 ISO"/>
@@ -20362,23 +20362,23 @@ $inputXML = @'
                                                          Height="34"
                                                          Padding="10,0"
                                                          Margin="0,0,12,0"
-                                                         Text="áã íÊã ÇÎÊíÇÑ ãáÝ ISO..."
+                                                         Text="ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ISO..."
                                                          Foreground="{DynamicResource MainForegroundColor}"
                                                          Background="{DynamicResource MainBackgroundColor}"/>
                                                 <Button Grid.Column="1" Name="WPFWin11ISOBrowseButton" MinWidth="130"
-                                                        Style="{StaticResource Win11StepButton}" Tag="&#xE8B7;" Content="ÇÓÊÚÑÇÖ"/>
+                                                        Style="{StaticResource Win11StepButton}" Tag="&#xE8B7;" Content="ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½"/>
                                             </Grid>
                                             <!-- Hidden rather than collapsed so picking an ISO does not shift the page -->
                                             <TextBlock Name="WPFWin11ISOFileInfo"
                                                        Style="{StaticResource Win11StepBody}"
                                                        Margin="0,10,0,0"
                                                        Visibility="Hidden"
-                                                       Text="ÍÌã ÇáãáÝ:"/>
+                                                       Text="ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½:"/>
                                         </StackPanel>
                                     </Border>
 
                                     <Button Name="WPFWin11ISOMountButton" Margin="0,0,0,20"
-                                            Style="{StaticResource Win11StepButton}" Tag="&#xE8FB;" Content="ÊÍãíá æÝÍÕ ãáÝ ISO"/>
+                                            Style="{StaticResource Win11StepButton}" Tag="&#xE8FB;" Content="ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ISO"/>
 
                                     <Border Style="{StaticResource Win11InfoPanel}">
                                         <StackPanel>
@@ -20395,14 +20395,14 @@ $inputXML = @'
                                                 On the download page choose Windows 11, your language, and 64-bit (x64).
                                             </TextBlock>
                                             <Button Name="WPFWin11ISODownloadLink"
-                                                    Style="{StaticResource Win11StepButton}" Tag="&#xE8A7;" Content="ÝÊÍ ÕÝÍÉ ÇáÊÍãíá ÇáÑÓãíÉ ãä ãÇíßÑæÓæÝÊ"/>
+                                                    Style="{StaticResource Win11StepButton}" Tag="&#xE8A7;" Content="ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½"/>
                                         </StackPanel>
                                     </Border>
                                 </StackPanel>
                             </TabItem>
 
                             <!-- ??? STEP 2 : Modify install.wim ????????????????????? -->
-                            <TabItem Name="WPFWin11ISOModifySection" IsEnabled="False" Tag="&#xE713;" Header="2   ÊÚÏíá ÇáäÓÎÉ">
+                            <TabItem Name="WPFWin11ISOModifySection" IsEnabled="False" Tag="&#xE713;" Header="2   ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½">
                                 <StackPanel Style="{StaticResource Win11StepColumn}">
                                     <TextBlock Text="&#xE713;" Style="{StaticResource Win11StepHero}"/>
                                     <TextBlock Style="{StaticResource Win11StepTitle}" Text="Modify the image"/>
@@ -20446,7 +20446,7 @@ $inputXML = @'
                                                       Height="34"
                                                       Margin="0,0,0,14"/>
                                             <CheckBox Name="WPFWin11ISOInjectDrivers"
-                                                      Content="ÍÞä ÊÚÑíÝÇÊ ÇáÌåÇÒ ÇáÍÇáí Ýí ÇáäÓÎÉ"
+                                                      Content="ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½"
                                                       FontSize="{DynamicResource FontSize}"
                                                       Foreground="{DynamicResource MainForegroundColor}"
                                                       IsChecked="False"
@@ -20457,7 +20457,7 @@ $inputXML = @'
 
                                     <Button Name="WPFWin11ISOModifyButton" Margin="0,0,0,20"
                                             Style="{StaticResource Win11StepButton}" Tag="&#xE768;"
-                                            Content="ÈÏÁ ÊÚÏíá æÅäÔÇÁ äÓÎÉ æíäÏæÒ ISO"/>
+                                            Content="ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ISO"/>
 
                                     <Border Style="{StaticResource Win11InfoPanel}">
                                         <StackPanel>
@@ -20493,7 +20493,7 @@ $inputXML = @'
                             </TabItem>
 
                             <!-- ??? STEP 3 : Output Options ????????????????????????? -->
-                            <TabItem Name="WPFWin11ISOOutputSection" IsEnabled="False" Tag="&#xE88E;" Header="3   ÇáÅÎÑÇÌ æÇáÍÝÙ">
+                            <TabItem Name="WPFWin11ISOOutputSection" IsEnabled="False" Tag="&#xE88E;" Header="3   ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½">
                                 <StackPanel Style="{StaticResource Win11StepColumn}">
                                     <TextBlock Text="&#xE88E;" Style="{StaticResource Win11StepHero}"/>
                                     <TextBlock Style="{StaticResource Win11StepTitle}" Text="Your image is ready"/>
@@ -20515,10 +20515,10 @@ $inputXML = @'
                                     </Border>
 
                                     <Button Name="WPFWin11ISOChooseISOButton" Margin="0,0,0,10"
-                                            Style="{StaticResource Win11StepButton}" Tag="&#xE74E;" Content="ÍÝÙ ßãáÝ ISO"/>
+                                            Style="{StaticResource Win11StepButton}" Tag="&#xE74E;" Content="ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ISO"/>
                                     <Button Name="WPFWin11ISOChooseUSBButton" Foreground="OrangeRed"
                                             Style="{StaticResource Win11StepButton}" Tag="&#xE88E;"
-                                            Content="ÇáÍÑÞ ãÈÇÔÑÉ Úáì ÝáÇÔ USB (ÓíÊã ãÓÍ ÇáÝáÇÔ ÈÇáßÇãá)"/>
+                                            Content="ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ USB (ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½)"/>
 
                                     <Border Name="WPFWin11ISOOptionUSB"
                                             Style="{StaticResource Win11FormPanel}"
@@ -20543,10 +20543,10 @@ $inputXML = @'
                                                           Height="34"
                                                           Margin="0,0,12,0"/>
                                                 <Button Grid.Column="1" Name="WPFWin11ISORefreshUSBButton" MinWidth="130"
-                                                        Style="{StaticResource Win11StepButton}" Tag="&#xE895;" Content="ÊÍÏíË"/>
+                                                        Style="{StaticResource Win11StepButton}" Tag="&#xE895;" Content="ï¿½ï¿½ï¿½ï¿½ï¿½"/>
                                             </Grid>
                                             <Button Name="WPFWin11ISOWriteUSBButton" Foreground="OrangeRed"
-                                                    Style="{StaticResource Win11StepButton}" Tag="&#xE7BA;" Content="ãÓÍ ÇáÝáÇÔ æÈÏÁ ÇáäÓÎ"/>
+                                                    Style="{StaticResource Win11StepButton}" Tag="&#xE7BA;" Content="ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½"/>
                                         </StackPanel>
                                     </Border>
 
@@ -20557,8 +20557,8 @@ $inputXML = @'
                                                        Text="Done with this image? Clear the temporary files and start again from step 1."/>
                                             <Button Name="WPFWin11ISOCleanResetButton"
                                                     HorizontalAlignment="Center" MinWidth="240"
-                                                    Style="{StaticResource Win11StepButton}" Tag="&#xE72C;" Content="ÇáÈÏÁ ãä ÌÏíÏ"
-                                                    ToolTip="ÍÐÝ ãÌáÏ ÇáÚãá ÇáãÄÞÊ æÇáÚæÏÉ Åáì ÇáÎØæÉ ÇáÃæáì"/>
+                                                    Style="{StaticResource Win11StepButton}" Tag="&#xE72C;" Content="ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½"
+                                                    ToolTip="ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½"/>
                                         </StackPanel>
                                     </Border>
                                 </StackPanel>
@@ -20653,7 +20653,7 @@ $inputXML = @'
                                            Background="Transparent"
                                            Foreground="{DynamicResource LabelboxForegroundColor}"
                                            VerticalAlignment="Center"
-                                           Text="ÓÌá ÇáÍÇáÉ"/>
+                                           Text="ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½"/>
                             </StackPanel>
                             <Border Grid.Row="1"
                                     BorderBrush="{DynamicResource BorderColor}"
@@ -20676,7 +20676,7 @@ $inputXML = @'
                                          Foreground="{DynamicResource MainForegroundColor}"
                                          BorderThickness="0"
                                          Effect="{x:Null}"
-                                         Text="ÌÇåÒ. íõÑÌì ÇÎÊíÇÑ ãáÝ ISO áæíäÏæÒ 11 ááÈÏÁ."/>
+                                         Text="ï¿½ï¿½ï¿½ï¿½. ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ISO ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ 11 ï¿½ï¿½ï¿½ï¿½ï¿½."/>
                             </Border>
                         </Grid>
                     </Border>
@@ -20699,12 +20699,12 @@ $inputXML = @'
                             </Grid.RowDefinitions>
 
                             <StackPanel Background="Transparent" Orientation="Vertical" Grid.Row="0" Grid.Column="0" Margin="5">
-                                <Label Content="ÇáÊÍÏíÏÇÊ:" FontSize="{DynamicResource FontSize}" VerticalAlignment="Center" Margin="2"/>
+                                <Label Content="ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½:" FontSize="{DynamicResource FontSize}" VerticalAlignment="Center" Margin="2"/>
                                 <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" Margin="0,2,0,0">
-                                    <Button Name="WPFDefaultAppxSelection" Content=" ÇáÇÝÊÑÇÖí " Margin="2" Width="{DynamicResource ButtonWidth}" Height="{DynamicResource ButtonHeight}"/>
-                                    <Button Name="WPFGetInstalledAppx" Content=" ÊÍÏíÏ ÇáãËÈøÊÉ " Margin="2" Width="{DynamicResource ButtonWidth}" Height="{DynamicResource ButtonHeight}"/>
-                                    <Button Name="WPFSelectAllAppx" Content=" ÊÍÏíÏ Çáßá " Margin="2" Width="{DynamicResource ButtonWidth}" Height="{DynamicResource ButtonHeight}"/>
-                                    <Button Name="WPFClearAppxSelection" Content=" ãÓÍ ÇáÊÍÏíÏ " Margin="2" Width="{DynamicResource ButtonWidth}" Height="{DynamicResource ButtonHeight}"/>
+                                    <Button Name="WPFDefaultAppxSelection" Content=" ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ " Margin="2" Width="{DynamicResource ButtonWidth}" Height="{DynamicResource ButtonHeight}"/>
+                                    <Button Name="WPFGetInstalledAppx" Content=" ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ " Margin="2" Width="{DynamicResource ButtonWidth}" Height="{DynamicResource ButtonHeight}"/>
+                                    <Button Name="WPFSelectAllAppx" Content=" ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ " Margin="2" Width="{DynamicResource ButtonWidth}" Height="{DynamicResource ButtonHeight}"/>
+                                    <Button Name="WPFClearAppxSelection" Content=" ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ " Margin="2" Width="{DynamicResource ButtonWidth}" Height="{DynamicResource ButtonHeight}"/>
                                 </StackPanel>
                             </StackPanel>
 
@@ -20725,9 +20725,9 @@ $inputXML = @'
 
                     <Border Grid.Row="1" Background="{DynamicResource SurfaceBackgroundColor}" BorderBrush="{DynamicResource BorderColor}" BorderThickness="1" CornerRadius="5" HorizontalAlignment="Stretch" Padding="10">
                         <WrapPanel Orientation="Horizontal" HorizontalAlignment="Left" VerticalAlignment="Center">
-                            <Button Name="WPFBackToTweaks" Content="ÇáÚæÏÉ Åáì ÇáÊÚÏíáÇÊ" Margin="5" Width="{DynamicResource ButtonWidth}" Height="{DynamicResource ButtonHeight}"/>
-                            <Button Name="WPFInstallSelectedAppx" Content="ÊËÈíÊ ÇáãÍÏÏ" Margin="5" Width="{DynamicResource ButtonWidth}" Height="{DynamicResource ButtonHeight}"/>
-                            <Button Name="WPFRemoveSelectedAppx" Content="ÅÒÇáÉ ÇáãÍÏÏ" Margin="5" Width="{DynamicResource ButtonWidth}" Height="{DynamicResource ButtonHeight}"/>
+                            <Button Name="WPFBackToTweaks" Content="ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½" Margin="5" Width="{DynamicResource ButtonWidth}" Height="{DynamicResource ButtonHeight}"/>
+                            <Button Name="WPFInstallSelectedAppx" Content="ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½" Margin="5" Width="{DynamicResource ButtonWidth}" Height="{DynamicResource ButtonHeight}"/>
+                            <Button Name="WPFRemoveSelectedAppx" Content="ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½" Margin="5" Width="{DynamicResource ButtonWidth}" Height="{DynamicResource ButtonHeight}"/>
                         </WrapPanel>
                     </Border>
                 </Grid>

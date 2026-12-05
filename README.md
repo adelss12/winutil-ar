@@ -1,91 +1,45 @@
-# Chris Titus Tech's Windows Utility
+<div dir="rtl">
 
-[![Version](https://img.shields.io/github/v/release/ChrisTitusTech/winutil?color=%230567ff&label=Latest%20Release&style=for-the-badge)](https://github.com/ChrisTitusTech/winutil/releases/latest)
-![Downloads](https://img.shields.io/github/downloads/ChrisTitusTech/winutil/winutil.ps1?label=Total%20Downloads&style=for-the-badge)
-[![Discord](https://dcbadge.limes.pink/api/server/https://discord.gg/RUbZUZyByQ?theme=default-inverted&style=for-the-badge)](https://discord.gg/RUbZUZyByQ)
+# أداة ويندوز الشاملة (WinUtil) — النسخة العربية
 
-A curated compilation of Windows system tasks to streamline **installs**, debloat with **tweaks**, troubleshoot with **config**, and configure **Windows updates**. Run it fresh on every new Windows install.
+نسخة معرّبة بالكامل من أداة **[Chris Titus Tech's Windows Utility](https://github.com/ChrisTitusTech/winutil)** الشهيرة، مع دعم أصيل ومتكامل لاتجاه الواجهة من اليمين إلى اليسار (`RTL`) وتوافق تام مع بيئة PowerShell 5.1 و PowerShell 7.
 
-![Title Screen](docs/src/assets/branding/title-screen.png)
-
+![واجهة أداة WinUtil المعربة](assets/preview-ar.jpg)
 
 ---
 
-## Quick Start
+## 🚀 التشغيل السريع (بضغطة زر)
 
-> **WinUtil must be run as Administrator** because it performs system-wide changes.
-
-Open PowerShell or Terminal as admin, then run:
-
-**Stable Branch (recommended)**
-```ps1
-irm https://christitus.com/win | iex
-```
-
-**Development Branch**
-```ps1
-irm https://christitus.com/windev | iex
-```
-
-### How to open an admin terminal
-
-- **Start menu:** Right-click Start → *Windows PowerShell (Admin)* or *Terminal (Admin)*
-- **Search:** Press the `Windows key`, and type `PowerShell` or `Terminal`, then `Ctrl + Shift + Enter`
-
----
-
-## Automation / Presets
-
-Apply a predefined configuration without manual selection:
+1. افتح قائمة **ابدأ (Start)**، اكتب `PowerShell`، ثم اختر **تشغيل كمسؤول (Run as Administrator)**.
+2. انسخ الأمر التالي والصقه في النافذة ثم اضغط **Enter**:
 
 ```powershell
-& ([ScriptBlock]::Create((irm https://christitus.com/win))) -Preset Standard
+irm "https://raw.githubusercontent.com/adelss12/winutil-ar/main/winutil.ps1" | iex
 ```
 
-| Preset | Description |
-|--------|-------------|
-| `Standard` | Balanced defaults for most users |
-| `Minimal` | Minimal changes to suit every user |
-| `Advanced` | Deep tweaks for power users |
+---
 
-To view exactly what each preset does, see:
-https://github.com/ChrisTitusTech/winutil/blob/main/config/preset.json
+## ✨ أبرز المميزات المعرّبة
+* **دعم كامل لاتجاه RTL:** محاذاة القوائم، التبويبات العلوية، والأزرار الجانبية من اليمين إلى اليسار بشكل طبيعي.
+* **تثبيت وإدارة البرامج:** واجهة عربية لتثبيت وترقية وحذف عشرات البرامج الأساسية بضغطة زر عبر `WinGet` أو `Chocolatey`.
+* **التعديلات (Tweaks):** تعريب شامل لجميع التعديلات الأساسية والمتقدمة لتحسين الأداء والخصوصية وإزالة البرامج المثبتة مسبقاً.
+* **الإعدادات وإصلاح النظام:** أدوات صيانة سريعة (`DISM` و `SFC`)، إعادة تعيين الشبكة والتحديثات، والوصول السريع للوحات التحكم الكلاسيكية.
+* **تحديثات ويندوز وصانع ISO:** التحكم الكامل بسياسات التحديثات وتخصيص نسخ ويندوز 11 قبل التثبيت.
+* **توافق سحابي تام:** السكربت المجمّع محمي بتشفير `UTF-8` ذاتي التشغيل لضمان ظهور النصوص العربية بوضوح دون أخطاء ترميز.
 
 ---
 
-## Build & Develop
+## 🛠️ التطوير والتجميع المحلي
+في حال قمت بتعديل أي من ملفات الواجهة (`xaml`) أو الإعدادات (`config`) أو الدوال (`functions`)، أعد بناء ملف التشغيل الرئيسي `winutil.ps1` عبر الأمر التالي:
 
-See https://github.com/ChrisTitusTech/winutil/blob/main/.github/CONTRIBUTING.md
-
----
-
-## Resources
-
-- [Official Documentation](https://winutil.christitus.com/)
-- [YouTube Tutorial](https://www.youtube.com/watch?v=6UQZ5oQg8XA)
-- [ChrisTitus.com Article](https://christitus.com/windows-tool/)
-- [Known Issues](https://winutil.christitus.com/knownissues/)
-- [Report an Issue](https://github.com/ChrisTitusTech/winutil/issues)
+```powershell
+.\Compile.ps1
+```
 
 ---
 
-## Support
+## 🙏 شكر وتقدير
+* المشروع الأساسي من تطوير **[Chris Titus Tech](https://github.com/ChrisTitusTech/winutil)**.
+* التعريب وتهيئة الواجهة العربية ودعم RTL بواسطة **[عادل (adelss12)](https://github.com/adelss12)**.
 
-- Leave a ⭐ to show support! 😊
-- Faster Dotnet Implementation for sale here: https://www.cttstore.com/windows-toolbox
-
-## Sponsors
-
-These are the sponsors that help keep this project alive with monthly contributions.
-
-<!-- sponsors --><a href="https://github.com/ysaito8015"><img src="https:&#x2F;&#x2F;github.com&#x2F;ysaito8015.png" width="60px" alt="User avatar: Yusuke Saito" /></a><a href="https://github.com/jdiegmueller"><img src="https:&#x2F;&#x2F;github.com&#x2F;jdiegmueller.png" width="60px" alt="User avatar: Jason A. Diegmueller" /></a><a href="https://github.com/robertsandrock"><img src="https:&#x2F;&#x2F;github.com&#x2F;robertsandrock.png" width="60px" alt="User avatar: RMS" /></a><a href="https://github.com/paulsheets"><img src="https:&#x2F;&#x2F;github.com&#x2F;paulsheets.png" width="60px" alt="User avatar: Paul" /></a><a href="https://github.com/djones369"><img src="https:&#x2F;&#x2F;github.com&#x2F;djones369.png" width="60px" alt="User avatar: Dave J  (WhamGeek)" /></a><a href="https://github.com/anthonymendez"><img src="https:&#x2F;&#x2F;github.com&#x2F;anthonymendez.png" width="60px" alt="User avatar: Anthony Mendez" /></a><a href="https://github.com/FatBastard0"><img src="https:&#x2F;&#x2F;github.com&#x2F;FatBastard0.png" width="60px" alt="User avatar: " /></a><a href="https://github.com/DursleyGuy"><img src="https:&#x2F;&#x2F;github.com&#x2F;DursleyGuy.png" width="60px" alt="User avatar: DursleyGuy" /></a><a href="https://github.com/DwayneTheRockLobster1"><img src="https:&#x2F;&#x2F;github.com&#x2F;DwayneTheRockLobster1.png" width="60px" alt="User avatar: " /></a><a href="https://github.com/KieraKujisawa"><img src="https:&#x2F;&#x2F;github.com&#x2F;KieraKujisawa.png" width="60px" alt="User avatar: Kiera Meredith" /></a><a href="https://github.com/seanh1995"><img src="https:&#x2F;&#x2F;github.com&#x2F;seanh1995.png" width="60px" alt="User avatar: Sean (ANGRYxScotsman)" /></a><a href="https://github.com/josencarnacao"><img src="https:&#x2F;&#x2F;github.com&#x2F;josencarnacao.png" width="60px" alt="User avatar: José Encarnação" /></a><a href="https://github.com/sqlinjected"><img src="https:&#x2F;&#x2F;github.com&#x2F;sqlinjected.png" width="60px" alt="User avatar: sql" /></a><!-- sponsors -->
-
-*<sub>Sponsors with a recurring subscription also get access to the .NET alternative.</sub>
-
----
-
-## Contributors
-
-[![Contributors](https://contrib.rocks/image?repo=ChrisTitusTech/winutil)](https://github.com/ChrisTitusTech/winutil/graphs/contributors)
-
-Thanks to everyone who has contributed time and effort to this project. Keep rocking 🍻
+</div>

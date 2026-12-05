@@ -1,271 +1,271 @@
-{
-  "WPFAppxMicrosoft_WindowsFeedbackHub": {
-    "Category": "Microsoft Apps",
-    "Content": "Feedback Hub",
-    "Description": "Allows users to submit bug reports, feature suggestions, and diagnostic data directly to Microsoft.",
-    "Panel": "0",
-    "PackageId": "Microsoft.WindowsFeedbackHub",
-    "StoreId": "9NBLGGH4R32N"
-  },
-  "WPFAppxMicrosoft_GetHelp": {
-    "Category": "Microsoft Apps",
-    "Content": "Get Help",
-    "Description": "Provides access to automated troubleshooting guides, support documentation, and direct Microsoft customer assistance.",
-    "Panel": "0",
-    "PackageId": "Microsoft.GetHelp",
-    "StoreId": "9PKDZBMV1H3T"
-  },
-  "WPFAppxMicrosoft_OutlookForWindows": {
-    "Category": "Microsoft Apps",
-    "Content": "Outlook for Windows",
-    "Description": "Provides modern email management, calendar scheduling, and contact organization features.",
-    "Panel": "0",
-    "PackageId": "Microsoft.OutlookForWindows",
-    "StoreId": "9NRX63209R7B"
-  },
-  "WPFAppxMSTeams": {
-    "Category": "Microsoft Apps",
-    "Content": "Microsoft Teams",
-    "Description": "Facilitates instant messaging, video conferencing, file sharing, and workspace collaboration.",
-    "Panel": "0",
-    "PackageId": "MSTeams",
-    "StoreId": "XP8BT8DW290MPQ"
-  },
-  "WPFAppxClipchamp_Clipchamp": {
-    "Category": "Utilities & Productivity",
-    "Content": "Clipchamp",
-    "Description": "Provides a user-friendly video editor with built-in templates, effects, and timeline editing tools.",
-    "Panel": "0",
-    "PackageId": "Clipchamp.Clipchamp",
-    "StoreId": "9P1J8S7CCWWT"
-  },
-  "WPFAppxMicrosoft_MicrosoftOfficeHub": {
-    "Category": "Microsoft Apps",
-    "Content": "Microsoft 365",
-    "Description": "Serves as a centralized launcher and dashboard for accessing cloud-based Microsoft 365 apps and recent documents.",
-    "Panel": "0",
-    "PackageId": "Microsoft.MicrosoftOfficeHub",
-    "StoreId": "9WZDNCRD29V9"
-  },
-  "WPFAppxMicrosoft_ZuneMusic": {
-    "Category": "Utilities & Productivity",
-    "Content": "Media Player",
-    "Description": "Plays local audio and video files with modern playlist management and casting capabilities.",
-    "Panel": "0",
-    "PackageId": "Microsoft.ZuneMusic",
-    "StoreId": "9WZDNCRFJ3PT"
-  },
-  "WPFAppxMicrosoft_BingSearch": {
-    "Category": "Bing & Web Services",
-    "Content": "Bing Search",
-    "Description": "Integrates Microsoft Bing search capabilities and web services directly into the operating system.",
-    "Panel": "1",
-    "PackageId": "Microsoft.BingSearch",
-    "StoreId": "9NZBF4GT040C"
-  },
-  "WPFAppxMicrosoftCorporationII_QuickAssist": {
-    "Category": "Utilities & Productivity",
-    "Content": "Quick Assist",
-    "Description": "Enables secure remote technical support and screen sharing over an internet connection.",
-    "Panel": "0",
-    "PackageId": "MicrosoftCorporationII.QuickAssist",
-    "StoreId": "9P7BP5VNWKX5"
-  },
-  "WPFAppxMicrosoft_WindowsDevHome": {
-    "Category": "Developer Tools",
-    "Content": "Dev Home",
-    "Description": "Provides a specialized dashboard for software developer environment setups, repository syncing, and hardware widgets.",
-    "Panel": "1",
-    "PackageId": "Microsoft.Windows.DevHome",
-    "StoreId": "9N8MHTPHNGVV"
-  },
-  "WPFAppxMicrosoft_WindowsCrossDevice": {
-    "Category": "Microsoft Ecosystem",
-    "Content": "Mobile Devices",
-    "Description": "Manages system-level background connectivity with paired mobile devices. Removing this may disable cross-device features such as phone screen mirroring, file transfer, and mobile hotspot handoff integrated into Windows Settings.",
-    "Panel": "0",
-    "PackageId": "MicrosoftWindows.CrossDevice",
-    "StoreId": "9NTXGKQ8P7N0"
-  },
-  "WPFAppxMicrosoft_Todos": {
-    "Category": "Utilities & Productivity",
-    "Content": "To Do",
-    "Description": "Creates, tracks, and synchronizes personal tasks, smart lists, and daily reminders.",
-    "Panel": "0",
-    "PackageId": "Microsoft.Todos",
-    "StoreId": "9NBLGGH5R558"
-  },
-  "WPFAppxMicrosoft_PowerAutomateDesktop": {
-    "Category": "Developer Tools",
-    "Content": "Power Automate",
-    "Description": "Automates repetitive workflows and desktop tasks using low-code visual scripting.",
-    "Panel": "1",
-    "PackageId": "Microsoft.PowerAutomateDesktop",
-    "StoreId": "9NFTCH6J7FHV"
-  },
-  "WPFAppxMicrosoft_YourPhone": {
-    "Category": "Microsoft Ecosystem",
-    "Content": "Phone Link",
-    "Description": "Synchronizes text messages, phone notifications, photos, and calls from a mobile device to the desktop.",
-    "Panel": "0",
-    "PackageId": "Microsoft.YourPhone",
-    "StoreId": "9NMPJ99VJBWV"
-  },
-  "WPFAppxMicrosoft_MicrosoftStickyNotes": {
-    "Category": "Utilities & Productivity",
-    "Content": "Sticky Notes",
-    "Description": "Creates quick, floating text notes on the desktop that automatically sync across devices.",
-    "Panel": "0",
-    "PackageId": "Microsoft.MicrosoftStickyNotes",
-    "StoreId": "9NBLGGH4QGHW"
-  },
-  "WPFAppxMicrosoft_WindowsSoundRecorder": {
-    "Category": "Utilities & Productivity",
-    "Content": "Sound Recorder",
-    "Description": "Records and trims live audio inputs with simple microphone adjustment controls.",
-    "Panel": "0",
-    "PackageId": "Microsoft.WindowsSoundRecorder",
-    "StoreId": "9WZDNCRFHWKN"
-  },
-  "WPFAppxMicrosoft_WindowsAlarms": {
-    "Category": "Utilities & Productivity",
-    "Content": "Clock",
-    "Description": "Features world clocks, alarms, countdown timers, stopwatches, and dedicated focus session tracking.",
-    "Panel": "0",
-    "PackageId": "Microsoft.WindowsAlarms",
-    "StoreId": "9WZDNCRFJ3PR"
-  },
-  "WPFAppxMicrosoft_Paint": {
-    "Category": "Utilities & Productivity",
-    "Content": "Paint",
-    "Description": "Provides built-in digital sketching, basic image editing, and pixel-level graphic manipulation tools.",
-    "Panel": "0",
-    "PackageId": "Microsoft.Paint",
-    "StoreId": "9PCFS5B6T72H"
-  },
-  "WPFAppxMicrosoft_WindowsNotepad": {
-    "Category": "Utilities & Productivity",
-    "Content": "Notepad",
-    "Description": "Provides a lightweight text editor with multi-tab support for plain text files and code snippets.",
-    "Panel": "0",
-    "PackageId": "Microsoft.WindowsNotepad",
-    "StoreId": "9MSMLRH6LZF3"
-  },
-  "WPFAppxMicrosoft_ScreenSketch": {
-    "Category": "Utilities & Productivity",
-    "Content": "Snipping Tool",
-    "Description": "Captures screenshots or screen recordings with built-in markup, image cropping, and optical character recognition (OCR).",
-    "Panel": "0",
-    "PackageId": "Microsoft.ScreenSketch",
-    "StoreId": "9MZ95KL8MR0L"
-  },
-  "WPFAppxMicrosoft_Copilot": {
-    "Category": "Bing & Web Services",
-    "Content": "Copilot",
-    "Description": "Launches the Microsoft AI companion for contextual answers, creative writing assistance, and intelligent web search.",
-    "Panel": "1",
-    "PackageId": "Microsoft.Copilot",
-    "StoreId": "9NHT9RB2F4HD"
-  },
-  "WPFAppxMicrosoft_WindowsCalculator": {
-    "Category": "Utilities & Productivity",
-    "Content": "Calculator",
-    "Description": "Performs standard arithmetic, scientific operations, programming calculations, and unit conversions.",
-    "Panel": "0",
-    "PackageId": "Microsoft.WindowsCalculator",
-    "StoreId": "9WZDNCRFHVN5"
-  },
-  "WPFAppxMicrosoft_WindowsCamera": {
-    "Category": "Utilities & Productivity",
-    "Content": "Camera",
-    "Description": "Captures photographs and records video files via connected webcams or imaging hardware.",
-    "Panel": "0",
-    "PackageId": "Microsoft.WindowsCamera",
-    "StoreId": "9WZDNCRFJBBG"
-  },
-  "WPFAppxMicrosoft_WindowsPhotos": {
-    "Category": "Utilities & Productivity",
-    "Content": "Photos",
-    "Description": "Organizes, views, and crops local images with basic color adjustment and album creation tools.",
-    "Panel": "0",
-    "PackageId": "Microsoft.Windows.Photos",
-    "StoreId": "9WZDNCRFJBH4"
-  },
-  "WPFAppxMicrosoft_BingNews": {
-    "Category": "Bing & Web Services",
-    "Content": "News",
-    "Description": "Aggregates breaking news headlines, personalized article feeds, and world current events.",
-    "Panel": "1",
-    "PackageId": "Microsoft.BingNews",
-    "StoreId": "9WZDNCRFHVFW"
-  },
-  "WPFAppxMicrosoft_BingWeather": {
-    "Category": "Bing & Web Services",
-    "Content": "Weather",
-    "Description": "Displays local real-time weather tracking, radar maps, and historical meteorological forecasts.",
-    "Panel": "1",
-    "PackageId": "Microsoft.BingWeather",
-    "StoreId": "9WZDNCRFJ3Q2"
-  },
-  "WPFAppxMicrosoft_GamingApp": {
-    "Category": "Xbox & Gaming",
-    "Content": "Xbox App",
-    "Description": "Serves as the primary gaming library manager, social community interface, and PC Game Pass dashboard.",
-    "Panel": "1",
-    "PackageId": "Microsoft.GamingApp",
-    "StoreId": "9MV0B5HZVK9Z"
-  },
-  "WPFAppxMicrosoft_XboxGamingOverlay": {
-    "Category": "Xbox & Gaming",
-    "Content": "Xbox Game Bar",
-    "Description": "Provides customizable in-game status widgets, audio balancing sliders, system monitoring tools, and gameplay recording.",
-    "Panel": "1",
-    "PackageId": "Microsoft.XboxGamingOverlay",
-    "StoreId": "9NZKPSTSNW4P"
-  },
-  "WPFAppxMicrosoft_XboxIdentityProvider": {
-    "Category": "Xbox & Gaming",
-    "Content": "Xbox Identity Provider",
-    "Description": "Manages Xbox network user authentication and background account validation for connected titles. Warning: removing this may break Microsoft account sign-in for non-Xbox games and apps that rely on this authentication pipeline.",
-    "Panel": "1",
-    "PackageId": "Microsoft.XboxIdentityProvider",
-    "StoreId": "9WZDNCRD1HKW"
-  },
-  "WPFAppxMicrosoft_XboxSpeechToTextOverlay": {
-    "Category": "Xbox & Gaming",
-    "Content": "Xbox Speech To Text Overlay",
-    "Description": "Provides system-level live accessibility captions and voice-to-text translation for gaming chat networks.",
-    "Panel": "1",
-    "PackageId": "Microsoft.XboxSpeechToTextOverlay"
-  },
-  "WPFAppxMicrosoft_Xbox_TCUI": {
-    "Category": "Xbox & Gaming",
-    "Content": "Xbox TCUI",
-    "Description": "Provides core account connection UI modules for single sign-on flows within game titles. Warning: removing this may break Microsoft account authentication in games and apps that do not otherwise require the Xbox app.",
-    "Panel": "1",
-    "PackageId": "Microsoft.Xbox.TCUI"
-  },
-  "WPFAppxMicrosoft_StartExperiencesApp": {
-    "Category": "Bing & Web Services",
-    "Content": "Start Experiences App",
-    "Description": "Powers the Windows Widgets board, delivering a personalized feed of news, weather, sports, and finance content.",
-    "Panel": "1",
-    "PackageId": "Microsoft.StartExperiencesApp",
-    "StoreId": "9PC1H9VN18CM"
-  },
-  "WPFAppxMicrosoft_MicrosoftSolitaireCollection": {
-    "Category": "Xbox & Gaming",
-    "Content": "Solitaire Collection",
-    "Description": "Bundles built-in card game modes including Klondike, Spider, FreeCell, Pyramid, and TriPeaks alongside daily challenges.",
-    "Panel": "1",
-    "PackageId": "Microsoft.MicrosoftSolitaireCollection"
-  },
-  "WPFAppxMicrosoft_ZuneVideo": {
-    "Category": "Utilities & Productivity",
-    "Content": "Movies & TV",
-    "Description": "The default video player and storefront for purchasing or renting media.",
-    "Panel": "0",
-    "PackageId": "Microsoft.ZuneVideo",
-    "StoreId": "9WZDNCRFJ3P2"
-  }
+﻿{
+    "WPFAppxMicrosoft_WindowsFeedbackHub":  {
+                                                "Category":  "تطبيقات مايكروسوفت",
+                                                "Content":  "مركز الملاحظات (Feedback Hub)",
+                                                "Description":  "تطبيق إرسال الملاحظات والاقتراحات إلى مايكروسوفت.",
+                                                "Panel":  "0",
+                                                "PackageId":  "Microsoft.WindowsFeedbackHub",
+                                                "StoreId":  "9NBLGGH4R32N"
+                                            },
+    "WPFAppxMicrosoft_GetHelp":  {
+                                     "Category":  "تطبيقات مايكروسوفت",
+                                     "Content":  "الحصول على التعليمات (Get Help)",
+                                     "Description":  "تطبيق الدعم الفني والمساعدة المدمج في ويندوز.",
+                                     "Panel":  "0",
+                                     "PackageId":  "Microsoft.GetHelp",
+                                     "StoreId":  "9PKDZBMV1H3T"
+                                 },
+    "WPFAppxMicrosoft_OutlookForWindows":  {
+                                               "Category":  "تطبيقات مايكروسوفت",
+                                               "Content":  "تطبيق Outlook لنظام ويندوز",
+                                               "Description":  "تطبيق البريد الإلكتروني والتقويم الجديد من مايكروسوفت.",
+                                               "Panel":  "0",
+                                               "PackageId":  "Microsoft.OutlookForWindows",
+                                               "StoreId":  "9NRX63209R7B"
+                                           },
+    "WPFAppxMSTeams":  {
+                           "Category":  "تطبيقات مايكروسوفت",
+                           "Content":  "مايكروسوفت تيمز (Microsoft Teams)",
+                           "Description":  "منصة الاجتماعات والدردشة والعمل الجماعي.",
+                           "Panel":  "0",
+                           "PackageId":  "MSTeams",
+                           "StoreId":  "XP8BT8DW290MPQ"
+                       },
+    "WPFAppxClipchamp_Clipchamp":  {
+                                       "Category":  "الأدوات والإنتاجية",
+                                       "Content":  "محرر الفيديو (Clipchamp)",
+                                       "Description":  "أداة تحرير ومونتاج الفيديو من مايكروسوفت.",
+                                       "Panel":  "0",
+                                       "PackageId":  "Clipchamp.Clipchamp",
+                                       "StoreId":  "9P1J8S7CCWWT"
+                                   },
+    "WPFAppxMicrosoft_MicrosoftOfficeHub":  {
+                                                "Category":  "تطبيقات مايكروسوفت",
+                                                "Content":  "تطبيق Microsoft 365 (Office)",
+                                                "Description":  "بوابة الوصول السريع لتطبيقات أوفيس السحابية.",
+                                                "Panel":  "0",
+                                                "PackageId":  "Microsoft.MicrosoftOfficeHub",
+                                                "StoreId":  "9WZDNCRD29V9"
+                                            },
+    "WPFAppxMicrosoft_ZuneMusic":  {
+                                       "Category":  "الأدوات والإنتاجية",
+                                       "Content":  "مشغل الوسائط (Media Player)",
+                                       "Description":  "مشغل الصوتيات والفيديو الافتراضي في ويندوز.",
+                                       "Panel":  "0",
+                                       "PackageId":  "Microsoft.ZuneMusic",
+                                       "StoreId":  "9WZDNCRFJ3PT"
+                                   },
+    "WPFAppxMicrosoft_BingSearch":  {
+                                        "Category":  "خدمات بينج والويب",
+                                        "Content":  "بحث بينج (Bing Search)",
+                                        "Description":  "تكامل محرك بحث بينج في قائمة ابدأ ونظام ويندوز.",
+                                        "Panel":  "1",
+                                        "PackageId":  "Microsoft.BingSearch",
+                                        "StoreId":  "9NZBF4GT040C"
+                                    },
+    "WPFAppxMicrosoftCorporationII_QuickAssist":  {
+                                                      "Category":  "الأدوات والإنتاجية",
+                                                      "Content":  "المساعدة السريعة (Quick Assist)",
+                                                      "Description":  "أداة التحكم عن بُعد لتقديم الدعم الفني للآخرين.",
+                                                      "Panel":  "0",
+                                                      "PackageId":  "MicrosoftCorporationII.QuickAssist",
+                                                      "StoreId":  "9P7BP5VNWKX5"
+                                                  },
+    "WPFAppxMicrosoft_WindowsDevHome":  {
+                                            "Category":  "أدوات المطورين",
+                                            "Content":  "واجهة المطورين (Dev Home)",
+                                            "Description":  "لوحة تحكم ومراقبة مخصصة للمطورين في ويندوز 11.",
+                                            "Panel":  "1",
+                                            "PackageId":  "Microsoft.Windows.DevHome",
+                                            "StoreId":  "9N8MHTPHNGVV"
+                                        },
+    "WPFAppxMicrosoft_WindowsCrossDevice":  {
+                                                "Category":  "منظومة مايكروسوفت",
+                                                "Content":  "الأجهزة المحمولة (Mobile Devices)",
+                                                "Description":  "ربط ومزامنة الأجهزة المحمولة مع نظام ويندوز.",
+                                                "Panel":  "0",
+                                                "PackageId":  "MicrosoftWindows.CrossDevice",
+                                                "StoreId":  "9NTXGKQ8P7N0"
+                                            },
+    "WPFAppxMicrosoft_Todos":  {
+                                   "Category":  "الأدوات والإنتاجية",
+                                   "Content":  "المهام (Microsoft To Do)",
+                                   "Description":  "تطبيق إدارة المهام اليومية والقوائم.",
+                                   "Panel":  "0",
+                                   "PackageId":  "Microsoft.Todos",
+                                   "StoreId":  "9NBLGGH5R558"
+                               },
+    "WPFAppxMicrosoft_PowerAutomateDesktop":  {
+                                                  "Category":  "أدوات المطورين",
+                                                  "Content":  "أتمتة المهام (Power Automate)",
+                                                  "Description":  "أداة أتمتة الإجراءات المتكررة على سطح المكتب.",
+                                                  "Panel":  "1",
+                                                  "PackageId":  "Microsoft.PowerAutomateDesktop",
+                                                  "StoreId":  "9NFTCH6J7FHV"
+                                              },
+    "WPFAppxMicrosoft_YourPhone":  {
+                                       "Category":  "منظومة مايكروسوفت",
+                                       "Content":  "رابط الهاتف (Phone Link)",
+                                       "Description":  "عرض إشعارات ورسائل ومكالمات الهاتف على الكمبيوتر.",
+                                       "Panel":  "0",
+                                       "PackageId":  "Microsoft.YourPhone",
+                                       "StoreId":  "9NMPJ99VJBWV"
+                                   },
+    "WPFAppxMicrosoft_MicrosoftStickyNotes":  {
+                                                  "Category":  "الأدوات والإنتاجية",
+                                                  "Content":  "الملاحظات الملصقة (Sticky Notes)",
+                                                  "Description":  "تدوين الملاحظات السريعة على سطح المكتب.",
+                                                  "Panel":  "0",
+                                                  "PackageId":  "Microsoft.MicrosoftStickyNotes",
+                                                  "StoreId":  "9NBLGGH4QGHW"
+                                              },
+    "WPFAppxMicrosoft_WindowsSoundRecorder":  {
+                                                  "Category":  "الأدوات والإنتاجية",
+                                                  "Content":  "مسجل الصوت (Sound Recorder)",
+                                                  "Description":  "تطبيق تسجيل المقاطع الصوتية.",
+                                                  "Panel":  "0",
+                                                  "PackageId":  "Microsoft.WindowsSoundRecorder",
+                                                  "StoreId":  "9WZDNCRFHWKN"
+                                              },
+    "WPFAppxMicrosoft_WindowsAlarms":  {
+                                           "Category":  "الأدوات والإنتاجية",
+                                           "Content":  "الساعة والمنبه (Clock)",
+                                           "Description":  "تطبيق المنبه والمؤقت وساعة الإيقاف وجلسات التركيز.",
+                                           "Panel":  "0",
+                                           "PackageId":  "Microsoft.WindowsAlarms",
+                                           "StoreId":  "9WZDNCRFJ3PR"
+                                       },
+    "WPFAppxMicrosoft_Paint":  {
+                                   "Category":  "الأدوات والإنتاجية",
+                                   "Content":  "الرسام (Paint)",
+                                   "Description":  "برنامج الرسم وتعديل الصور البسيط في ويندوز.",
+                                   "Panel":  "0",
+                                   "PackageId":  "Microsoft.Paint",
+                                   "StoreId":  "9PCFS5B6T72H"
+                               },
+    "WPFAppxMicrosoft_WindowsNotepad":  {
+                                            "Category":  "الأدوات والإنتاجية",
+                                            "Content":  "المفكرة (Notepad)",
+                                            "Description":  "محرر النصوص الأساسي السريع في ويندوز.",
+                                            "Panel":  "0",
+                                            "PackageId":  "Microsoft.WindowsNotepad",
+                                            "StoreId":  "9MSMLRH6LZF3"
+                                        },
+    "WPFAppxMicrosoft_ScreenSketch":  {
+                                          "Category":  "الأدوات والإنتاجية",
+                                          "Content":  "أداة القص (Snipping Tool)",
+                                          "Description":  "أداة التقاط صور وفيديو للشاشة.",
+                                          "Panel":  "0",
+                                          "PackageId":  "Microsoft.ScreenSketch",
+                                          "StoreId":  "9MZ95KL8MR0L"
+                                      },
+    "WPFAppxMicrosoft_Copilot":  {
+                                     "Category":  "خدمات بينج والويب",
+                                     "Content":  "مساعد الذكاء الاصطناعي (Copilot)",
+                                     "Description":  "مساعد مايكروسوفت الذكي المدمج في النظام.",
+                                     "Panel":  "1",
+                                     "PackageId":  "Microsoft.Copilot",
+                                     "StoreId":  "9NHT9RB2F4HD"
+                                 },
+    "WPFAppxMicrosoft_WindowsCalculator":  {
+                                               "Category":  "الأدوات والإنتاجية",
+                                               "Content":  "الآلة الحاسبة (Calculator)",
+                                               "Description":  "الآلة الحاسبة القياسية والعلمية والمبرمج.",
+                                               "Panel":  "0",
+                                               "PackageId":  "Microsoft.WindowsCalculator",
+                                               "StoreId":  "9WZDNCRFHVN5"
+                                           },
+    "WPFAppxMicrosoft_WindowsCamera":  {
+                                           "Category":  "الأدوات والإنتاجية",
+                                           "Content":  "الكاميرا (Camera)",
+                                           "Description":  "تطبيق تشغيل الكاميرا والتقاط الصور والفيديو.",
+                                           "Panel":  "0",
+                                           "PackageId":  "Microsoft.WindowsCamera",
+                                           "StoreId":  "9WZDNCRFJBBG"
+                                       },
+    "WPFAppxMicrosoft_WindowsPhotos":  {
+                                           "Category":  "الأدوات والإنتاجية",
+                                           "Content":  "الصور (Photos)",
+                                           "Description":  "عارض ومحرر الصور الأساسي في ويندوز.",
+                                           "Panel":  "0",
+                                           "PackageId":  "Microsoft.Windows.Photos",
+                                           "StoreId":  "9WZDNCRFJBH4"
+                                       },
+    "WPFAppxMicrosoft_BingNews":  {
+                                      "Category":  "خدمات بينج والويب",
+                                      "Content":  "الأخبار (News)",
+                                      "Description":  "تطبيق موجز الأخبار من Microsoft Start.",
+                                      "Panel":  "1",
+                                      "PackageId":  "Microsoft.BingNews",
+                                      "StoreId":  "9WZDNCRFHVFW"
+                                  },
+    "WPFAppxMicrosoft_BingWeather":  {
+                                         "Category":  "خدمات بينج والويب",
+                                         "Content":  "الطقس (Weather)",
+                                         "Description":  "تطبيق حالة الطقس والتوقعات الجوية.",
+                                         "Panel":  "1",
+                                         "PackageId":  "Microsoft.BingWeather",
+                                         "StoreId":  "9WZDNCRFJ3Q2"
+                                     },
+    "WPFAppxMicrosoft_GamingApp":  {
+                                       "Category":  "إكس بوكس والألعاب",
+                                       "Content":  "تطبيق Xbox",
+                                       "Description":  "منصة إدارة وتحميل ألعاب Xbox على الكمبيوتر.",
+                                       "Panel":  "1",
+                                       "PackageId":  "Microsoft.GamingApp",
+                                       "StoreId":  "9MV0B5HZVK9Z"
+                                   },
+    "WPFAppxMicrosoft_XboxGamingOverlay":  {
+                                               "Category":  "إكس بوكس والألعاب",
+                                               "Content":  "شريط ألعاب Xbox (Game Bar)",
+                                               "Description":  "شريط الألعاب للتسجيل ومراقبة الأداء أثناء اللعب.",
+                                               "Panel":  "1",
+                                               "PackageId":  "Microsoft.XboxGamingOverlay",
+                                               "StoreId":  "9NZKPSTSNW4P"
+                                           },
+    "WPFAppxMicrosoft_XboxIdentityProvider":  {
+                                                  "Category":  "إكس بوكس والألعاب",
+                                                  "Content":  "موفر هوية Xbox",
+                                                  "Description":  "مكون تسجيل الدخول لحسابات Xbox في الألعاب.",
+                                                  "Panel":  "1",
+                                                  "PackageId":  "Microsoft.XboxIdentityProvider",
+                                                  "StoreId":  "9WZDNCRD1HKW"
+                                              },
+    "WPFAppxMicrosoft_XboxSpeechToTextOverlay":  {
+                                                     "Category":  "إكس بوكس والألعاب",
+                                                     "Content":  "تحويل الصوت إلى نص في Xbox",
+                                                     "Description":  "ميزة إتاحة الوصول للدردشة الصوتية في الألعاب.",
+                                                     "Panel":  "1",
+                                                     "PackageId":  "Microsoft.XboxSpeechToTextOverlay"
+                                                 },
+    "WPFAppxMicrosoft_Xbox_TCUI":  {
+                                       "Category":  "إكس بوكس والألعاب",
+                                       "Content":  "واجهة مستخدم Xbox (TCUI)",
+                                       "Description":  "مكون واجهة التفاعل الاجتماعي لخدمات Xbox.",
+                                       "Panel":  "1",
+                                       "PackageId":  "Microsoft.Xbox.TCUI"
+                                   },
+    "WPFAppxMicrosoft_StartExperiencesApp":  {
+                                                 "Category":  "خدمات بينج والويب",
+                                                 "Content":  "تجارب قائمة ابدأ (Start Experiences)",
+                                                 "Description":  "مكون عرض البطاقات والمحتوى في قائمة ابدأ.",
+                                                 "Panel":  "1",
+                                                 "PackageId":  "Microsoft.StartExperiencesApp",
+                                                 "StoreId":  "9PC1H9VN18CM"
+                                             },
+    "WPFAppxMicrosoft_MicrosoftSolitaireCollection":  {
+                                                          "Category":  "إكس بوكس والألعاب",
+                                                          "Content":  "مجموعة ألعاب سوليتير",
+                                                          "Description":  "ألعاب الورق الكلاسيكية المدمجة في ويندوز.",
+                                                          "Panel":  "1",
+                                                          "PackageId":  "Microsoft.MicrosoftSolitaireCollection"
+                                                      },
+    "WPFAppxMicrosoft_ZuneVideo":  {
+                                       "Category":  "الأدوات والإنتاجية",
+                                       "Content":  "الأفلام والتلفاز (Movies \u0026 TV)",
+                                       "Description":  "مشغل ملفات الفيديو والأفلام.",
+                                       "Panel":  "0",
+                                       "PackageId":  "Microsoft.ZuneVideo",
+                                       "StoreId":  "9WZDNCRFJ3P2"
+                                   }
 }

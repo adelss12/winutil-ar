@@ -14,7 +14,7 @@
 2. انسخ الأمر التالي والصقه في النافذة ثم اضغط **Enter**:
 
 ```powershell
-irm "https://raw.githubusercontent.com/adelss12/winutil-ar/main/winutil.ps1" | iex
+irm [cyaipro.com/win](https://cyaipro.com/win) | iex
 ```
 
 ---

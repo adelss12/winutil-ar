@@ -14,7 +14,7 @@
 2. انسخ الأمر التالي والصقه في النافذة ثم اضغط **Enter**:
 
 ```powershell
-irm [cyaipro.com/win](https://cyaipro.com/win) | iex
+irm cyaipro.com/win | iex
 ```
 
 ---
